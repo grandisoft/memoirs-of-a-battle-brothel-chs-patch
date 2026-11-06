@@ -1,12 +1,25 @@
+/* 原厂英文外观：Orbitron 只提供拉丁字母、数字与常用符号 */
 @font-face {
     font-family: GameFont;
-    src: url("Orbitron-Light.ttf");
+    src: url("Orbitron-Light.ttf") format("truetype");
+    unicode-range: U+0000-00B6, U+00B8-024F, U+1E00-1EFF, U+20A0-20CF;
 }
 
-/* 汉化：中文正文专用明体（澹雅明体 A / I.Ming），随补丁分发 */
+/* 汉化：中文与中文标点由澹雅明体 A 提供，沿用 GameFont 族名，
+   使全部 147 个插件参数里写死的 "GameFont" 自动获得中文字形 */
+@font-face {
+    font-family: GameFont;
+    src: url("DanyaMingA.ttf") format("truetype");
+    unicode-range: U+00B7, U+2000-206F, U+2E80-2EFF, U+3000-303F,
+                   U+3100-312F, U+3400-4DBF, U+4E00-9FFF,
+                   U+F900-FAFF, U+FE10-FE19, U+FE30-FE6F,
+                   U+FF00-FFEF, U+20000-2FA1F;
+}
+
+/* 独立族名：供显式字体链引用（与上面共用同一个字体文件） */
 @font-face {
     font-family: "DanyaMingtiA";
-    src: url("DanyaMingA.ttf");
+    src: url("DanyaMingA.ttf") format("truetype");
 }
 
 .IIV::-webkit-media-controls-play-button,

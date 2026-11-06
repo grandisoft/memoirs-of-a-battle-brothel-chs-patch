@@ -8,51 +8,67 @@
 
 ## 安装
 
-1. 退出游戏，备份游戏安装目录下的 `www/data/`、`www/js/rpg_windows.js` 与 `www/fonts/gamefont.css`。
-2. 将本仓库的 `www/data/` 整个覆盖到 `<游戏目录>/www/data/`（568 个 JSON）。
-3. 覆盖字体相关的三个文件：
+1. 退出游戏，备份安装目录下这些原文件：`www/data/`、`www/js/rpg_windows.js`、`www/js/plugins.js`、`www/index.html`、`www/fonts/gamefont.css`。
+2. 将仓库的 `www/data/` 整个覆盖到 `<游戏目录>/www/data/`（568 个 JSON）。
+3. 覆盖字体与启动相关的五个文件：
 
    | 仓库文件 | 目标位置 |
    |---|---|
-   | `www/js/rpg_windows.js` | `<游戏目录>/www/js/rpg_windows.js` |
-   | `www/fonts/gamefont.css` | `<游戏目录>/www/fonts/gamefont.css` |
-   | `www/fonts/DanyaMingA.ttf` | `<游戏目录>/www/fonts/DanyaMingA.ttf`（新增，24 MB） |
+   | `www/js/rpg_windows.js` | `www/js/rpg_windows.js` |
+   | `www/js/plugins.js` | `www/js/plugins.js` |
+   | `www/index.html` | `www/index.html` |
+   | `www/fonts/gamefont.css` | `www/fonts/gamefont.css` |
+   | `www/fonts/DanyaMingA.ttf` | `www/fonts/DanyaMingA.ttf`（新增，24 MB） |
 
-   三者缺一不可：`gamefont.css` 注册字体，`DanyaMingA.ttf` 是字体文件，`rpg_windows.js` 把它放进字体链。原厂英文字体 `Orbitron-Light.ttf` 无需替换，游戏目录里本来就有。
+   **五者缺一不可**，只复制字体文件或只改 JS 都不会生效（原因见下节）。原厂英文字体 `Orbitron-Light.ttf` 无需替换，游戏目录里本来就有。
 
-   若不想覆盖整个 `rpg_windows.js`，只需把 `Window_Base.prototype.standardFontFace` 改为：
+4. 完全退出游戏后重新启动（NW.js 会缓存已加载的脚本，热切换无效）。
 
-   ```js
-   Window_Base.prototype.standardFontFace = function() {
-       return 'GameFont, "DanyaMingtiA", "Microsoft YaHei", "Noto Sans SC", SimHei, sans-serif';
-   };
-   ```
+**回滚**：用第 1 步的备份还原这五个位置，并删除新增的 `www/fonts/DanyaMingA.ttf`。
 
-   并确认 `gamefont.css` 中有这条注册：
-
-   ```css
-   @font-face { font-family: "DanyaMingtiA"; src: url("DanyaMingA.ttf"); }
-   ```
-
-4. 启动游戏即可。
-
-**回滚**：用第 1 步的备份还原，并删除新增的 `www/fonts/DanyaMingA.ttf`。
-
-> 若游戏目录中有其他非官方补丁改动过 `rpg_windows.js` 或 `gamefont.css`，请手动合并相关行，勿直接覆盖。
+> 若游戏目录中有其他非官方补丁改动过上述 JS / CSS / HTML，请手动合并相关行，勿直接覆盖。
 
 ---
 
 ## 中文字体
 
-补丁随包附带「澹雅明体 A」（字体内部名 `I.Ming` / `DYmingA`，24 MB），中文正文改用该明体。
+补丁随包附带「澹雅明体 A」（字体内部名 `I.Ming` / `DYmingA`，24 MB），中文正文改用该明体，英文与数字保持原厂 Orbitron 外观。
 
-字体链为 `GameFont → DanyaMingtiA → 系统黑体 → sans-serif`。`GameFont` 是原厂的 Orbitron-Light，只含英文与数字字形；遇到中文字符时浏览器按字体链逐字回退到 `DanyaMingtiA`，因此**英文外观保持不变，中文显示为明体**，系统字体仅作最终兜底。字体通过 `www/fonts/gamefont.css` 的 `@font-face` 加载，`index.html` 原本就引用了这份 CSS，无需改动 HTML。
+### 为什么需要五个文件
 
-想换回系统字体或换成别的字体，只改 `www/js/rpg_windows.js` 里的字体链即可（去掉 `"DanyaMingtiA"`，或替换成别的已注册/系统字体名）。
+这款游戏装了 147 个插件，字体并不由 `rpg_windows.js` 单独决定：
 
-该字体 CJK 基本区覆盖 20432 / 20902 字，常用简体字齐全；字体文件较大是为了保留完整字库，如介意压缩包体积可自行做子集化。
+- `YEP_CoreEngine` 在 `rpg_windows.js` **之后**加载，覆盖了 `Window_Base.prototype.standardFontFace()`，返回插件参数 `Default Font`；`YEP_MessageCore` 又单独接管了 `Window_Message` 等消息窗口的字体。
+- `System.json` 的 `locale` 是 `en_US`，因此 `isChinese()` 为假，实际使用的是 `Default Font`，原值为 `GameFont, Verdana, Arial, Courier New`，**完全不含中文字体**；`GameFont`（Orbitron）只有拉丁字形，中文会静默回退到系统雅黑。
+- 只改 `rpg_windows.js` 会被插件覆盖，只注册 `@font-face` 则没有任何代码引用它——两者都不足以让中文变明体。
 
-**字体授权**：`www/fonts/DanyaMingA.ttf` 是第三方字体，并非本补丁原创，权利归原字体作者所有。该字体源自一點明體（I.Ming）系列，再分发可能受其原始许可条款约束。本仓库仅为方便汉化用户开箱即用而随包附带；若你打算二次分发本补丁，请先自行核对字体授权，必要时改用自行取得授权的字体或系统自带中文字体（把字体链里的 `DanyaMingtiA` 去掉即可）。权利方提出异议请联系仓库所有者移除该文件。
+补丁的做法是三层同时生效：
+
+1. **`gamefont.css`**：把 `GameFont` 这个「所有插件都写死引用」的族名用 `unicode-range` 拆成两片——拉丁/数字仍指向 `Orbitron-Light.ttf`，中文与中文标点指向 `DanyaMingA.ttf`；另注册一个覆盖全码位的独立族名 `DanyaMingtiA` 作为显式兜底。
+2. **`plugins.js`**：把 `YEP_CoreEngine` 的 `Default/Chinese/Korean Font` 与 `YEP_MessageCore` 的 `Font Name / Font Name CH` 统一改为
+   `GameFont, "DanyaMingtiA", "Microsoft YaHei", "Noto Sans SC", SimHei, sans-serif`。
+3. **`index.html`**：放一个隐藏的中文探测节点触发字体下载，用 `document.fonts.load` 预加载中文分片，并让 `Scene_Boot` 等到字体就绪后再进入游戏（10 秒超时兜底，字体异常也不会卡在启动画面）。这一步是为了避免 Canvas 首帧用系统字体绘制后不再重绘。
+
+`rpg_windows.js` 里的字体链同步改为同一串，作为未被引擎插件接管时的兜底。
+
+### 怎么确认字体真的生效
+
+游戏启用了 `Console` 插件，启动后按 **F8** 打开开发者控制台，执行：
+
+```js
+Window_Base.prototype.standardFontFace()
+// 应返回含 DanyaMingtiA 的字体链
+document.fonts.check('28px "DanyaMingtiA"', '汉化中文')
+// 应为 true
+```
+
+若返回值仍是 `GameFont, Verdana, Arial, Courier New`，说明 `www/js/plugins.js` **没有被覆盖**到正在运行的游戏目录；若 `check` 为 false，检查 `www/fonts/DanyaMingA.ttf` 与 `www/index.html` 是否到位。视觉上明体有明显的衬线笔锋，与黑体/雅黑很容易区分。
+
+想换回系统字体：把字体链里的 `"DanyaMingtiA"` 去掉，并在 `gamefont.css` 中删掉 `GameFont` 的中文分片即可。
+
+该字体 CJK 基本区覆盖 20432 / 20902 字，常用简体字齐全；文件较大是为了保留完整字库，如介意压缩包体积可自行做子集化。
+
+**字体授权**：`www/fonts/DanyaMingA.ttf` 是第三方字体，并非本补丁原创，权利归原字体作者所有。该字体源自一點明體（I.Ming）系列，再分发可能受其原始许可条款约束。本仓库仅为方便汉化用户开箱即用而随包附带；若你打算二次分发本补丁，请先自行核对字体授权，必要时改用自行取得授权的字体或系统自带中文字体。权利方提出异议请联系仓库所有者移除该文件。
 
 ---
 
@@ -61,8 +77,10 @@
 | 路径 | 说明 |
 |---|---|
 | `www/data/` | 汉化后的 568 个数据文件，开箱即用 |
-| `www/js/rpg_windows.js` | 改动的游戏脚本：中文字体回退链 |
-| `www/fonts/gamefont.css` | 新增 `@font-face` 注册随包中文字体（原厂 Orbitron 定义保留） |
+| `www/js/rpg_windows.js` | 中文字体回退链（兜底） |
+| `www/js/plugins.js` | 修正 Yanfly 插件的字体参数（147 个插件的实际字体来源） |
+| `www/index.html` | 字体预加载与启动门闩 |
+| `www/fonts/gamefont.css` | `GameFont` 按 `unicode-range` 分片注册中文字体 |
 | `www/fonts/DanyaMingA.ttf` | 随包分发的澹雅明体 A（I.Ming），24 MB |
 | `l10n/source.json` | 抽取出的全部原文索引（对白按连续 `code 401` 合并成段） |
 | `l10n/zh_items_*.tsv` | 物品/技能/状态/装备/术语译文，共 10 个分片 |
@@ -132,4 +150,4 @@ ATH·PER·CHA·TEC 体魄·感知·魅力·技巧。
 
 ## 声明
 
-本项目为个人学习与研究用途的非官方粉丝本地化，与原作者及发行方无关。补丁中的 `www/data/`、`www/js/rpg_windows.js` 与 `www/fonts/gamefont.css` 为游戏原厂文件的修改版，版权归原权利人所有；随包字体与译文的权利归各自作者所有。请勿用于商业分发，使用者应自行确保拥有正版游戏并遵守所附字体的许可条款。若权利方提出异议，请联系仓库所有者下架。
+本项目为个人学习与研究用途的非官方粉丝本地化，与原作者及发行方无关。补丁中的 `www/data/` 及 `www/js/`、`www/fonts/`、`www/index.html` 下的修改文件均为游戏原厂文件的修改版，版权归原权利人所有；随包字体与译文的权利归各自作者所有。请勿用于商业分发，使用者应自行确保拥有正版游戏并遵守所附字体的许可条款。若权利方提出异议，请联系仓库所有者下架。

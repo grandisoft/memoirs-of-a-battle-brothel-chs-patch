@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+        <meta name="viewport" content="user-scalable=no">
+        <link rel="icon" href="icon/icon.png" type="image/png">
+        <link rel="apple-touch-icon" href="icon/icon.png">
+        <link rel="stylesheet" type="text/css" href="fonts/gamefont.css">
+        <title>Memoirs of a Battle Brothel</title>
+    </head>
+    <body style="background-color: black">
+        <script type="text/javascript" src="js/libs/pixi.js"></script>
+        <script type="text/javascript" src="js/libs/pixi-tilemap.js"></script>
+        <script type="text/javascript" src="js/libs/pixi-picture.js"></script>
+        <script type="text/javascript" src="js/libs/fpsmeter.js"></script>
+        <script type="text/javascript" src="js/libs/lz-string.js"></script>
+        <script type="text/javascript" src="js/libs/iphone-inline-video.browser.js"></script>
+        <script type="text/javascript" src="js/rpg_core.js"></script>
+        <script type="text/javascript" src="js/rpg_managers.js"></script>
+        <script type="text/javascript" src="js/rpg_objects.js"></script>
+        <script type="text/javascript" src="js/rpg_scenes.js"></script>
+        <script type="text/javascript" src="js/rpg_sprites.js"></script>
+        <script type="text/javascript" src="js/rpg_windows.js"></script>
+        <script type="text/javascript" src="js/plugins.js"></script>
+        <script type="text/javascript" src="js/main.js"></script>
+
+        <!-- 汉化：强制预加载中文字体，避免 Canvas 首帧回退到系统黑体 -->
+        <div id="cnFontProbe" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;visibility:hidden;white-space:nowrap;font-family:GameFont,'DanyaMingtiA';">汉化中文对白塑造者交际花，。！？「」…… ABC abc 0123</div>
+        <script type="text/javascript">
+        (function () {
+            var probe = document.getElementById('cnFontProbe');
+            var text = probe.textContent;
+            var ready = false;
+            var deadline = Date.now() + 10000;
+            try {
+                if (document.fonts && document.fonts.load) {
+                    Promise.all([
+                        document.fonts.load('28px GameFont', text),
+                        document.fonts.load('28px "DanyaMingtiA"', text)
+                    ]).then(function () { ready = true; }, function () { ready = true; });
+                } else {
+                    ready = true;
+                }
+            } catch (e) {
+                ready = true;
+            }
+            var originalOnLoad = window.onload;
+            window.onload = function () {
+                if (window.Graphics && Graphics.isFontLoaded) {
+                    Graphics.isFontLoaded = function () {
+                        // 直接以「中文字体加载完成」作为放行条件，不依赖引擎默认只测空格的 check()
+                        // 10 秒后强制放行，避免字体异常导致卡在启动画面
+                        return ready || Date.now() >= deadline;
+                    };
+                }
+                if (originalOnLoad) originalOnLoad();
+            };
+        })();
+        </script>
+    </body>
+</html>
+
