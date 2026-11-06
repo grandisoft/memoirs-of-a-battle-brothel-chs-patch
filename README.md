@@ -82,6 +82,9 @@ document.fonts.check('28px "DanyaMingtiA"', '汉化中文')
 | `www/index.html` | 字体预加载与启动门闩 |
 | `www/fonts/gamefont.css` | `GameFont` 按 `unicode-range` 分片注册中文字体 |
 | `www/fonts/DanyaMingA.ttf` | 随包分发的澹雅明体 A（I.Ming），24 MB |
+| `l10n/zh_choices.tsv` | 分支选项与 When 标签共用译文（2583 条，格式为 `英文原文<TAB>中文`） |
+| `l10n/zh_types.tsv` | System 菜单分类译文（35 条，同上格式） |
+| `l10n/choices_src.tsv`、`l10n/选项译文报告.md` | 选项原文清单、漏译根因与全量验证报告 |
 | `l10n/source.json` | 抽取出的全部原文索引（对白按连续 `code 401` 合并成段） |
 | `l10n/zh_items_*.tsv` | 物品/技能/状态/装备/术语译文，共 10 个分片 |
 | `l10n/zh_dialog_01.tsv` | 序章 Map112 的人工精译 |
@@ -89,9 +92,10 @@ document.fonts.check('28px "DanyaMingtiA"', '汉化中文')
 | `l10n/zh_dialog_polished.tsv` | 规则校对层（3010 段：专名/术语/排版） |
 | `l10n/zh_dialog_refined.tsv` | 人工精译层，优先级最高，覆盖以上各层 |
 | `l10n/*_src.tsv`、`l10n/*.md` | 原文导出、校对报告、待精译清单、章节进度、汉化说明 |
-| `l10n_tools/` | 抽取、机翻、术语统一、校对、回写、章节统计脚本 |
+| `l10n_tools/` | 抽取、机翻、术语统一、校对、选项翻译、回写、校验、章节统计脚本 |
 
-译文文件格式为 `索引<TAB>中文`，段内换行写作 `{NL}`，索引对应 `l10n/source.json` 的数组下标。
+对白/物品译文格式为 `索引<TAB>中文`，段内换行写作 `{NL}`，索引对应 `l10n/source.json` 的数组下标；
+**分支选项与菜单分类译文格式不同**，为 `英文原文<TAB>中文`（见下节）。
 
 ---
 
@@ -104,6 +108,14 @@ zh_dialog_01.tsv < zh_dialog_mt.tsv < zh_dialog_polished.tsv < zh_dialog_refined
 ```
 
 因此想精修某段对白，直接把 `索引<TAB>译文` 追加到 `zh_dialog_refined.tsv` 即可，无需改动机翻底稿。
+
+**分支选项与菜单分类不走索引**：`code 102`（Show Choices）的选项数组、`code 402`（When）标签，
+以及 `System.json` 的 `equipTypes / weaponTypes / armorTypes / skillTypes / elements`，
+在 `apply.py` 里改用「英文原文 → 中文」查表（`zh_choices.tsv` / `zh_types.tsv`）。
+原因是 MV 中 `102` 的 `parameters[0]` 是数组、`402` 的文本在 `parameters[1]`，旧版抽取脚本
+把它们误判为普通字符串，导致整类漏译（详见 `l10n/选项译文报告.md`）。
+`code 402` 与 `code 102` **必须共用同一张表**，否则点选项后事件分支会失配。
+精修某个选项，直接改 `zh_choices.tsv` 里对应原文那一行即可。
 
 从原始译文重新生成汉化数据（需先让 `www/data/` 恢复为**英文原版**，因为回写以英文原文为键匹配）：
 
@@ -119,6 +131,9 @@ python l10n_tools/extract.py       # 从英文原版 data 抽取 source.json
 python l10n_tools/apply.py dump    # 导出待翻 TSV
 python l10n_tools/polish.py        # 重跑规则校对并刷新报告
 python l10n_tools/chapters.py      # 重新生成章节进度
+python l10n_tools/choices.py extract    # 从英文底本抽取分支选项/菜单分类原文
+python l10n_tools/choices.py translate  # 机翻 + 人工补正，生成两张译文表
+python l10n_tools/verify_data.py        # 回写后全量校验（覆盖率 + 事件逻辑一致性）
 ```
 
 机翻底稿依赖本地 Google 翻译代理（`http://127.0.0.1:61080`），仅复现机翻阶段时需要；直接安装补丁不需要。
@@ -128,7 +143,10 @@ python l10n_tools/chapters.py      # 重新生成章节进度
 ## 翻译质量与进度
 
 - **术语 / 物品 / 技能 / 状态 / 装备 / 角色 / 敌人**：1858 / 1927 条，剩余 69 条为编辑器专用的 Tileset 名称，玩家不可见。
-- **剧情对白**：15453 / 15453 段全部译出；游戏内 61112 行对白中 60522 行含中文（**99.03%**）。未含中文的行主要是纯数字、符号与控制码。
+- **剧情对白**：15453 / 15453 段全部译出；游戏内 61113 行对白中 60523 行含中文（**99.03%**）。未含中文的行主要是纯数字、符号与控制码。
+- **分支选项**：`code 102` 选项与 `code 402` When 标签各 20673 处，**100% 中文**；7689 个分支组经校验全部有对应 When 标签。
+- **菜单分类**：`System.json` 五类分类名 47 处，**100% 中文**。
+- 分支选项与菜单分类的漏译根因、译文体系和验证数据见 `l10n/选项译文报告.md`。
 - **人工精译**：序章 Map112 的 81 段，以及 `zh_dialog_refined.tsv` 中的高风险段落。
 - **其余**：机翻 + 术语统一 + 全量规则校对（3010 段）。
 - 已知残留与需人工润色的段落记录在 `l10n/待精译清单.md`；校对规则与统计见 `l10n/校对报告.md`；按章节的进度见 `l10n/章节进度.md`。

@@ -127,6 +127,27 @@ def load_zh():
     return items, dialog
 
 
+def load_kv(name):
+    """加载以英文原文为键的独立译文表（分支选项 / 菜单分类）。
+
+    这两类文本不在 source.json 的索引体系内，故单独以「原文->译文」查表，
+    与按索引的 zh_items*.tsv / zh_dialog*.tsv 互不干扰。
+    """
+    path = os.path.join(L10N, name)
+    m = {}
+    if not os.path.exists(path):
+        return m
+    for line in open(path, encoding="utf-8-sig"):
+        line = line.rstrip("\n")
+        if "\t" in line:
+            k, v = line.split("\t", 1)
+            m[k] = v
+    return m
+
+
+TYPE_KEYS = ("equipTypes", "weaponTypes", "armorTypes", "skillTypes", "elements")
+
+
 def fix_wrap(s):
     """含 <wrap> 的消息会被 YED_WordWrap 清空硬换行，附加 <breakword> 让引擎按宽度断行"""
     s = s.replace("<wrap><breakword>", "<wrap>")
@@ -144,7 +165,7 @@ def build_maps(db, zh_items, zh_dialog):
     return imap, dmap
 
 
-def proc_list(lst, imap, dmap, stats):
+def proc_list(lst, imap, dmap, cmap, stats):
     out = []
     i, n = 0, len(lst)
     while i < n:
@@ -174,13 +195,19 @@ def proc_list(lst, imap, dmap, stats):
         code = cmd.get("code")
         if code == 405 and p and ("scroll", str(p[0])) in imap:
             cmd = dict(cmd); cmd["parameters"] = [imap[("scroll", str(p[0]))]] + list(p[1:])
-        elif code == 102 and p and isinstance(p[0], str):
-            segs = p[0].split("\n")
-            newsegs = [imap.get(("choice", s), s) for s in segs]
+        elif code == 102 and p and isinstance(p[0], list):
+            # MV 的 Show Choices：parameters[0] 是选项字符串数组（不是换行分隔的字符串）
+            segs = list(p[0])
+            newsegs = [cmap.get(s, s) if isinstance(s, str) else s for s in segs]
             if newsegs != segs:
-                cmd = dict(cmd); cmd["parameters"] = ["\n".join(newsegs)] + list(p[1:])
-        elif code == 402 and p and isinstance(p[0], str) and ("when", p[0]) in imap:
-            cmd = dict(cmd); cmd["parameters"] = [imap[("when", p[0])]] + list(p[1:])
+                cmd = dict(cmd)
+                cmd["parameters"] = [newsegs] + list(p[1:])
+                stats["choice"] += sum(1 for a, b in zip(segs, newsegs) if a != b)
+        elif code == 402 and len(p) > 1 and isinstance(p[1], str) and p[1] in cmap:
+            # When <选项>：文本在 parameters[1]，与 102 共用同一映射，保证事件逻辑不断
+            cmd = dict(cmd)
+            cmd["parameters"] = [p[0], cmap[p[1]]] + list(p[2:])
+            stats["when"] += 1
         elif code == 320 and len(p) > 1 and ("actorName", str(p[1])) in imap:
             cmd = dict(cmd); cmd["parameters"] = [p[0], imap[("actorName", str(p[1]))]] + list(p[2:])
         elif code == 324 and len(p) > 1 and ("nickname", str(p[1])) in imap:
@@ -194,10 +221,10 @@ def proc_list(lst, imap, dmap, stats):
     return out
 
 
-def walk(o, fn, imap, dmap, stats):
+def walk(o, fn, imap, dmap, cmap, stats):
     if isinstance(o, dict):
         if isinstance(o.get("list"), list):
-            o["list"] = proc_list(o["list"], imap, dmap, stats)
+            o["list"] = proc_list(o["list"], imap, dmap, cmap, stats)
         for k, v in list(o.items()):
             if k in FIELD_KEYS and isinstance(v, str):
                 if k == "name" and fn not in NAME_FILES:
@@ -206,10 +233,10 @@ def walk(o, fn, imap, dmap, stats):
                     o[k] = imap[(k, v)]
                     stats[k] += 1
             elif isinstance(v, (dict, list)):
-                walk(v, fn, imap, dmap, stats)
+                walk(v, fn, imap, dmap, cmap, stats)
     elif isinstance(o, list):
         for v in o:
-            walk(v, fn, imap, dmap, stats)
+            walk(v, fn, imap, dmap, cmap, stats)
 
 
 def cmd_dump():
@@ -228,7 +255,10 @@ def cmd_apply():
     db = json.load(open(os.path.join(L10N, "source.json"), encoding="utf-8"))
     zh_items, zh_dialog = load_zh()
     imap, dmap = build_maps(db, zh_items, zh_dialog)
-    print("载入译文: items %d / dialog %d" % (len(imap), len(dmap)))
+    cmap = load_kv("zh_choices.tsv")      # code 102 / 402 共用
+    tmap = load_kv("zh_types.tsv")        # System.json 菜单分类
+    print("载入译文: items %d / dialog %d / choices %d / types %d"
+          % (len(imap), len(dmap), len(cmap), len(tmap)))
     stats = collections.Counter()
     files = 0
     for fn in sorted(os.listdir(DATA)):
@@ -252,7 +282,15 @@ def cmd_apply():
                         if isinstance(s, str) and ("term", s) in imap:
                             val[k] = imap[("term", s)]
                             stats["term"] += 1
-        walk(d, fn, imap, dmap, stats)
+            # 菜单分类名：equipTypes / weaponTypes / armorTypes / skillTypes / elements
+            for key in TYPE_KEYS:
+                arr = d.get(key)
+                if isinstance(arr, list):
+                    for j, s in enumerate(arr):
+                        if isinstance(s, str) and s in tmap:
+                            arr[j] = tmap[s]
+                            stats["type"] += 1
+        walk(d, fn, imap, dmap, cmap, stats)
         with open(path, "w", encoding="utf-8") as f:
             json.dump(d, f, ensure_ascii=False, separators=(",", ":"))
         files += 1

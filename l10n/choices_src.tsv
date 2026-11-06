@@ -1,0 +1,2619 @@
+kind	count	text
+choice	5104	No
+choice	5100	Yes
+choice	2486	Leave
+choice	1184	Continue
+choice	884	Rest
+choice	884	Switch Party
+choice	666	Enter
+choice	620	Say nothing
+choice	596	Info
+choice	492	Favors
+choice	486	Nevermind
+choice	452	Missions
+choice	436	Switch to something else
+choice	432	Contracts
+choice	432	\C[3]Info
+choice	410	View
+choice	390	Trade
+choice	322	Return
+choice	236	Back
+choice	222	I have questions
+choice	192	What are Assault contracts?
+choice	192	Who are we attacking?
+choice	192	What about reprisals?
+choice	192	I'd like something less violent
+choice	184	Call it a night
+choice	128	Cum
+choice	128	What are Bodyguard contracts?
+choice	128	Why not send your own people?
+choice	128	Do you expect... extra services?
+choice	110	Go back
+choice	102	Cum in her mouth
+choice	96	What are Heist contracts?
+choice	96	What am I stealing?
+choice	96	Don’t you have your own thieves?
+choice	90	No relationship
+choice	88	Overworld
+choice	86	Dockside
+choice	86	The Spire
+choice	86	Saint Gorfu
+choice	82	Go ahead
+choice	82	Commercial
+choice	78	Privacy booths
+choice	78	Blood pit
+choice	76	Talk
+choice	76	Choose this tactic
+choice	74	Make him cum
+choice	72	Meeting room
+choice	68	Let her work
+choice	66	Strip club
+choice	60	Set closed
+choice	60	Set open
+choice	60	Set harem
+choice	60	Stay silent
+choice	60	Drop your weapons
+choice	60	Engage them
+choice	54	Attack
+choice	54	Trust level
+choice	54	Do nothing
+choice	54	What augments?
+choice	54	Over threshold?
+choice	54	Why can't she join the guild?
+choice	52	Tell me more about yourself
+choice	50	Doggy
+choice	50	Image 1
+choice	50	Orgasm
+choice	50	Surrender
+choice	50	Refuse to surrender
+choice	48	Breakup
+choice	48	Diana
+choice	48	Zafra
+choice	48	Windress
+choice	48	Kore
+choice	48	Kaywin
+choice	48	Thassia
+choice	48	Hatsuo
+choice	48	Jasen
+choice	46	Isutyr
+choice	46	Try to seduce them
+choice	46	Talk to them
+choice	44	Maybe next time
+choice	44	Do you enjoy your work?
+choice	44	What’s your opinion of me so far?
+choice	44	Support
+choice	42	Blowjob
+choice	42	Cum on her face
+choice	42	Armor
+choice	42	Soldier
+choice	42	Shaper
+choice	42	Vigilante
+choice	40	Who are you?
+choice	40	Access files
+choice	40	The Legend of the Godslayer
+choice	40	Naika Sunseeker
+choice	40	The Old Mercenary Guilds and Their Successors 
+choice	40	The Phoenix King
+choice	36	How long have you been in the guild?
+choice	36	Do you know how I can lift the mercantile freeze?
+choice	34	Leave it alone
+choice	34	Channels
+choice	34	Armor Mods
+choice	34	I want to be faster
+choice	34	I want to be stronger
+choice	34	I want to be sharper
+choice	32	Cum in her pussy
+choice	32	I have a gift for you
+choice	32	Pet the dog
+choice	32	Play with the dog
+choice	32	Rename the dog
+choice	30	Switch to harem
+choice	30	Switch to closed
+choice	30	Maybe later
+choice	30	Privacy Booths
+choice	30	Diner
+choice	30	Blood Pit
+choice	30	Strip Club
+choice	30	Ranged Weapons
+choice	30	Melee Weapons
+choice	30	Okay
+choice	30	Oh hell yes
+choice	30	Try not to cum
+choice	30	Move on
+choice	28	Refuse
+choice	28	Give oral
+choice	28	Kiss her
+choice	28	Not really
+choice	28	Tell her to use her augments
+choice	28	No augments
+choice	28	Facilities
+choice	28	Staff Rooms
+choice	28	Admin Office
+choice	28	Janitor's Room
+choice	28	Service Break Room
+choice	28	Security Office
+choice	28	Go to Guild Entrance
+choice	28	Go to Blood Pit
+choice	28	Ask the others what they think
+choice	28	We need to leave
+choice	28	We need to stop the fighting
+choice	28	Buy one
+choice	28	Are you going out dressed like that?
+choice	28	Isn’t it a bit cold?
+choice	28	No private car?
+choice	28	Let’s get to it then
+choice	28	Give your father our regards
+choice	28	A courtesan in charge of security?
+choice	28	What did that guy do?
+choice	26	Sure
+choice	26	Come back later
+choice	26	\C[3][Charisma 2] Charm them
+choice	26	I'm good
+choice	26	Alright
+choice	26	Channel Mods
+choice	26	Consumables
+choice	24	Switch to open
+choice	24	Prone
+choice	24	Pull her hair
+choice	24	Keep licking her
+choice	24	Why do I have to pay you
+choice	24	Access emails
+choice	24	Try to join in the song
+choice	24	Watch them sing
+choice	24	Interrupt them
+choice	24	Can you hear my name, across Eternity’s Gap?
+choice	24	Can you see my longing, across Eternity’s Gap?
+choice	24	Can you hear me call your name, across Eternity’s Gap?
+choice	24	Can you hear me singing your name, across Eternity’s Gap?
+choice	24	\C[3][Athletics 4] Intimidate them
+choice	24	Try to move them to another room
+choice	24	Tell them to leave
+choice	24	Thank her
+choice	24	Say you had it handled
+choice	24	The Gushanese Diaspora
+choice	24	Me
+choice	24	Stay and wait
+choice	22	Try talking
+choice	22	Are you?
+choice	22	Guild Traditionalists
+choice	22	Exit
+choice	22	Access locked files
+choice	22	Encrypted 2
+choice	22	Encrypted 3
+choice	22	Anomaly W2001
+choice	22	Anomaly M4242
+choice	22	Anomaly M2201
+choice	22	Anomaly C2541
+choice	22	Anomaly Y1340
+choice	22	Incident Report G4 208034
+choice	22	Incident Report G4 208035
+choice	22	Shop
+choice	22	Melee Weapon Mods
+choice	22	Ranged Weapon Mods
+choice	22	Keycards
+choice	22	Cancel
+choice	20	Come to my room
+choice	20	Stormbreakers
+choice	20	Guild Progressives
+choice	20	Who are you again?
+choice	20	What is this place?
+choice	20	Email 1
+choice	20	Not right now
+choice	20	Aren’t you going to name it?
+choice	20	Any suggestions?
+choice	20	Do you wait here all morning?
+choice	20	I'll name it...
+choice	20	Guild Hall Level 2
+choice	20	Flirt
+choice	20	\I[n]Upgrade Facilities
+choice	20	\I[n]Upgrade Staff
+choice	20	\I[n]Rename Guild Hall
+choice	20	\I[n]Upgrade Facilitator Room
+choice	20	\I[n]Privacy Booths
+choice	20	\I[n]Diner
+choice	20	\I[n]Blood Pit
+choice	20	\I[n]Strip Club
+choice	20	\I[n]Administrative
+choice	20	\I[n]Sanitation
+choice	20	\I[n]Service
+choice	20	\I[n]Security
+choice	20	Cunnilingus
+choice	20	Ask him for oral
+choice	20	Give him oral
+choice	20	Doggy sex
+choice	20	Let her
+choice	20	Shhh
+choice	20	You’re exactly my type
+choice	20	Just start on her pussy
+choice	20	Grab her arms and fuck her
+choice	20	Smack her ass
+choice	20	Play with her pussy
+choice	20	I’m not so sure about that
+choice	20	Put it in her ass
+choice	20	Put it in her vagina
+choice	20	Thrust into her
+choice	20	Hump her harder
+choice	20	Let her work 
+choice	20	Let her drop forward
+choice	20	I think I am
+choice	20	Maybe not...
+choice	20	Give BJ
+choice	20	You don’t seem to mind
+choice	20	Smash him with your butt
+choice	20	Harder!
+choice	20	Deeper!
+choice	20	Don’t stop!
+choice	20	Abyssal Maw
+choice	20	\C[3][PER 1] Show him the keycard
+choice	20	\C[3][ATH 3] Take them out
+choice	20	We lost our cards
+choice	20	We don't have any cards
+choice	20	A Treatise on the So-Called Natural Magicks: Inara and Encarna
+choice	20	The Cataclysm of 721
+choice	20	History of MoonFall
+choice	20	Justice from the Shadows: The Vigilantes
+choice	20	The Travelers Guild
+choice	20	The Travelers Mandate and You
+choice	18	Relationship
+choice	18	Modify/Start relationship
+choice	18	All relationships
+choice	18	Start a closed relationship
+choice	18	Start an open relationship
+choice	18	Of course
+choice	18	Fuck Kore
+choice	18	The Board
+choice	18	Three Moons
+choice	18	It is
+choice	18	Let her continue
+choice	18	Good night
+choice	18	I want to be more than I am
+choice	18	Floor BX2
+choice	18	What is your name?
+choice	16	Leave 
+choice	16	Buy some disposable tools
+choice	16	Call in a favor
+choice	16	Get backup
+choice	16	More options
+choice	16	Story mode
+choice	16	Free mode
+choice	16	Iron Cartel
+choice	16	Missionary
+choice	16	Uh...
+choice	16	I want to fuck
+choice	16	What do you have?
+choice	16	I’m not political
+choice	16	So I can just sit around?
+choice	16	When do I get to hit things?
+choice	16	Service
+choice	16	Who are they?
+choice	16	Reverse cowgirl
+choice	16	Tell the truth
+choice	16	Floor BX3
+choice	16	I want to be powerful
+choice	16	I want to be a predator
+choice	16	I want to be tougher
+choice	16	I want to dodge
+choice	16	I want energy
+choice	16	I want the pain to stop
+choice	16	Ash Lake
+choice	16	Keep it
+choice	16	Sell it
+choice	14	Accept this mission
+choice	14	Ask her to join your harem
+choice	14	Skip to sex
+choice	14	Kiss Kore
+choice	14	Kiss them both
+choice	14	Grab her tits
+choice	14	Enter the keycode
+choice	14	Sex
+choice	14	Shake it
+choice	14	Thanks?
+choice	14	I have some questions
+choice	14	There is something you can do for me
+choice	14	Are you happy here?
+choice	14	Why did you become a courtesan?
+choice	14	What augments do you have?
+choice	14	Take care of me
+choice	14	Let me see how you are at oral
+choice	14	Squeeze my dick between your breasts
+choice	14	Take over
+choice	14	Let her do it 
+choice	14	Beat her face with your cock
+choice	14	Keep on fucking her tits
+choice	14	Tease her some more
+choice	14	No more teasing
+choice	14	Cum inside
+choice	14	I want to play with your breasts
+choice	14	Finger her as she gives oral
+choice	14	Use a sensory dildo
+choice	14	I'll try anything once
+choice	14	I have
+choice	14	I'll get used to it
+choice	14	Tease her more
+choice	14	Stop teasing
+choice	14	Flirt with her
+choice	14	Meeting Room
+choice	14	A job's a job.
+choice	14	What are Staff upgrades again?
+choice	14	Janitors?
+choice	14	Security?
+choice	14	Administration
+choice	14	Oblige her
+choice	14	Should I bring lots of condoms?
+choice	14	Should I bring lots of lube?
+choice	14	Say nothing and leave
+choice	14	Come back later at night and attempt to steal the cargo
+choice	14	Floor BX4
+choice	14	Floor BX5
+choice	14	Floor BX6
+choice	14	Floor BX7
+choice	14	Floor BX8
+choice	14	Floor BX9
+choice	14	Floor BX10
+choice	14	Floor BX11
+choice	14	Floor BX12
+choice	14	Floor BX13
+choice	14	Floor BX14
+choice	14	Floor BX15
+choice	14	Floor BX16
+choice	14	Control Room
+choice	14	Slow
+choice	14	Medium
+choice	14	Fast
+choice	14	I intend on supporting the Progressives
+choice	14	I intend on supporting the Traditionalists
+choice	14	I intend on remaining neutral
+choice	14	About the goblets
+choice	14	Who are my companions?
+choice	14	I have no companions
+choice	14	How many companions do I have?
+choice	14	Can you see them?
+choice	14	Can they drink?
+choice	14	Other questions
+choice	12	Have Kore suck your dick
+choice	12	Cum in Kore
+choice	12	Cum in Kore's pussy
+choice	12	Old Watch
+choice	12	None
+choice	12	\C[3][Technology 99] Bruteforce the keycode
+choice	12	Build all Facilities instantly
+choice	12	Build all Staff instantly
+choice	12	Give party 1000 credits
+choice	12	Give party 100 exp
+choice	12	Give party 1000 exp
+choice	12	All companions +1 trust 
+choice	12	All companions +10 trust
+choice	12	Unlock photo gallery
+choice	12	Cellerdown
+choice	12	Agree
+choice	12	Ask for more money
+choice	12	Garage
+choice	12	Kiss him
+choice	12	Cum in her ass
+choice	12	Yes?
+choice	12	No?
+choice	12	Type 1
+choice	12	Type 2
+choice	12	Type 3
+choice	12	Type 4
+choice	12	What happened here?
+choice	12	Apologize
+choice	12	Suck my dick
+choice	12	Uh huh
+choice	12	Grab her head and fuck her throat
+choice	12	Grab her breasts
+choice	12	Are you alright?
+choice	12	Wurr right back
+choice	12	Who are the Stormbreakers?
+choice	12	You and the Traditionalists...
+choice	12	The tattoos on your face...
+choice	12	I'm sure
+choice	12	Nobody
+choice	12	Access log
+choice	12	Attack him
+choice	12	We'll stay here
+choice	12	Floor BX17
+choice	12	The Valley of Pillars
+choice	12	Tell a lie
+choice	12	To Eloise
+choice	12	Use the bug
+choice	12	STOP
+choice	12	Drink
+choice	12	DRINK
+choice	12	Break off ties with the Old Watch
+choice	12	Nevermind 
+choice	12	I could use more
+choice	10	Have Kaywin suck your dick
+choice	10	Fuck Kore, Finger Kaywin
+choice	10	Fuck Kaywin, Finger Kore
+choice	10	Fuck Kaywin
+choice	10	Cum in Kaywin
+choice	10	Cum in Kaywin's pussy
+choice	10	Kiss Kaywin
+choice	10	Yup
+choice	10	What are you doing here?
+choice	10	Progressives
+choice	10	Traditionalists
+choice	10	\I[551]Upgrade Facilities
+choice	10	\I[551]Upgrade Staff
+choice	10	\I[551]Rename Guild Hall
+choice	10	\I[551]Change Facilitator Room
+choice	10	\I[551]System Parameters (cheats)
+choice	10	\I[551]Completed Upgrades
+choice	10	\I[551]Privacy Booths
+choice	10	\I[551]Diner
+choice	10	\I[551]Blood Pit
+choice	10	\I[551]Strip Club
+choice	10	\I[551]Administrative
+choice	10	\I[551]Sanitation
+choice	10	\I[551]Service
+choice	10	\I[551]Security
+choice	10	Leave it as it is
+choice	10	Default
+choice	10	Warm Chateau
+choice	10	Luxury Apartment
+choice	10	Regency Style
+choice	10	Clean Futuristic
+choice	10	Increase Attributes
+choice	10	Increase Player SP by 1
+choice	10	Reset Salary Period
+choice	10	Alter relatioships
+choice	10	Athletics +1
+choice	10	Perception +1
+choice	10	Charisma +1
+choice	10	Technology +1
+choice	10	Set Diana closed
+choice	10	Set Diana harem
+choice	10	Set Zafra closed
+choice	10	Set Zafra harem
+choice	10	Forward to sparring 
+choice	10	Forward to after sparring
+choice	10	Set Jasen closed
+choice	10	Set Jasen harem
+choice	10	\I[551]Gallery
+choice	10	Toggle autosave
+choice	10	Gallery
+choice	10	Emails (outdated)
+choice	10	Image 2
+choice	10	Image 3
+choice	10	Dejah Mars
+choice	10	Iron Gregarion
+choice	10	Hack
+choice	10	Use password
+choice	10	Yeah, that’s me
+choice	10	No, sorry
+choice	10	\C[3][Noble] Accept her hand
+choice	10	\C[3][Courtesan] Accept her hand
+choice	10	\C[3][Cultist] Accept her hand
+choice	10	Ignore it and say nothing
+choice	10	Ask to buy her a drink
+choice	10	What are Facilities again?
+choice	10	Strip club?
+choice	10	Diner?
+choice	10	Privacy booths?
+choice	10	Fighting pit?
+choice	10	Right
+choice	10	Oh. Yeah, that’s funny.
+choice	10	What?
+choice	10	Leave it on
+choice	10	Turn it off
+choice	10	Leave it off
+choice	10	Turn it on
+choice	10	That’s how I like it
+choice	10	I’ll improve it as I go along
+choice	10	I won’t be in this dump for long
+choice	10	Ask for sex
+choice	10	Ask her how she’s doing
+choice	10	Why would I want that?
+choice	10	He attacked me first
+choice	10	It was my job
+choice	10	I had my reasons
+choice	10	Fuck her
+choice	10	Suck on her
+choice	10	Use your fingers
+choice	10	Make her cum
+choice	10	Grab her ass and pound it
+choice	10	Lick her tits
+choice	10	Lay back and let her work
+choice	10	Creampie the fuck out of her
+choice	10	We're not moving too fast
+choice	10	Tell me about yourself again
+choice	10	Have sex with him
+choice	10	This was a bad idea
+choice	10	Cum in his mouth
+choice	10	Ask to be on top
+choice	10	Ask him to be on top
+choice	10	Cum in unison
+choice	10	Is this just sex?
+choice	10	You and Nena
+choice	10	Go to sleep
+choice	10	That's what I want
+choice	10	I just want sex
+choice	10	Decided what?
+choice	10	Decided against wearing clothes?
+choice	10	Take off your clothes
+choice	10	Throw her on the bed
+choice	10	You're not bad either
+choice	10	Yeah I am
+choice	10	Ayyyy baybeee
+choice	10	Recieve Oral
+choice	10	Push her down
+choice	10	Fuck her right back
+choice	10	Fuck her even more
+choice	10	Grab her ass
+choice	10	Pull up the covers
+choice	10	I have money...
+choice	10	Fair enough
+choice	10	Boardgames?
+choice	10	Watch something
+choice	10	Get drunk
+choice	10	Tuck her in
+choice	10	Kiss her forehead
+choice	10	Try to cop a feel
+choice	10	You can say my name now
+choice	10	At least try to be excited
+choice	10	You're so demanding
+choice	10	Ask her about it
+choice	10	Tell her to try it
+choice	10	Tell her to get back to work
+choice	10	Why do you want it?
+choice	10	Shoot it across her belly
+choice	10	Slap her cheeks
+choice	10	Let her rest
+choice	10	What was that?
+choice	10	Whistle
+choice	10	No shit?
+choice	10	I'm jealous
+choice	10	Tell her to use her tongue
+choice	10	Use your own tongue
+choice	10	You weren't
+choice	10	You were a little
+choice	10	Reverse Cowgirl
+choice	10	You can surprise me more
+choice	10	Give me a warning next time
+choice	10	Push her head down
+choice	10	Give cunnilingus
+choice	10	Hold her close
+choice	10	You're the courtesan
+choice	10	You deserve it
+choice	10	I’d be glad to
+choice	10	You can call it that
+choice	10	I haven’t been neglected
+choice	10	They’re not you
+choice	10	Maybe a bit neglected
+choice	10	Cum in her vagina
+choice	10	I'm ready now
+choice	10	Recieve cunnilingus
+choice	10	Wake her
+choice	10	Me too
+choice	10	Snuggle him
+choice	10	Play with his dick
+choice	10	Eloise
+choice	10	Fenton
+choice	10	Orluna
+choice	10	Antwoot
+choice	10	Ask him about himself
+choice	10	Myself
+choice	10	Be modest
+choice	10	What's next?
+choice	10	Stormbreakers Task 1
+choice	10	Stormbreakers Task 2
+choice	10	Iron Cartel Task 1
+choice	10	Iron Cartel Task 2
+choice	10	Valley of Pillars
+choice	10	Floor BX18
+choice	10	Encrypted 1
+choice	10	Yeah
+choice	10	Read Messages
+choice	10	Do something else
+choice	8	Quick
+choice	8	Assault
+choice	8	Invite Kore
+choice	8	Don't need two
+choice	8	Fuck Thassia
+choice	8	Shoot her
+choice	8	I have no opinion
+choice	8	What happened?
+choice	8	Call for a ceasefire
+choice	8	Exile a faction
+choice	8	Come back to it later
+choice	8	Nod and leave
+choice	8	Recieve oral
+choice	8	\C[3][CHA 5] Convince her
+choice	8	Receive oral
+choice	8	Go see Dejah Mars
+choice	8	Go see Iron Gregarion
+choice	8	Go see Shrike
+choice	8	Go see the Traveler's Mandate
+choice	8	Go to the overworld
+choice	8	I'll think about it
+choice	8	Guild Hall Level 1
+choice	8	Massage Parlor
+choice	8	Pass time until endgame
+choice	8	Ignore him
+choice	8	About Nena's murder...
+choice	8	No way
+choice	8	See what happens
+choice	8	Instant noodles
+choice	8	Protein brick in black sauce
+choice	8	Vita chickenstick
+choice	8	30% Pork Dumplings
+choice	8	Refried Rice
+choice	8	Travelers Mandate
+choice	8	Knock on the wall
+choice	8	Excuse yourself
+choice	8	Get in the harness
+choice	8	Shields
+choice	8	Special
+choice	8	Pistols
+choice	8	SMGs
+choice	8	Rifles
+choice	8	Assault Rifles
+choice	8	Knives
+choice	8	Swords
+choice	8	Axes
+choice	8	Polearms
+choice	8	Hammers
+choice	8	Heavy Weapons
+choice	8	Mastercraft Weapons
+choice	8	SMART Weapons
+choice	8	Mods
+choice	8	Does MoonFall allow for open carry of firearms?
+choice	8	No security glass?
+choice	8	How’s business?
+choice	8	You look young to be running a shop
+choice	8	Relics
+choice	8	Are you a real doctor?
+choice	8	Yes, let's go
+choice	8	Why haven’t you called the constables?
+choice	8	What’s an adjutant do?
+choice	8	What was Nena like?
+choice	8	Does that jacket actually zip up?
+choice	8	More
+choice	8	You’re with the Iron Cartel?
+choice	8	You’re guests of the Progressives?
+choice	8	The Traditionalists
+choice	8	The Progressives
+choice	8	We haven't met
+choice	8	Be smug
+choice	8	Where are his girls?
+choice	8	What did he steal?
+choice	8	What will you do with him?
+choice	8	Are you involved in the Guild war?
+choice	8	I'm picking up a package
+choice	8	I don't know
+choice	8	Stormbreakers Task 3
+choice	8	I trust Mars, for now
+choice	8	We shouldn't trust the Stormbreakers
+choice	8	Iron Cartel Task 3
+choice	8	Nobody should trust the Mandate
+choice	8	The Mandate are the good guys
+choice	8	Old Watch Task 1
+choice	8	Old Watch Task 2
+choice	8	Old Watch Task 3
+choice	8	We'll see
+choice	8	Buy something
+choice	8	Any clues to where Isutyr’s brother is?
+choice	8	Do you remember what happened?
+choice	8	Where are the Mandate camps?
+choice	8	You’re not getting sick anymore?
+choice	8	I want to head into the Abyss
+choice	8	Goodbye
+choice	8	Floor BX19
+choice	8	What did you do before the guild?
+choice	8	Why should I help you?
+choice	8	Try to read one
+choice	8	\C[3][Charisma 2] Shake his hand and tag him with the bug
+choice	8	\C[3][Athletics 3] Flick the tag onto him without him noticing
+choice	8	Attempt to tag him with the bug
+choice	8	\C[3][Old Watch 2] I’m already a friend of the Watch
+choice	8	What are Bounty contracts?
+choice	8	Are these people actually guilty?
+choice	8	Who’s paying for these bounties?
+choice	8	Black rooms?
+choice	8	What are Hunt contracts?
+choice	8	How did they escape?
+choice	8	Aren’t they dangerous for the city?
+choice	8	Want to see my room?
+choice	8	How long have you been a mechanic?
+choice	8	Status of the civil war
+choice	8	Why should we support you?
+choice	8	The Grand Dame’s death
+choice	8	What are you guarding?
+choice	8	Just let us pass
+choice	8	Can we leave?
+choice	8	They are all poisoned?
+choice	8	Only one of us has to drink?
+choice	8	How can I choose?
+choice	8	What's the point then?
+choice	8	\C[3][PER 3] My companions
+choice	8	\C[3][ATH 4] Bash it open
+choice	8	You're in danger
+choice	8	Give her a call
+choice	6	Ignore them
+choice	6	Confront them
+choice	6	Finish
+choice	6	The Old Watch
+choice	6	Unify the guild
+choice	6	Not anymore
+choice	6	Maybe
+choice	6	Titfuck
+choice	6	Cum in mouth
+choice	6	Have Nova remote in
+choice	6	I'll be back
+choice	6	It doesn't look so bad
+choice	6	It looks like shit
+choice	6	I’m used to this kind of place
+choice	6	It’s nothing I can’t handle
+choice	6	I’m better than this trash
+choice	6	Spit it out
+choice	6	Ask for group sex
+choice	6	Creampie
+choice	6	Show me the menu
+choice	6	Questionable Burger
+choice	6	Death stick
+choice	6	Nu-Cow steak
+choice	6	I don’t know
+choice	6	\C[3][Technology 2] Let me see
+choice	6	Not my problem
+choice	6	Remove Eloise
+choice	6	Remove Orluna
+choice	6	Remove Antwoot
+choice	6	Remove Fenton
+choice	6	He looks like a Soldier
+choice	6	He looks like a Shaper
+choice	6	He looks like a Vigilante
+choice	6	He looks like a Support
+choice	6	We've met
+choice	6	Get to the point
+choice	6	Anomaly J7112
+choice	6	Tell her to slow down
+choice	6	Tear off her clothes too
+choice	6	We are friends
+choice	6	We're not friends
+choice	6	Okay...
+choice	6	He's dead
+choice	6	Let's go fuck
+choice	6	Pet the cat
+choice	6	Play with the cat
+choice	6	Rename the cat
+choice	6	Stormbreakers Task 4
+choice	6	Iron Cartel Task 4
+choice	6	The Iron Cartel is only a tool, not a friend
+choice	6	We should ally ourselves with the Cartel
+choice	6	We should help Isutyr
+choice	6	It's not our business
+choice	6	Old Watch Task 4
+choice	6	Something nefarious, no doubt
+choice	6	I'll give her the benefit of doubt, for now
+choice	6	Questions
+choice	6	Is it safe here?
+choice	6	Anomalous property?
+choice	6	You said I was meant to be here?
+choice	6	What kind of help?
+choice	6	What is the Abyss?
+choice	6	Famous last words
+choice	6	...Okay
+choice	6	We'd rather come with
+choice	6	Then we'll leave
+choice	6	Deal
+choice	6	I don't think so
+choice	6	Logs
+choice	6	What is the Weaver's name?
+choice	6	Who is the Weaver?
+choice	6	Ask him about his precious
+choice	6	What do you offer?
+choice	6	What is this library?
+choice	6	Cum on face
+choice	6	About my companions
+choice	6	Are they magic?
+choice	6	It spoke to me
+choice	6	How do I leave?
+choice	6	Who or what are you?
+choice	6	Help with what?
+choice	6	So what do you want from us?
+choice	6	That's horrible, I'm sorry
+choice	6	The Immortal?
+choice	6	How do you know Isutyr?
+choice	6	So why am I here?
+choice	6	\C[3][TEC3] Hack the panel
+choice	6	I want to get to the bottom of this
+choice	6	I like a good mystery
+choice	6	Too much cloak and dagger for my taste
+choice	6	You know Revel?
+choice	6	What are the Black Rooms?
+choice	6	You have evidence of his crimes?
+choice	6	No trial?
+choice	6	What was your grievance?
+choice	6	It’s your call
+choice	6	I’m against it
+choice	6	So he’s a weapon?
+choice	6	How are you going to control him?
+choice	6	He’s a murderer
+choice	6	What about the S-Narsum?
+choice	6	I can’t let those murders go
+choice	6	We can’t do anything anyways
+choice	6	Throw a flare down
+choice	6	Leave it alone 
+choice	6	I remember
+choice	6	Personal questions
+choice	6	Are you a courtesan now?
+choice	6	Press her head forward
+choice	4	Hosting contract
+choice	4	General contract
+choice	4	[100 creds] Donate
+choice	4	Ignore her
+choice	4	We don't have time for this
+choice	4	Turn them down
+choice	4	Scout the way ahead
+choice	4	Coordinate with VIP’s retinue
+choice	4	Defensive
+choice	4	Alert
+choice	4	Aggressive
+choice	4	Decoy
+choice	4	Case the location
+choice	4	Rehearse the heist
+choice	4	Traditional
+choice	4	Diversion
+choice	4	Precise
+choice	4	Study the target
+choice	4	Study their guards
+choice	4	Poisoning
+choice	4	Cautious
+choice	4	Ambush
+choice	4	Sniper
+choice	4	Take the shot yourself
+choice	4	Have someone else do it
+choice	4	Take them alive
+choice	4	Kill them
+choice	4	Research the anomaly
+choice	4	Scout the area
+choice	4	Snipe
+choice	4	Trap
+choice	4	Ritual
+choice	4	Smoke
+choice	4	Ask him to join your harem
+choice	4	No....
+choice	4	Spank Thassia
+choice	4	Spank Kore
+choice	4	Kiss Thassia
+choice	4	Let them go
+choice	4	No room for negotiation?
+choice	4	What do you want with us then?
+choice	4	We’ve got help coming
+choice	4	We’re neutral
+choice	4	Isn’t this a bit extreme?
+choice	4	Shrug
+choice	4	Fuck off
+choice	4	Say nothing 
+choice	4	Yeah I know
+choice	4	Seize control of the guild
+choice	4	I believe you
+choice	4	Athletics
+choice	4	Perception
+choice	4	Charisma
+choice	4	Technology
+choice	4	I like that
+choice	4	I don't mind that
+choice	4	I won't
+choice	4	Give me the chance
+choice	4	Smack a nipple
+choice	4	Put it in her mouth
+choice	4	Face fuck her
+choice	4	Face fuck her, but gently
+choice	4	Cum on her tits
+choice	4	Strap on Missionary
+choice	4	Bribe her with 1000 creds
+choice	4	Profess your maddening infatuation with her
+choice	4	Admit to being attracted to her
+choice	4	I’m interested in only you
+choice	4	Perhaps, is that a problem?
+choice	4	Promise to be discrete
+choice	4	Present yourself as a suitor
+choice	4	I don’t want this encounter
+choice	4	Anal
+choice	4	It's not training
+choice	4	Just nod along
+choice	4	Humor her
+choice	4	Start thrusting
+choice	4	Give her a spanking
+choice	4	Caress them
+choice	4	Cum in pussy
+choice	4	Cum in ass
+choice	4	Prone dildo
+choice	4	Doggy dildo
+choice	4	I've had enough
+choice	4	Start Thrusting
+choice	4	Enjoy this for now
+choice	4	Does everyone use that joke?
+choice	4	Nah
+choice	4	Does everyone make that joke?
+choice	4	Where are we?
+choice	4	What are you doing?
+choice	4	Give her the first volume
+choice	4	Give her the second volume
+choice	4	Give her a pained expression
+choice	4	Tell her it was a bad joke
+choice	4	Tell her it was a good joke
+choice	4	Have sex with Nova
+choice	4	Give cunninglingus 
+choice	4	Prone fuck
+choice	4	Cowgirl
+choice	4	Mess in Kitchen
+choice	4	Re: Mess in Kitchen
+choice	4	Meeting Canceled
+choice	4	Happy birthday!
+choice	4	Log off
+choice	4	That's rude
+choice	4	You could convince me...
+choice	4	Have sex with me
+choice	4	1,000 it is
+choice	4	Ask for double that
+choice	4	Ask for 10,000
+choice	4	\C[3][Give one credit]
+choice	4	Tell me more about the Carsons
+choice	4	Tell me more about the heirlooms
+choice	4	Ask for a drink
+choice	4	Nothing for me
+choice	4	Let's see the Progressives
+choice	4	Sounds good to me
+choice	4	Let's fuck
+choice	4	I've seen you before
+choice	4	Eat the pussy
+choice	4	Suck the dick
+choice	4	Drink as much as you can
+choice	4	Spit it on his dick
+choice	4	Take items
+choice	4	Amphibian leg basket
+choice	4	Seafood gamble
+choice	4	Chicken a la tyrant
+choice	4	How does the blood pit work?
+choice	4	I want to use the blood pit
+choice	4	So, no actual fighting?
+choice	4	What do I get for winning?
+choice	4	Level 1 encounter
+choice	4	Level 2 encounter 
+choice	4	Actually we do
+choice	4	We don't
+choice	4	It's alright
+choice	4	Tell me about bribes
+choice	4	Bribe a faction
+choice	4	Um...
+choice	4	Shove your dick through
+choice	4	Stick your dick in the hole
+choice	4	Begin thrusting
+choice	4	Knock twice
+choice	4	Surprise her
+choice	4	Security
+choice	4	+2 to Athletics
+choice	4	+2 to Perception
+choice	4	+2 to Charisma
+choice	4	+2 to Technology
+choice	4	Let me see your wares
+choice	4	I've got questions
+choice	4	\C[3]Product info\C[0]
+choice	4	Ranged
+choice	4	Melee
+choice	4	Backup Weapons
+choice	4	Flechette gun
+choice	4	Flechette Guns
+choice	4	Ranged slot shields
+choice	4	Melee slot shields
+choice	4	Ranged Mods
+choice	4	Melee Mods
+choice	4	LTL Weapons
+choice	4	Purchase supplies
+choice	4	A friend
+choice	4	Not a friend
+choice	4	When do I get paid?
+choice	4	Show me around your room?
+choice	4	Yes, it’s real
+choice	4	I will
+choice	4	Recruit him
+choice	4	Refuse him
+choice	4	Change your mind
+choice	4	Still refuse
+choice	4	Access Omnimatrix
+choice	4	Check Emails
+choice	4	Saved Files
+choice	4	\c[16]SECURE: Protocol 88
+choice	4	Re: Containment failure
+choice	4	We have a problem
+choice	4	She looks like a Soldier
+choice	4	She looks like a Shaper
+choice	4	She looks like a Vigilante
+choice	4	She looks like a Support
+choice	4	Ask him about where you are
+choice	4	Ask him about Vixone
+choice	4	Ask him about his doctor
+choice	4	Ask him why he talks like that
+choice	4	Ask about his wares
+choice	4	\C[3][Charisma 3] Charm
+choice	4	And the grand dame?
+choice	4	What started the fighting?
+choice	4	How bad did it get?
+choice	4	What about the constables?
+choice	4	I'll survive
+choice	4	I’ll use this to my advantage
+choice	4	Yeah, it kinda sucked
+choice	4	Head to the address Dejah gave you
+choice	4	Is she well protected?
+choice	4	Where do I find her?
+choice	4	Get intimate with her
+choice	4	Nothing
+choice	4	The Dead Dragons?
+choice	4	The Dya Skapetr?
+choice	4	The Khun Kabila?
+choice	4	The Guild’s civil war
+choice	4	Why our guild hall?
+choice	4	You trust me with your secret?
+choice	4	You expect me to betray MoonFall?
+choice	4	Give them the location of a guild recruiter
+choice	4	Leave without a word
+choice	4	Sarcastic response
+choice	4	Resigned response
+choice	4	Greet him as Iron Gregarion
+choice	4	Greet him as Greg
+choice	4	Looks like a place where people fight for money
+choice	4	Looks like a... fine establishment
+choice	4	Looks like you’re not paying taxes
+choice	4	Whatever is grounded in reality
+choice	4	Whatever I believe personally
+choice	4	What happens to them?
+choice	4	I dealt with it
+choice	4	Flowers
+choice	4	Sweets
+choice	4	I don't think it matters
+choice	4	Head out now
+choice	4	Return later
+choice	4	Tell me more about the Old Watch
+choice	4	I'm likable
+choice	4	You're related to him?
+choice	4	Who was that?
+choice	4	Do you stand here all day?
+choice	4	Hold a meeting
+choice	4	Stormbreakers Task 5
+choice	4	We discussed business
+choice	4	Say it’s private
+choice	4	Say you fucked her
+choice	4	Iron Cartel Task 5
+choice	4	Mandate Task 1
+choice	4	Mandate Task 2
+choice	4	Mandate Task 3
+choice	4	Mandate Task 4
+choice	4	Traveler's Mandate Task 1
+choice	4	Traveler's Mandate Task 2
+choice	4	Exploring the Abyss is a priority
+choice	4	Exploring the Abyss is not a priority
+choice	4	Old Watch Task 5
+choice	4	We shouldn't trust the Watch
+choice	4	I think the Watch is alright
+choice	4	We should consider him a friend
+choice	4	We should consider him an enemy
+choice	4	Looking for Linus Cho
+choice	4	\C[3][Charisma 2] Lie
+choice	4	\C[3][Athletics 2] Convince them
+choice	4	\C[3][Board Rep 2] Threaten
+choice	4	\C[3][Cartel Rep 4] Theaten
+choice	4	We're guilders
+choice	4	Force your way in
+choice	4	Greet him
+choice	4	\C[3][CHA 3] Charm him
+choice	4	\C[3][TEC 2] Hack his omni
+choice	4	\C[3][ATH 3] Intimidate him
+choice	4	Pull out a weapon
+choice	4	What are these tokens?
+choice	4	You're upcharging for these
+choice	4	I want to go to the Abyss
+choice	4	I need to speak with him
+choice	4	Why are you sheltering him?
+choice	4	He has information I need
+choice	4	I'm here on behalf of the Cartel
+choice	4	Talk to him
+choice	4	It's a deal
+choice	4	Execute him
+choice	4	Take his deal instead
+choice	4	Shoot him
+choice	4	Cut his throat
+choice	4	Take the deal instead
+choice	4	Go now
+choice	4	What does it look like?
+choice	4	The chamber itself
+choice	4	The Gate
+choice	4	What kind of games?
+choice	4	I'm busy
+choice	4	Move onto something else
+choice	4	No problem
+choice	4	Drink it
+choice	4	Refuse to drink
+choice	4	How did you meet everyone?
+choice	4	How did you become a courtesan?
+choice	4	Why join the guild?
+choice	4	This is the most I've seen you smile
+choice	4	No problem at all
+choice	4	Log K344
+choice	4	Log K345
+choice	4	Log K500
+choice	4	Retrieve your gear
+choice	4	Find your friends
+choice	4	You're a shapeshifter...
+choice	4	Where are you going now?
+choice	4	Who sacrificed her name?
+choice	4	Hold my tongue
+choice	4	Yeah I do
+choice	4	No I don't
+choice	4	You too I guess
+choice	4	I'll try
+choice	4	I'll come back later
+choice	4	Log 133
+choice	4	Log 134
+choice	4	Log 135
+choice	4	Anomaly J1223
+choice	4	Anomaly J1224
+choice	4	Emergency flush
+choice	4	Log 445
+choice	4	Log 446
+choice	4	Anomaly M3981
+choice	4	\C[3][PER 3] Convince
+choice	4	Let's get to it
+choice	4	Kill Isabell
+choice	4	He's safe
+choice	4	Shoot myself
+choice	4	I love you
+choice	4	Penis
+choice	4	Vagina
+choice	4	Is that really neccesary?
+choice	4	Noble Scion
+choice	4	Former Courtesan
+choice	4	Grifter
+choice	4	Street Thug
+choice	4	Cultist
+choice	4	Corp Floater
+choice	4	Mercenary
+choice	4	The Iron Cartel
+choice	4	Type 5
+choice	4	Type 6
+choice	4	Type 7
+choice	4	Type 8
+choice	4	Type 9
+choice	4	Type 10
+choice	4	Type 11
+choice	4	Type 12
+choice	4	Type 13
+choice	4	Type 14
+choice	4	Type 15
+choice	4	Type 16
+choice	4	Get to business
+choice	4	What's going on here?
+choice	4	What’s a shaper doing in the guild?
+choice	4	What’s next?
+choice	4	What’s your job as house dame?
+choice	4	Looks like we finally have a room...
+choice	4	\C[3][Cultist] A moment as unreal as a dream
+choice	4	I’m sorry?
+choice	4	You’re with the Iron Cartel.
+choice	4	You, obviously
+choice	4	\C[3][Iron Cartel 2] Because I'm a friend of the cartel
+choice	4	You have all the proper markings
+choice	4	\C[3][Charisma 1] Shake his hand and tag him with the bug
+choice	4	\C[3][Athletics 2]  Flick the tag onto him without him noticing
+choice	4	Push him and stick the bug on
+choice	4	Leave him alone
+choice	4	Do it again
+choice	4	What’s the favor?
+choice	4	What’s the favor again?
+choice	4	What is that monument behind you?
+choice	4	Why are you open?
+choice	4	Recieve dick
+choice	4	See his wares
+choice	4	Books
+choice	4	Ask about the clinic
+choice	4	What the fuck?
+choice	4	I appreciate the honesty
+choice	4	So you say
+choice	4	What happened to your arm?
+choice	4	Who are the Loveless?
+choice	4	Who were you before the guild?
+choice	4	Why join the courtesans?
+choice	4	Your relationship with the Grand Dame
+choice	4	Your position as Dame
+choice	4	Your outfit
+choice	4	It wears on me
+choice	4	I can handle it fine
+choice	4	So what’s this errand, exactly?
+choice	4	Just follow her
+choice	4	How do you do?
+choice	4	Nice to meet you
+choice	4	Grunt
+choice	4	Lisong?
+choice	4	Tell them to fuck off
+choice	4	Try reasoning
+choice	4	Let Diana handle it
+choice	4	Yeah fuck you
+choice	4	You should leave now
+choice	4	I don’t mind
+choice	4	You ready for a different kind of adventure?
+choice	4	Try to kiss her
+choice	4	I dig it
+choice	4	Not my style
+choice	4	Why the guild?
+choice	4	You worked for the Grand Dame...
+choice	4	Why join our hall?
+choice	4	Isn't it?
+choice	4	Of course!
+choice	4	Try and kiss him
+choice	4	why a game?
+choice	4	Why a game?
+choice	4	Ask about the Third Division
+choice	4	Ask about the Gate Guardian
+choice	4	Ask about the Valley
+choice	4	Yes, please
+choice	4	No, thank you
+choice	4	Take a sip
+choice	4	Set it on the floor
+choice	4	Try to talk
+choice	4	Raise your hands
+choice	4	Get ready for a fight
+choice	4	Let’s go now
+choice	4	Let me think about it
+choice	4	I want to see Anomalie
+choice	4	\C[3][ATH 3] Climb in and jump
+choice	4	I'm looking for something
+choice	4	A meeting
+choice	4	Someone ordered us
+choice	4	\C[3][CHA 4] I think so
+choice	4	Attempt to bribe him
+choice	4	[CHA]
+choice	4	[PER]
+choice	4	Let's go
+choice	4	Hurry up and lead the way
+choice	4	You were carved in the walls
+choice	4	You were much more serious before
+choice	4	So these are your daughters?
+choice	4	About the Abyss...
+choice	4	You did a poor job protecting this valley
+choice	4	What is the purpose of the Abyss?
+choice	4	Who is the prisoner?
+choice	4	What does the 3rd Division want?
+choice	4	What is the Chain?
+choice	4	Do you know where Isutyr’s brother is?
+choice	4	Departure of the Goada Naren and Duan Ai
+choice	4	The Three Minor Moons 
+choice	4	What is the Technological Singularity?
+choice	4	What of the Courtesans? 
+choice	4	What does the chair do?
+choice	4	How do you activate the throne?
+choice	4	The last piece
+choice	4	He left town
+choice	4	He’s in hiding
+choice	4	He’s dead
+choice	4	I killed him
+choice	4	Nope, no idea
+choice	4	Questions about the guild vaults
+choice	4	I need a favor
+choice	4	What kind of security is there?
+choice	4	Can I gain entry to the vaults?
+choice	4	I have a temp key
+choice	4	I’m fairly certain I can hack it
+choice	4	No, I don't have anything
+choice	4	Done
+choice	4	That's way too much
+choice	4	Are you the only guard?
+choice	4	I need to access the vault
+choice	4	Call for Dala
+choice	4	Say something
+choice	2	Carry on
+choice	2	Cancel current mission
+choice	2	Faction contract
+choice	2	Ask for another
+choice	2	Attempt intimidation
+choice	2	Leave them
+choice	2	Attempt hack
+choice	2	Attempt theft
+choice	2	Attempt vandalism
+choice	2	Follow them
+choice	2	Hand over the delivery
+choice	2	Escort them to safety
+choice	2	Attempt investigation
+choice	2	Attempt robbery
+choice	2	Stop
+choice	2	Ask about the annexation
+choice	2	Need help with anything?
+choice	2	Tell them about the Guild Hall
+choice	2	[500 creds] Donate
+choice	2	Cuss at them
+choice	2	Cuss at her
+choice	2	Point her towards the Guild HQ
+choice	2	Tell her to choose a different career
+choice	2	Assault them
+choice	2	[300 creds] Go shopping
+choice	2	[300 creds] Have some fun
+choice	2	Ask to see the victim
+choice	2	Confront the VIP
+choice	2	Let it slide
+choice	2	Keep all the credits
+choice	2	Give half to the victim
+choice	2	Convince the VIP to slow down
+choice	2	Buy some more drinks for the VIP
+choice	2	Convince them to stay
+choice	2	Let them 
+choice	2	Accept... for a price
+choice	2	Join them
+choice	2	Switch channels
+choice	2	Maybe...
+choice	2	No...
+choice	2	More Options
+choice	2	I don’t think that
+choice	2	I am
+choice	2	Have Thassia suck your dick
+choice	2	Cum in Thassia
+choice	2	Cum in Thassia's pussy
+choice	2	Switch to Kore's pussy
+choice	2	Switch to Thassia's pussy
+choice	2	What are favors?
+choice	2	Protect \C[4][10 Esteem]
+choice	2	Harass \C[4][20 Esteem]
+choice	2	Support \C[4][1000 credits]
+choice	2	How’s our guild hall?
+choice	2	Courtesan’s Guild
+choice	2	The Imperials
+choice	2	Traveler’s Mandate
+choice	2	You did well
+choice	2	That was anti-climatic
+choice	2	Thought we were supposed to be the cavalry?
+choice	2	At least you two are okay
+choice	2	What were you going here?
+choice	2	That's a lie
+choice	2	I'll believe you
+choice	2	Shoot them
+choice	2	Interrogate them
+choice	2	Who are you working for?
+choice	2	Try beating them a bit
+choice	2	Execute them
+choice	2	\C[3][PER 4] Find the shooter
+choice	2	\C[3][ATH 5] Rescue the wounded
+choice	2	Shoot back
+choice	2	Make a run for it
+choice	2	We can ask the Stormbreakers
+choice	2	We can ask the Iron Cartel
+choice	2	We can ask the Old Watch
+choice	2	We can ask the Mandate
+choice	2	We can ask the Progressives
+choice	2	We can ask the Traditionalists
+choice	2	I see
+choice	2	Very impressive
+choice	2	You're cheating on me?
+choice	2	Try to reason with him
+choice	2	Shitty
+choice	2	Pretty good, all told
+choice	2	Congratulations
+choice	2	I haven’t heard
+choice	2	How are you going to be king?
+choice	2	How does being king help?
+choice	2	What does the throne do?
+choice	2	Gray
+choice	2	\C[3][CHA 6] Try to charm him
+choice	2	\C[3][PER 6] Steal his keycard
+choice	2	I need to see Gray
+choice	2	\C[3][TEC 6] Hack it
+choice	2	\C[3][ATH 6] Jump on it
+choice	2	We're here to see Gray
+choice	2	Gray's expecting us
+choice	2	Just sightseeing
+choice	2	Takov, his logistics chief
+choice	2	Takov, head smuggler
+choice	2	Takov, data thief
+choice	2	Nobody in particular
+choice	2	No. Also, fuck you
+choice	2	Wut
+choice	2	You’re lying
+choice	2	Ask Thassia
+choice	2	What does it do?
+choice	2	And if we refuse?
+choice	2	Agree to the terms, but Thassia comes with us
+choice	2	Agree to the terms, and Thassia stays
+choice	2	[Lie] Well enough
+choice	2	[Truth] It was a trap
+choice	2	[Lie] We killed Gray and retrieved your item
+choice	2	[Lie] Gray escaped but we got the relic
+choice	2	[Lie] Gray wasn’t there but we got the relic
+choice	2	[Truth] Actually, it was a trap
+choice	2	[Truth] Gray wanted to deceive you
+choice	2	[Lie] We were attacked but got the relic
+choice	2	The Third Division facility 
+choice	2	Isutyr’s brother
+choice	2	Decimation devices?
+choice	2	Do you actually expect me to work a day job?
+choice	2	What does the Oathstone do?
+choice	2	What oath am I taking?
+choice	2	If I refuse?
+choice	2	Ask your companions
+choice	2	Make a decision
+choice	2	Swear by the Oathstone
+choice	2	What do you want me to do?
+choice	2	Why are the Imperials attacking the cults?
+choice	2	Why is Revel there?
+choice	2	The Benefactor
+choice	2	Still alive, huh?
+choice	2	You’re the Benefactor?!
+choice	2	The Benefactor is outside
+choice	2	Why are you here?
+choice	2	You keep calling me herald
+choice	2	Where is Eagle?
+choice	2	The S-narsum
+choice	2	Hand over the data pad
+choice	2	Tell them you’re on their side
+choice	2	Try to surrender
+choice	2	You did your best
+choice	2	Your best wasn’t good enough
+choice	2	I'd rather not
+choice	2	Talk about what?
+choice	2	Who is this General?
+choice	2	Are we expecting trouble?
+choice	2	Are they familiar with the Guild?
+choice	2	I’m a Facilitator
+choice	2	My name is... 
+choice	2	Don’t announce me at all
+choice	2	I think you’re mistaken
+choice	2	She’s a lovely person
+choice	2	How did you know?
+choice	2	Your blood?
+choice	2	They’re the Loveless
+choice	2	We don’t know who they are
+choice	2	Tommasi?
+choice	2	A little too late
+choice	2	Yeah, we're square
+choice	2	You still owe me one
+choice	2	Unify the guild as Dominarch
+choice	2	The guild hall bombing and the pet store ambush
+choice	2	State of the Guild
+choice	2	The Loveless
+choice	2	Reveal your decision
+choice	2	You...
+choice	2	Yes, tell me
+choice	2	I can’t trust you
+choice	2	I don’t care
+choice	2	The Wound
+choice	2	Machine gods? AI? Singularity?
+choice	2	Our universe
+choice	2	What is that music?
+choice	2	The Oathstone prophecy
+choice	2	Who ordered the attack on the Guild Dame?
+choice	2	Why am I so important?
+choice	2	CONTROL
+choice	2	You love to monologue
+choice	2	Why?
+choice	2	For what purpose?
+choice	2	I don’t believe you
+choice	2	\C[3][PER 6] Learn a secret of vision
+choice	2	\C[3][CHA 6] Learn a secret of the heart
+choice	2	\C[3][ATH 6] Learn a secret of the body
+choice	2	\C[3][TEC 6] Learn a secret of the machine
+choice	2	Take his hand
+choice	2	Refuse his offer
+choice	2	I feel the same way
+choice	2	I’m glad you’re glad
+choice	2	What's coming?
+choice	2	Probably, but I don’t mind
+choice	2	Give her a kiss
+choice	2	It’s cheesy as hell
+choice	2	No, why?
+choice	2	I might be
+choice	2	I’m alright
+choice	2	Could be better
+choice	2	Pretty shit, truth be told
+choice	2	I’m not mad at you
+choice	2	It’s overwhelming
+choice	2	You as a queen is funny
+choice	2	Promise her
+choice	2	We’re a confusing bunch
+choice	2	Hah, doubt it
+choice	2	And?
+choice	2	You’re leaving?
+choice	2	\C[3][PER 3] Steal it
+choice	2	\C[3][PER 4] Steal it
+choice	2	\C[3][ATH 3] Rough her up
+choice	2	\C[3][ATH 4] Rough her up
+choice	2	Interject that they're at least half sisters
+choice	2	Treasury?
+choice	2	Take the gold
+choice	2	Refuse the gold
+choice	2	Does she?
+choice	2	Why not stay a while?
+choice	2	Wish them a good journey 
+choice	2	Stay at the Guild Hall
+choice	2	How are your rooms?
+choice	2	Talk to Alyssa privately
+choice	2	Talk to Alexa privately
+choice	2	\C[3][CHA 5] Charm her
+choice	2	Shove your dick in
+choice	2	Keep going
+choice	2	Move to something else
+choice	2	Shove the dildo in
+choice	2	\I[551]Massage Parlor
+choice	2	You enjoy giving massages?
+choice	2	I’m not going anywhere
+choice	2	Try?
+choice	2	It cost too much for that
+choice	2	Sure does
+choice	2	Better than satisfactory
+choice	2	Could've been better
+choice	2	Ehhh
+choice	2	You need to
+choice	2	No, hold onto it
+choice	2	It’s your choice
+choice	2	It felt really nice
+choice	2	It wasn’t for me
+choice	2	It was shit
+choice	2	Share a secret
+choice	2	What about the reward for getting you in?
+choice	2	What kind of reward?
+choice	2	What’s in the Tome?
+choice	2	What’s this library?
+choice	2	Who’s the Librarian?
+choice	2	How do we find your book?
+choice	2	We’re looking for a book
+choice	2	The Hollyhock Tome
+choice	2	Tell her your real name
+choice	2	Tell her a fake name
+choice	2	Give her a knowing smile
+choice	2	Offer to help with setting up camp
+choice	2	Offer to watch
+choice	2	We got the wrong books
+choice	2	Can you help us?
+choice	2	Charm him
+choice	2	What's with the religious books?
+choice	2	\C[3][CHARISMA 1] Charm
+choice	2	\C[3][CHARISMA 3] Charm
+choice	2	\C[3][CHARISMA 5] Charm
+choice	2	Tell me about yourself
+choice	2	Why the Hollhock Tome?
+choice	2	How do you know the library?
+choice	2	About the page bot
+choice	2	About my reward
+choice	2	Give her a book
+choice	2	A place to rest
+choice	2	Give her the third volume
+choice	2	Touch her
+choice	2	Leave her alone
+choice	2	Attempt to carry her back comfortably
+choice	2	Drag her back like a sack
+choice	2	Investigate the area
+choice	2	Read a page from the beginning
+choice	2	Read a page from the middle
+choice	2	Read a page from the end
+choice	2	Yes \C[3][Give Nova the book]
+choice	2	No \C[3][Keep the book]
+choice	2	Other rewards
+choice	2	Nope, that’s it
+choice	2	Progress on the book
+choice	2	Her goal
+choice	2	Tech Training
+choice	2	\C[3][Athletics 1] Climb
+choice	2	\C[3][Athletics 3] Climb
+choice	2	\C[3][Athletics 5] Climb
+choice	2	\C[3][PERCEPTION 1] Enter
+choice	2	\C[3][PERCEPTION 3] Enter
+choice	2	\C[3][PERCEPTION 5] Enter
+choice	2	\C[3][TECHNOLOGY 1] Hack
+choice	2	\C[3][TECHNOLOGY 3] Hack
+choice	2	\C[3][TECHNOLOGY 5] Hack
+choice	2	I’m not a courtesan
+choice	2	Creampie doggy
+choice	2	Creampie cowgirl
+choice	2	Receive cunninglingus 
+choice	2	Stop The Bandits
+choice	2	Stay and help the traders
+choice	2	Give chase with the entire fleet
+choice	2	Split the fleet, leaving the medical ship
+choice	2	Tell her it's a bit bland
+choice	2	Tell her it's perfect
+choice	2	\C[3][Noble] Kiss it
+choice	2	Fistbump it
+choice	2	I'm not an errand boy
+choice	2	I'll put in a good word for you
+choice	2	If Diana said so...
+choice	2	Know what?
+choice	2	I think you're lying
+choice	2	You need to turn yourself in
+choice	2	You need to get out of town
+choice	2	\C[3][Kill him and loot the room]
+choice	2	Pay me, and I'll let you go
+choice	2	\C[3][Charisma 2] Convince him
+choice	2	\C[3][Athletics 1] "Convince" him
+choice	2	Let's try another way
+choice	2	No, let's do it another way
+choice	2	By killing you in self defense
+choice	2	Nevermind, let's go another way
+choice	2	I'll kill you
+choice	2	I'll make you wish you had
+choice	2	Nevermind, let's try something else
+choice	2	Let me talk to them
+choice	2	Resort to violence
+choice	2	\C[3][Athletics 2] Rough them up
+choice	2	\C[3][Street Thug] Talk in a language they understand
+choice	2	Try to intimidate them
+choice	2	Try to reason with them
+choice	2	Commercial District
+choice	2	No, why would they?
+choice	2	Your money's good
+choice	2	They hate 'em
+choice	2	Give him directions
+choice	2	An apology is all I get?
+choice	2	The original sum is fine
+choice	2	I have the heirlooms
+choice	2	It was the right thing to do
+choice	2	Seemed like a fun distraction
+choice	2	Because I wanted you to like me
+choice	2	Money
+choice	2	Leave now
+choice	2	\C[3][Noble] Kiss her hand
+choice	2	Refuse it
+choice	2	Tell me more about the Goada
+choice	2	Are you up for some fun?
+choice	2	Huh?
+choice	2	Give her your hand
+choice	2	A mean way
+choice	2	Where are the Goada?
+choice	2	I thought your people left
+choice	2	What is the tattoo on your head?
+choice	2	That's... racist
+choice	2	I accept your apology
+choice	2	What else do you have?
+choice	2	You're married?!
+choice	2	Oh... okay
+choice	2	Well... I won't say anything...
+choice	2	Spend time with her
+choice	2	Ask for a date
+choice	2	I do like you... sincerely
+choice	2	Only one way to find out
+choice	2	About security...
+choice	2	Spar
+choice	2	[Mercenary] I have some advice
+choice	2	[Street Thug] I have some advice
+choice	2	[Corp Floater] I have some advice
+choice	2	[Courtesan] I have some advice
+choice	2	Uh... we need more security?
+choice	2	I appreciate that
+choice	2	You don’t have to
+choice	2	Group sex
+choice	2	With Thassia
+choice	2	With Kaywin
+choice	2	Don’t be nervous
+choice	2	Yeah, we're friends
+choice	2	No, we're just coworkers
+choice	2	Nena's warehouse
+choice	2	Flirt with him
+choice	2	About your offer...
+choice	2	I wonder what you can do in a room
+choice	2	Let's fuck in public
+choice	2	Depends on the pain
+choice	2	Yes please
+choice	2	I'll skip the tour
+choice	2	Do as she says
+choice	2	Hesitate
+choice	2	Take the whip
+choice	2	Let her keep it
+choice	2	Whip her
+choice	2	Order her to lay on the floor
+choice	2	Legs
+choice	2	Belly
+choice	2	Ass
+choice	2	Breasts
+choice	2	Force your dick into her mouth
+choice	2	Go back to whipping her
+choice	2	Whip her until she speeds up
+choice	2	Facefuck her roughly
+choice	2	Order her onto her knees
+choice	2	Drag her onto her knees
+choice	2	Whip her 
+choice	2	Fuck her pussy
+choice	2	Fuck her ass
+choice	2	I'm not reading into it
+choice	2	What if I was?
+choice	2	Ow!
+choice	2	Try to thrust
+choice	2	I think I want to come in your mouth
+choice	2	I think I NEED to come in your mouth
+choice	2	With Kore
+choice	2	I'll pass for now...
+choice	2	Continue with the handjob
+choice	2	Let's continue with this
+choice	2	What the fuck!
+choice	2	That was rude
+choice	2	I think I'm done
+choice	2	I'll need time
+choice	2	Push her against the wall
+choice	2	Lift her up
+choice	2	Money 
+choice	2	Power
+choice	2	Everything
+choice	2	You're hired
+choice	2	I'll think about it.
+choice	2	Can I... work one of the booths?
+choice	2	Men
+choice	2	Women
+choice	2	Surprise me
+choice	2	Put your dick in her
+choice	2	Cum on her mound
+choice	2	Give it some pussy
+choice	2	Floor 19 - Programming
+choice	2	Floor 20 - Programming
+choice	2	Floor 21 - HR
+choice	2	Floor 39 - CEO office
+choice	2	Floor 80 - Penthouse
+choice	2	Eat with someone
+choice	2	Istuyr
+choice	2	Order something
+choice	2	Level 3 encounter 
+choice	2	Level 4 encounter 
+choice	2	Level 5 encounter
+choice	2	Level 6 encounter
+choice	2	You need better material
+choice	2	Train me in Technology
+choice	2	Train me in Technology [lv 2]
+choice	2	Train me in Technology [lv 3]
+choice	2	Yup, that's the rule
+choice	2	It's no true at all
+choice	2	Train me in Perception
+choice	2	Train me in Perception [Lv 2]
+choice	2	Train me in Perception [Lv 3]
+choice	2	Train me in Charisma
+choice	2	Train me in Charisma [Lv 2]
+choice	2	Train me in Charisma [Lv 3]
+choice	2	Train me in Athletics
+choice	2	Train me in Athletics [Lv 2]
+choice	2	Train me in Athletics [Lv 3]
+choice	2	Upgrade Facilities
+choice	2	Upgrade Staff
+choice	2	Rename Guild Hall
+choice	2	Upgrade Facilitator Room
+choice	2	Administrative
+choice	2	Sanitation
+choice	2	What about my discount?
+choice	2	Tell him to fuck off
+choice	2	Give him a discount
+choice	2	Need to talk to you about Bea
+choice	2	That's too much
+choice	2	Pay him
+choice	2	Let's go to the meet
+choice	2	End the Guild's Civil War
+choice	2	Better than good
+choice	2	Not so good
+choice	2	Follow my lead
+choice	2	You're a good leader
+choice	2	What are the guild ranks?
+choice	2	How big is the guild?
+choice	2	What is a guild dame?
+choice	2	Are there men in the guild?
+choice	2	What do the Traditionalists believe in?
+choice	2	What do the Progressives believe in?
+choice	2	Not really, no
+choice	2	This wasn’t just for tea?
+choice	2	I probably shouldn’t have brought all this lube
+choice	2	\C[3][Charisma 2] Embellishment
+choice	2	I haven't gotten to know them yet
+choice	2	They seem hardworking, and skilled
+choice	2	I can't say I care much 
+choice	2	They're simple whores and beneath me
+choice	2	How bad could it get?
+choice	2	Which side are you on?
+choice	2	Including you?
+choice	2	Ask more about the Travelers
+choice	2	Wait
+choice	2	What are their “ties” with the guild?
+choice	2	She's an elf?
+choice	2	She's not human?
+choice	2	Why do the Travelers want her?
+choice	2	Where is she going to stay?
+choice	2	Do the Travelers have the authority to arrest her?
+choice	2	I don't like this
+choice	2	I'm fine with this
+choice	2	Yes, I am
+choice	2	I'm not her pet...
+choice	2	Read it
+choice	2	I want to be predatory
+choice	2	Easy (no trauma effects)
+choice	2	Hard (trauma effects)
+choice	2	I would like to choose
+choice	2	Pick for me
+choice	2	Lie
+choice	2	Give it to Antwoot
+choice	2	Didn't want my fingerprints on it
+choice	2	I was afraid to touch it
+choice	2	Show her
+choice	2	Just nod
+choice	2	Console them
+choice	2	Rebuke them
+choice	2	Pretend to be asleep
+choice	2	Answer her
+choice	2	Take at look at it
+choice	2	Wish her good luck
+choice	2	Why are you keeping us here?
+choice	2	Why were we chosen?
+choice	2	Will you let us out?
+choice	2	Why are you forcing us to fight?
+choice	2	Hard to imagine you in a dress
+choice	2	Do they usually disarm guests?
+choice	2	I didn't know you like reading
+choice	2	\C[3][Technology 2] Turn off lights
+choice	2	\C[3][Progressive 2] Convince
+choice	2	\C[3][Technology 2] Hack the console
+choice	2	\C[3][Tradionalists 2] Convince
+choice	2	What about us?
+choice	2	I've lived here a long time
+choice	2	I'm new to the city
+choice	2	Does this make me some kind of chosen one?
+choice	2	What if I refuse?
+choice	2	Give me some time
+choice	2	Eh....
+choice	2	It's been shit
+choice	2	Show her your weapons
+choice	2	Activate sprinklers
+choice	2	Watering log 1221
+choice	2	"Means for doing so?"
+choice	2	What do I get?
+choice	2	Who do you support in the guild?
+choice	2	I don't like drones
+choice	2	I fucking love drones
+choice	2	What do you mean?
+choice	2	Not a lot
+choice	2	I know a bit
+choice	2	A lot
+choice	2	\C[3][PER 4] You look nervous
+choice	2	\C[3][CHA 5] It’d be rude to leave early...
+choice	2	\C[3][Stormbreaker 40] Why?
+choice	2	Alright...
+choice	2	Was that ever in question?
+choice	2	Is that a bad thing?
+choice	2	You gave us a bomb
+choice	2	Don't ever lie to me again
+choice	2	Did the bug work?
+choice	2	Why would the Mandate intervene?
+choice	2	I want no part in this
+choice	2	What’s this on the floor?
+choice	2	Is everything alright?
+choice	2	Play ignorant
+choice	2	Be honest
+choice	2	\C[3][Charm 4] Convince her otherwise
+choice	2	\C[3][Perception 3] Convince her otherwise
+choice	2	Lie outright
+choice	2	Confess
+choice	2	I plan on supporting the Progressives
+choice	2	I plan on supporting the Traditionalists
+choice	2	I plan on re-unifying the guild
+choice	2	I plan on taking power for myself
+choice	2	I have no plans
+choice	2	Look around for cameras
+choice	2	Refuse to hand over your weapons
+choice	2	Relinquish your weapons
+choice	2	Escort me there
+choice	2	What are you looking for?
+choice	2	Where are you from?
+choice	2	We've met before
+choice	2	I'm here for something else
+choice	2	\C[3][200 Credits] Pay her
+choice	2	\C[3][Athletics 2] Intimidate her
+choice	2	You like it here?
+choice	2	Who do you work for?
+choice	2	\C[3][1000 Credits] Bribe her
+choice	2	\C[3][Charisma 2] Convince her
+choice	2	\C[3][Perception 1] Break her down
+choice	2	\C[3][Technology 1] Steal her data
+choice	2	Threaten her
+choice	2	Is that your real name?
+choice	2	Imitate Istuyr’s bow
+choice	2	Remain standing
+choice	2	Interrupt
+choice	2	\C[3][Background] Answer honestly
+choice	2	I'm mostly a pacifist
+choice	2	I don't remember
+choice	2	Yeah I don't know either
+choice	2	We all need food
+choice	2	I'm right here
+choice	2	I don’t think you need to be more drunk
+choice	2	Let’s try it and see
+choice	2	What is that?
+choice	2	Why should I?
+choice	2	I don’t even want you here...
+choice	2	\C[3][Charisma 4] Offer him an alternative
+choice	2	\C[3][Athletics 3] Intimidate him
+choice	2	Pay him 8,000 credits as bribe
+choice	2	Assault him
+choice	2	What do you want?
+choice	2	I'm not in the mood
+choice	2	Ride me
+choice	2	Let me fuck your ass
+choice	2	Relax and let her work
+choice	2	Throatfuck her
+choice	2	Come on her face
+choice	2	Come on her ass
+choice	2	Creampie her
+choice	2	Slap her ass
+choice	2	Finger her ass
+choice	2	Play with her vagina
+choice	2	Play with her breasts
+choice	2	Show lore intro
+choice	2	Continue to character creation
+choice	2	Return to title menu
+choice	2	You sell GenModded animals?
+choice	2	Adopt a pet
+choice	2	Adopt a dog
+choice	2	Adopt a Genmod dog
+choice	2	Adopt a cat
+choice	2	Freddie
+choice	2	Buddy
+choice	2	Summer
+choice	2	Jas
+choice	2	Holly
+choice	2	Scraggs
+choice	2	Manny
+choice	2	Fabio
+choice	2	Fight in the Arena
+choice	2	Rules
+choice	2	Not now
+choice	2	Amatuer I \C[3][100 Creds]
+choice	2	Amatuer I \C[3][100 creds]
+choice	2	Amatuer II \C[3][200 creds]
+choice	2	Amatuer III \C[3][300 creds]
+choice	2	\C[3][PERCEPTION 1] Pickpocket him
+choice	2	What’s the Seafoam Throne?
+choice	2	What do you want with it?
+choice	2	How are we stealing it?
+choice	2	Again, why us?
+choice	2	\C[3][Street Thug] Right...
+choice	2	\C[3][Grifter] Right...
+choice	2	\C[3][Mercenary] Right...
+choice	2	\C[3][PER 3] Right...
+choice	2	I don't have time for this
+choice	2	Alright, I can chill
+choice	2	A drink sounds good
+choice	2	I don't drink
+choice	2	What favor?
+choice	2	Who?
+choice	2	I know where it is
+choice	2	Adventurers?
+choice	2	Linus sounded confident
+choice	2	Linus shouldn't be trusted
+choice	2	Why would the attacker leave it there?
+choice	2	How do we know it isn’t from Voss?
+choice	2	Sounds too good to be true
+choice	2	Oh?
+choice	2	Go on
+choice	2	Why Shrike?
+choice	2	Tell her what you know
+choice	2	[Lie] Play ignorant
+choice	2	\C[3][Shaper] Was that...
+choice	2	\C[3][Cults] Was that...
+choice	2	Who the HELL was that?
+choice	2	I was hoping you'd find out
+choice	2	Sex. Some kinky shit.
+choice	2	Test log #245
+choice	2	Anomaly M1099
+choice	2	Change Trauma settings
+choice	2	Trauma Tutorial Doc
+choice	2	Services
+choice	2	Change classes
+choice	2	Purchase items
+choice	2	Change anatomy
+choice	2	Change appearance 
+choice	2	Augments
+choice	2	Can you change my anatomy?
+choice	2	Change to penis
+choice	2	Change to vagina + tits
+choice	2	Purchase for C1000
+choice	2	Quickened Legs
+choice	2	Dense Muscles
+choice	2	Eye Implants
+choice	2	So this is where the money went
+choice	2	How are you acclimating? 
+choice	2	My focus is on the Guild
+choice	2	My focus is my own concern
+choice	2	The Guild Civil War
+choice	2	The Coming Storm
+choice	2	Iron and Velvet
+choice	2	The Abyss
+choice	2	The Bloody Hawk
+choice	2	We should stay neutral for now
+choice	2	We should support the Progressives
+choice	2	We should support the Traditionalists
+choice	2	We should look out for ourselves
+choice	2	Stormbreakers Task 6
+choice	2	Iron Cartel Task 6
+choice	2	Traveler's Mandate Task 3
+choice	2	Old Watch Task 6
+choice	2	The Old Watch Task 1
+choice	2	The Old Watch Task 2
+choice	2	We should support Gregarion
+choice	2	We can use Gregarion
+choice	2	We should break off ties with Gregarion
+choice	2	I will support his claim
+choice	2	I don't support his claim
+choice	2	The killer is doing a public service
+choice	2	Let's not jump to conclusions
+choice	2	He’s too dangerous to be left alone
+choice	2	We’re no match for him
+choice	2	We should trust the Watch
+choice	2	Revel’s aid is too useful to turn down
+choice	2	Revel is too dangerous to work with
+choice	2	I'm fine
+choice	2	I'm... not so sure
+choice	2	We've come this far...
+choice	2	We have other priorities...
+choice	2	Is war likely?
+choice	2	We've chosen our side
+choice	2	Gregarion's not our business
+choice	2	We should be on his good side
+choice	2	I agree, war's bad for business
+choice	2	I agree, war is destructive
+choice	2	I don't agree, war brings change
+choice	2	I don't agree, war brings opportunity
+choice	2	Ask him about the incubators
+choice	2	[Lie] Ask about buying an incubator
+choice	2	So S-Narsum needs live human subjects?
+choice	2	What does S-Narsum do?
+choice	2	We should probably kill you
+choice	2	How did you find out?
+choice	2	How can I trust you?
+choice	2	I have a feeling Miranda knew we were coming
+choice	2	Confront Mitty
+choice	2	Assault Mitty
+choice	2	How much blood?
+choice	2	Threaten him
+choice	2	Accept his answer
+choice	2	You going to be alright?
+choice	2	It's just a pinprick, you'll be fine
+choice	2	He should've told us
+choice	2	That wasn’t necessary
+choice	2	What kind of game are you playing?
+choice	2	Why don’t you remember?
+choice	2	Check logs
+choice	2	Expedition Log 2.455
+choice	2	Expedition Log 2.478
+choice	2	Expedition Log 2.500
+choice	2	Memory wipes?
+choice	2	Isutyr's brother?
+choice	2	Failsafes?
+choice	2	Try to buy the databank
+choice	2	Attack him and his guards
+choice	2	Use the 100k Dejah gave you.
+choice	2	Try to negotiate
+choice	2	Try to save Dejah some money
+choice	2	Try to grift the Stormbreakers
+choice	2	No deal
+choice	2	\C[3][Tech 1] Check it
+choice	2	Confront Sly
+choice	2	Inform the Old Watch later
+choice	2	Ask about the state of the Guild
+choice	2	Ask about Tomassi
+choice	2	He's selling you out
+choice	2	Allow them to escort you out
+choice	2	Fight them
+choice	2	Attack Nael and Tomassi
+choice	2	Accept his deal
+choice	2	Crasher nest?
+choice	2	You’re not letting me past?
+choice	2	Tell me about this checkpoint
+choice	2	Pass the checkpoint
+choice	2	Why am I so special?
+choice	2	Do you know the way to the Valley of Pillars?
+choice	2	We’re looking for someone
+choice	2	Any idea where it is?
+choice	2	How does a teleporter work?
+choice	2	Ask about the Phoenix King
+choice	2	Ask about where she’s from
+choice	2	Ask about her career
+choice	2	What are your ambitions?
+choice	2	How can you help me?
+choice	2	What do you need from me?
+choice	2	Let me think on it
+choice	2	Shake her hand
+choice	2	Don't shake her hand
+choice	2	Kiss her back
+choice	2	That's good with me
+choice	2	Sorry, not right now
+choice	2	I'm not sure
+choice	2	Security checkpoints
+choice	2	No safety rails?
+choice	2	\C[3][Noble] Lie
+choice	2	\C[3][Charm 4] Lie
+choice	2	I want to go inside that building.
+choice	2	Bribe him
+choice	2	\C[3][Athletics 2] Climb
+choice	2	Reveal blackmail information
+choice	2	Yes, money would be good
+choice	2	Ask for Bea's affiliate slot
+choice	2	You run Kumo Media
+choice	2	Tell him
+choice	2	Accept
+choice	2	Let loose and party
+choice	2	Try to stay in control
+choice	2	What's with the constables?
+choice	2	Where is the killer?
+choice	2	It’s a waste of time
+choice	2	Discussed philosophy
+choice	2	We’re courtesans
+choice	2	I’ve got questions
+choice	2	Do you know who killed you?
+choice	2	Why would someone kill you?
+choice	2	How did you die?
+choice	2	Take off your own clothes
+choice	2	Ask for a volunteer from the party
+choice	2	Ask for another option
+choice	2	Maybe?
+choice	2	The universe is deterministic
+choice	2	The entity is omniscient
+choice	2	The universe is not deterministic
+choice	2	The entity is not omniscient
+choice	2	You tried to kill us
+choice	2	You're insane
+choice	2	I'm done with you
+choice	2	No hard feelings
+choice	2	What's going on?
+choice	2	You owe me answers
+choice	2	You lied to me
+choice	2	Who are these men?
+choice	2	Let me think
+choice	2	Are you hitting on me?
+choice	2	Give him a blowjob
+choice	2	Let him eat your pussy
+choice	2	Fuck him
+choice	2	Cum in my mouth
+choice	2	Cum on my tits
+choice	2	Cum in my pussy
+choice	2	Where was that?
+choice	2	Nod and grunt
+choice	2	Grunt at her
+choice	2	Excuse me?
+choice	2	They are amphibians
+choice	2	They are lizards
+choice	2	They are space aliens
+choice	2	You’ve had too much to drink
+choice	2	Let’s get another round
+choice	2	That’s not at all what I had in mind
+choice	2	Yup, let’s go fuck
+choice	2	So.. what does Windress mean?
+choice	2	It suits you
+choice	2	It doesn't suit you
+choice	2	There's more to you than you let on
+choice	2	You're pretty straightforward
+choice	2	Because everybody does
+choice	2	I have a feeling
+choice	2	A glow?
+choice	2	What's it look like?
+choice	2	How do you eat so much
+choice	2	This is good
+choice	2	I'm not a fan
+choice	2	I'll get them done
+choice	2	How 'bout you fuck yourself
+choice	2	Explain what happened
+choice	2	I am you
+choice	2	I am a friend
+choice	2	A puppetmaster
+choice	2	Rotate carrots into feed
+choice	2	Schedule vent purge
+choice	2	Initiate experiment
+choice	2	Log 22-78
+choice	2	Log 22-90
+choice	2	Search the desk
+choice	2	Is Isabell still in there?
+choice	2	What is the Seventh Sun?
+choice	2	Where is Takeshi Nona?
+choice	2	Imperial Intervention in Zimalaya: Pt 1
+choice	2	Imperial Intervention in Zimalaya: Pt 2
+choice	2	Imperial Intervention in Zimalaya: Pt 3
+choice	2	Imperial Intervention in Zimalaya: Pt 4
+choice	2	Do you think we ever died in there?
+choice	2	Hold my tongue. 
+choice	2	Do you think we died in there?
+choice	2	Do you think we've died before?
+choice	2	If we can
+choice	2	I don't think that's a good idea
+choice	2	Why have you been reviving us?
+choice	2	Why do you want the Memory dead?
+choice	2	Why keep us in a simulation? 
+choice	2	Ask anyway
+choice	2	I have other questions
+choice	2	I didn't care about her
+choice	2	I was afraid of losing my arm
+choice	2	I called your bluff
+choice	2	Continue kissing her
+choice	2	Tell her how much she means to you
+choice	2	I've changed my mind
+choice	2	Pretty low
+choice	2	Pretty good
+choice	2	I have no idea
+choice	2	Avoid her
+choice	2	Why does Vixone want us to fight you?
+choice	2	Why tell me the Weaver's story?
+choice	2	You said there was a visitor inside me?
+choice	2	Accept this answer
+choice	2	Don't accept this answer
+choice	2	Floor BX20
+choice	2	We attack Vixone tomorrow
+choice	2	We fight Isabell
+choice	2	Ask her for the number
+choice	2	It's not my fault
+choice	2	Where are the others?
+choice	2	What now?
+choice	2	Then fucking kill me
+choice	2	Nothing I can do about that
+choice	2	No more
+choice	2	I have more
+choice	2	We don't have IDs
+choice	2	It's the right choice
+choice	2	It's the wrong choice
+choice	2	Yeah, I think so
+choice	2	The dead don't care
+choice	2	Then stop pretending
+choice	2	Keep at it
+choice	2	Guidance Commission?
+choice	2	What happens next?
+choice	2	Knock on the door
+choice	2	Assault the room
+choice	2	Blackmail
+choice	2	Send the content to her omni
+choice	2	Yeah I don't know
+choice	2	Try to reason with her
+choice	2	Boast
+choice	2	You're a big fan?
+choice	2	Did it for Kaywin
+choice	2	Do we need high security?
+choice	2	We’ve got you covered
+choice	2	Step forward and fight Isabell
+choice	2	Stab Vixone while her back's turned. 
+choice	2	Use the soul jar
+choice	2	Fucker...
+choice	2	Need a new window
+choice	2	You're too hard on yourself
+choice	2	I expected better
+choice	2	Activate overlay
+choice	2	Log 2427
+choice	2	Log 2465
+choice	2	Male
+choice	2	Female
+choice	2	You alright?
+choice	2	Read personal emails
+choice	2	Employee profiles
+choice	2	Programming
+choice	2	HR
+choice	2	Management
+choice	2	Morgana Mitty
+choice	2	Alexan Tao
+choice	2	Eloise Fleming
+choice	2	The money
+choice	2	The power
+choice	2	Free sex
+choice	2	A bribe
+choice	2	Connections
+choice	2	Grin and wink
+choice	2	Understood
+choice	2	Sure...
+choice	2	[Give 1 credit] Here you go
+choice	2	Drunk
+choice	2	Durunk
+choice	2	Banana
+choice	2	Of course not
+choice	2	You have something...
+choice	2	Offer her a napkin
+choice	2	Make a joke
+choice	2	Don't embarrass yourself
+choice	2	I just want to sleep
+choice	2	Tell her to use your name
+choice	2	Overhead camera
+choice	2	Isometric camera
+choice	2	First-person camera
+choice	2	3D default
+choice	2	3D disable
+choice	2	3D enable
+choice	2	\C[3][Cultist] I think I've seen you around
+choice	2	\C[3][Three Moons 3] Have we met before?
+choice	2	\C[3][Shaper] I know your face...
+choice	2	What's that?
+choice	2	Pay a bribe [50 credits]
+choice	2	What kind of evidence?
+choice	2	Isn’t that your job?
+choice	2	\C[3][Technology 1] Talk about the part she’s working on
+choice	2	\C[3][Charisma 3] Ask her why she’s here when there’s no customers
+choice	2	Suggest a diversion
+choice	2	I’ve got a bed in the guild house
+choice	2	Wow that was easy
+choice	2	Ask about the mercantile freeze
+choice	2	Where’s your boss?
+choice	2	I know Tanka is the narsum smuggler
+choice	2	\C[3][Athletics 1] Intimidate her
+choice	2	\C[3][Perception 1] Talk about the car she’s working on
+choice	2	\C[3][Charisma 2] Charm her
+choice	2	\C[3][Technology 1] Discuss the missing parts
+choice	2	Accuse her
+choice	2	Say you believe her
+choice	2	Say you think she's lying
+choice	2	I won't hurt him
+choice	2	He's not getting out of this
+choice	2	Appeal to her sense of ethics
+choice	2	Appeal to her fear
+choice	2	\C[3][Technology 2] Try to force the lock
+choice	2	I'm their new Facilitator
+choice	2	Yeah, I can
+choice	2	Wow, really?
+choice	2	She needs a favor
+choice	2	Yeah, I got that
+choice	2	Happy dance with her
+choice	2	Knock
+choice	2	Get in the harness and wait
+choice	2	Activate the camera
+choice	2	Leave it closed
+choice	2	Give dick
+choice	2	Enter the library
+choice	2	What’s in it for me?
+choice	2	Handjob
+choice	2	Blowjob 
+choice	2	Side by side
+choice	2	Cum on pussy
+choice	2	Train me in CHA
+choice	2	Talk to the man
+choice	2	Are you a patient?
+choice	2	You look familiar
+choice	2	Staying out of trouble?
+choice	2	I thought you left?
+choice	2	Kaywin works for us now
+choice	2	Insult the constables
+choice	2	Threaten them reasonably
+choice	2	Try to calm everyone
+choice	2	\C[3][CHA 4] Try to calm everyone
+choice	2	\C[3][ATH 2] Surprise attack
+choice	2	\C[3][TEC 4] Hack their bodycams
+choice	2	\C[3][PER 3] Appeal to Harlock
+choice	2	Enter stand off
+choice	2	\C[3][PER 4] The door...
+choice	2	\C[3][TEC 4] The lock...
+choice	2	\C[3][ATH 3] The ladder..
+choice	2	Check the bodies
+choice	2	You look fucking weird
+choice	2	You look strangely hot
+choice	2	These guys are cartel
+choice	2	What was that about?
+choice	2	You attacked your own people
+choice	2	Why did you save those two boys?
+choice	2	Could've told us first
+choice	2	I don't need this
+choice	2	What is it?
+choice	2	How did you get in the house?
+choice	2	How long have you been stalking her?
+choice	2	Kick him
+choice	2	Let him go
+choice	2	Hand him to the law
+choice	2	Ransom him back
+choice	2	You matter to me too
+choice	2	Oh... thanks
+choice	2	Eat the cupcake
+choice	2	It's good
+choice	2	It's not great
+choice	2	[ATH 2] Kick the bomb
+choice	2	Hit the deck
+choice	2	Stare at the bomb
+choice	2	Do as he says
+choice	2	She's going to make it
+choice	2	Maybe you're right
+choice	2	Kore...
+choice	2	Say nothing...
+choice	2	Fight it!
+choice	2	Let her go
+choice	2	Stop it!
+choice	2	Tell me about the Prog leader
+choice	2	Tell me about the Trad leader
+choice	2	Can I abstain?
+choice	2	The other courtesans?
+choice	2	Supporting either side
+choice	2	Staying neutral
+choice	2	Vote to stay neutral
+choice	2	Vote to support the Traditionalists
+choice	2	Vote to support the Progressives
+choice	2	Abstain from voting
+choice	2	I would never do that
+choice	2	You are strong
+choice	2	You're the one on top
+choice	2	Turn away
+choice	2	You knew we would pass?
+choice	2	Tell them everything
+choice	2	Tell them a lie
+choice	2	The mirrors
+choice	2	Do they show the truth?
+choice	2	What is the price?
+choice	2	Where are my friends?
+choice	2	I call it the Forgotten City
+choice	2	Ask about the Nonas
+choice	2	Ask about the city
+choice	2	I'm sorry?
+choice	2	The hell?
+choice	2	Attack it!
+choice	2	What ARE you?
+choice	2	What is this tower?
+choice	2	I'm looking for...
+choice	2	The valley...
+choice	2	Herald?
+choice	2	What's the price?
+choice	2	[ATH ?] Help with some heavy lifting
+choice	2	[CHA ?] Try to talk your way out
+choice	2	[PER ?] Do some general cleaning
+choice	2	[TEC ?] Try to fix the broken door lock
+choice	2	Refuse to help
+choice	2	Is that... a river?
+choice	2	Stay silent in disbelief
+choice	2	If I don't?
+choice	2	Speak your name
+choice	2	Say a false name
+choice	2	To find Isutyr's kin
+choice	2	To resolve the Guild's Civil War
+choice	2	To obtain great power or wealth
+choice	2	I have no "quest"
+choice	2	To survive
+choice	2	Something else
+choice	2	Her?
+choice	2	I don't understand
+choice	2	Remembrance for who?
+choice	2	What is the Key?
+choice	2	What is the purpose of this place?
+choice	2	Who built these structures?
+choice	2	Who is imprisoned here?
+choice	2	I'm looking for something else
+choice	2	Why did it take forever to climb the tower?
+choice	2	Touch the droid
+choice	2	Try to get a better look at the mural
+choice	2	Tell me about your... daughters
+choice	2	I'm ready to help
+choice	2	What invasion?
+choice	2	You're not with him?
+choice	2	Fo nothing
+choice	2	How did you do that?
+choice	2	Impressive
+choice	2	Ask about the meeting
+choice	2	[Street Thug] Convince him
+choice	2	[Grifter] Tell a story
+choice	2	You ordered some courtesans?
+choice	2	We're Dead Dragons
+choice	2	Uh... wrong floor?
+choice	2	Blame it on the civil war
+choice	2	Say you're filling in
+choice	2	Say you're specialists
+choice	2	\C[3][CHA 4] Congratulations
+choice	2	\C[3][PER 3] About Jack and Revel...
+choice	2	What’s going on here?
+choice	2	Mind telling me?
+choice	2	How does it work?
+choice	2	How did this happen?
+choice	2	The murders...
+choice	2	So, about the Watch...
+choice	2	Mercenary: I was in Zim too
+choice	2	Where is she?
+choice	2	Give him some water
+choice	2	Not that bad
+choice	2	Pretty bad
+choice	2	Interrogate him
+choice	2	Leave him
+choice	2	Put him out of his misery
+choice	2	\C[3][CHA 3] How do I bypass the lockdown?
+choice	2	\C[3][CHA 3] Where is Gray?
+choice	2	\C[3][TEC 3] Slot in a BruteForce key
+choice	2	You should’ve asked for our help
+choice	2	You have nothing to apologize for
+choice	2	I’m disappointed in you
+choice	2	You did what you had to do
+choice	2	We kill Gray
+choice	2	We're not killing Gray
+choice	2	The invasion
+choice	2	\C[3][CHA 5] Tell a believable lie
+choice	2	\C[3][ATH 5] Attempt to intimidate Grejora
+choice	2	\C[3][PER 3] Blame it on him
+choice	2	\C[3][TEC 3] Tell an elaborate lie
+choice	2	I’d love to hear your questions
+choice	2	My apologies, I don’t have time
+choice	2	You’re in danger
+choice	2	Neither
+choice	2	Not my call
+choice	2	It’s the Progressives
+choice	2	It’s the Traditionalists
+choice	2	It’s the Loveless
+choice	2	They're just called rooms...
+choice	2	Have fun...
+choice	2	Let's do it
+choice	2	Warn him of the plot
+choice	2	Yes, sort of
+choice	2	No, not really
+choice	2	Yeah, sure
+choice	2	Uh....
+choice	2	Enjoy your night
+choice	2	Inspect the statues
+choice	2	\C[3][PER 2] Alphas companions
+choice	2	Inspect it
+choice	2	Inspect the room
+choice	2	Explore it
+choice	2	Leave the room
+choice	2	Inspect the equipment
+choice	2	I sense a trap
+choice	2	There's no one here
+choice	2	Father?
+choice	2	Anomaly J1010
+choice	2	Anomaly J3320
+choice	2	Sure, thanks...
+choice	2	No, that's alright
+choice	2	We haven't...
+choice	2	We have...
+choice	2	I know
+choice	2	Tell him of the Stormbreaker plot
+choice	2	Change the subject
+choice	2	It's tied to the Abyss
+choice	2	Good to see you again
+choice	2	And you are?
+choice	2	I remember you
+choice	2	Show your key to the scanner
+choice	2	\C[3][TEC 5] Attempt to hack the door
+choice	2	Call Dala
+choice	2	Are you keeping the guard distracted?
+choice	2	I can't get the door open
+choice	2	Bring him back
+choice	2	Nice place
+choice	2	Suspiciously nice place
+choice	2	Continue to do nothing
+choice	2	That's the Prisoner in the Abyss
+choice	2	Warn him of the invasion
+choice	2	Is this real?
+choice	2	Access
+choice	2	Request a massage
+choice	2	Chat
+choice	2	Massage effects
+choice	2	Special Massages?
+choice	2	From Geist
+choice	2	From Diana
+choice	2	From Zafra
+choice	2	From Windress
+choice	2	From Kore
+choice	2	From Kaywin
+choice	2	From Thassia
+choice	2	From Hatsuo
+choice	2	From Isutyr
+choice	2	From Jasen
+choice	2	Who the FUCK are you?
+choice	2	Defend Alexa
+choice	2	Who is he?
+choice	2	This isn’t the time for this
+choice	2	Is... is that guy missing his head?
+choice	2	Yeah, I mind
+choice	2	Yeah, I did
+choice	2	Nope, just a natural
+choice	2	You were there!
+type	4	Features
+type	4	Momentum
+type	3	Melee
+type	2	Firearm
+type	2	Anomaly
+type	2	Augment
+type	2	Max
+type	1	Armor
+type	1	CombatSkin
+type	1	Medium Firearm
+type	1	Heavy Firearm
+type	1	Clothing
+type	1	Light Armor
+type	1	Medium Armor
+type	1	Heavy Armor
+type	1	Channel
+type	1	Heavy Melee
+type	1	dunno
+type	1	Frontline
+type	1	Heavy
+type	1	Gear
+type	1	Soldier
+type	1	Shaper
+type	1	Support
+type	1	Vigilante
+type	1	General
+type	1	Item Features
+type	1	Unlock
+type	1	Ballistic
+type	1	Missile
+type	1	Shaping
+type	1	Fire
+type	1	Electric
+type	1	Frost
+type	1	Poison
