@@ -37,8 +37,8 @@ Window_Base.prototype.lineHeight = function() {
 };
 
 Window_Base.prototype.standardFontFace = function() {
-    // 汉化：保留 Orbitron 英文外观，中文回退到系统黑体
-    return 'GameFont, "Microsoft YaHei", "Noto Sans SC", SimHei, sans-serif';
+    // 汉化：英文沿用 GameFont(Orbitron)，中文优先使用随包附带的澹雅明体
+    return 'GameFont, "DanyaMingtiA", "Microsoft YaHei", "Noto Sans SC", SimHei, sans-serif';
 };
 
 Window_Base.prototype.standardFontSize = function() {

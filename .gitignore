@@ -14,6 +14,7 @@
 /www/*
 !/www/data/
 !/www/js/
+!/www/fonts/
 
 # data 内只收录 JSON 数据文件（排除原厂附带的 psd/txt/html 等杂项）
 /www/data/*
@@ -21,6 +22,11 @@
 
 /www/js/*
 !/www/js/rpg_windows.js
+
+# fonts 内只收录新增中文字体与 @font-face 样式（不收原厂英文字体）
+/www/fonts/*
+!/www/fonts/gamefont.css
+!/www/fonts/DanyaMingA.ttf
 
 # --- 明确排除的本地/个人数据（根目录已被 /* 忽略，此处仅作说明） ---
 /.workbuddy/
