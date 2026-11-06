@@ -1,0 +1,33 @@
+# 本仓库只收录简体中文化补丁产物，不包含 Steam 游戏本体。
+# 采用白名单：先忽略根目录全部内容，再逐项放行。
+
+/*
+
+# --- 放行的顶层路径 ---
+!/.gitignore
+!/README.md
+!/l10n/
+!/l10n_tools/
+!/www/
+
+# --- www 目录内：只放行汉化数据与字体补丁 ---
+/www/*
+!/www/data/
+!/www/js/
+
+# data 内只收录 JSON 数据文件（排除原厂附带的 psd/txt/html 等杂项）
+/www/data/*
+!/www/data/*.json
+
+/www/js/*
+!/www/js/rpg_windows.js
+
+# --- 明确排除的本地/个人数据（根目录已被 /* 忽略，此处仅作说明） ---
+/.workbuddy/
+/l10n_backup/
+
+# --- 运行日志与临时文件 ---
+debug.log
+Log.txt
+*.tmp
+*.log

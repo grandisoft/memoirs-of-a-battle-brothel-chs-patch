@@ -1,0 +1,13 @@
+需重翻: 69
+  重翻 10/69 成功 10
+  重翻 20/69 成功 20
+  重翻 30/69 成功 30
+  重翻 40/69 成功 40
+  重翻 50/69 成功 50
+  重翻 60/69 成功 60
+重翻成功: 67
+专名/属性统一影响行数: 0
+已写入 H:/SteamLibrary/steamapps/common/Memoirs of a Battle Brothel\l10n\zh_dialog_mt.tsv 共 15372 条
+重翻后仍未翻译: 2
+   14937 '<wrap>Ssss.... Tthhaaa.... P. ' -> '<wrap>Ssss.... Tthhaaa.... P.'
+   15229 '<wrap>KRAG SMAAASH!' -> '<wrap>KRAG SMAAASH！'

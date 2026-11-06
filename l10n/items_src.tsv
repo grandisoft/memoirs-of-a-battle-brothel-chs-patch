@@ -1,0 +1,1927 @@
+0	name	Actors	Diana
+1	name	Actors	Zafra
+2	name	Actors	Windress
+3	name	Actors	Kore
+4	name	Actors	test
+5	name	Actors	Young Eloise
+6	name	Actors	Jon
+7	name	Actors	Kaywin
+8	name	Actors	Thassia
+9	name	Actors	Hatsuo
+10	name	Actors	Isutyr
+11	name	Actors	Jasen
+12	name	Actors	Zafra1
+13	name	Actors	Windress1
+14	name	Actors	Kore1
+15	name	Actors	---Other---
+16	name	Actors	Guard
+17	name	Actors	Turret
+18	name	Actors	Drone
+19	name	Actors	Illusionary Ally
+20	name	Actors	ice_block
+21	name	Actors	Ice Fiend
+22	name	Actors	Greater Illusion
+23	name	Actors	Isabell
+24	name	Actors	Explosion
+25	name	Actors	Jago
+26	name	Actors	Freddie
+27	name	Actors	Buddy
+28	name	Actors	Summer
+29	name	Actors	Jas
+30	name	Actors	Holly
+31	name	Actors	Scraggs
+32	name	Actors	Manny
+33	name	Actors	Guild House
+34	name	Actors	Pearl
+35	name	Actors	Fabio
+36	name	Actors	STF Captain
+37	name	Actors	STF Trooper
+38	name	Actors	Shrike
+39	name	Actors	Enraged Zafra
+40	name	Actors	Medical Drone
+41	name	Actors	Flamethrower Drone
+42	name	Actors	Iceguard Drone
+43	name	Actors	Boltslinger Drone
+44	name	Actors	Decoy
+45	name	Armors	Shield
+46	name	Armors	Hat
+47	name	Armors	Cloth
+48	name	Armors	Ring
+49	name	Armors	Resist all armor
+50	description	Armors	An attractive set of clothes, but offers no benefit in combat.
+51	name	Armors	Modest Clothing
+52	description	Armors	Increases Normal Damage by 5%
+53	name	Armors	Standard TTK Saber
+54	description	Armors	Reduces Ballistic and Normal Damage by 5% each.
+55	name	Armors	Security Armor
+56	description	Armors	Reduces Ballistic and Normal Damage by 10% each.
+57	name	Armors	Varga's Armor
+58	name	Armors	-----Armor-----
+59	description	Armors	No special properties. 
+60	name	Armors	Casual Wear
+61	name	Armors	-----Tier 1 Armor-----
+62	description	Armors	Light armor. +5% Melee Resist. 
+63	name	Armors	Padded Jacket
+64	description	Armors	<wrap>Medium armor. +7% Melee Resist. 
+65	name	Armors	Security Vest
+66	description	Armors	<wrap>Heavy armor. +10% Melee Resist. 
+67	name	Armors	Riot Armor
+68	description	Armors	Light armor. +10% resistance against melee. 
+69	name	Armors	Breastplate
+70	name	Armors	-----Tier 2 Armor-----
+71	description	Armors	<wrap>Light armor. +7% Melee Resist.
+72	name	Armors	Gang Cutthroat's Garb
+73	description	Armors	<wrap>Medium armor. +10% Melee Resist.
+74	name	Armors	Gang Gunlancer's Duster
+75	description	Armors	<wrap>Heavy armor. +15% Melee Resist.
+76	name	Armors	Gang Enforcer's Armor
+77	description	Armors	<wrap>Light armor. 7% Ballistic Resist.
+78	name	Armors	Plate Carrier
+79	description	Armors	<wrap>Medium armor. 10% Ballistic Resist.
+80	name	Armors	Half-suit Plate Carrier
+81	description	Armors	<wrap>Heavy armor. 15% Ballistic Resist.
+82	name	Armors	Full-suit Plate Carrier
+83	name	Armors	-----Tier 3 Armor-----
+84	description	Armors	<wrap>Light armor. +15% All Resist.
+85	name	Armors	Militia Scout Armor
+86	description	Armors	<wrap>Medium armor. +20% All Resist.
+87	name	Armors	Militia Infantry Armor
+88	description	Armors	<wrap>Heavy armor. +25% .All Resist
+89	name	Armors	Militia Bulwark Armor
+90	name	Armors	-----Tier 4 Armor-----
+91	description	Armors	<wrap>Light armor. +25% resistance against melee, ballistic, elemental. 
+92	name	Armors	Travelers Operative Suit
+93	description	Armors	<wrap>Medium armor. +30% resistance against melee, ballistic, elemental. 
+94	name	Armors	Travelers Security Suit
+95	description	Armors	<wrap>Heavy armor. +35% resistance against melee, ballistic, elemental.
+96	name	Armors	Travelers Assault Suit
+97	name	Armors	-----CQC Weapons-----
+98	description	Armors	Sword. Gives the user the Precision Strike skill.
+99	name	Armors	TKK Saber
+100	description	Armors	Knife. Gives the user the Rapid Strike skill.
+101	name	Armors	Hawa Lightcutter
+102	description	Armors	Polearm. Gives the user the Reach Attack skill.
+103	name	Armors	Hondu Sarissa
+104	name	Armors	Sol Gladius
+105	name	Armors	Wei Jian
+106	description	Armors	Axe. Gives the user the Decapitate skill.
+107	name	Armors	Blazon axe
+108	name	Armors	Hondu Guandao
+109	description	Armors	Hammer. Gives the user the Hammer Blow skill.
+110	name	Armors	TKK Maul
+111	name	Armors	Sol Carna
+112	name	Armors	Naggat Oilblade
+113	name	Armors	Denaii Serpent
+114	name	Armors	Hawa Buzzer
+115	description	Armors	Gives the user the Decapitate skill.
+116	name	Armors	Masca Cyberaxe
+117	name	Armors	Arena Sledgehammer
+118	name	Armors	Sol Fireglaive
+119	name	Armors	Hondu Diamond's Edge
+120	name	Armors	Masca Disruption Rod
+121	name	Armors	Denaii Watercutter
+122	name	Armors	Sol Templar
+123	name	Armors	Blazon Glimmer
+124	description	Armors	Gives the user the Steel Wind and Decapitate skills.
+125	name	Armors	The Broken Blade
+126	name	Armors	Gorfu's Legacy
+127	description	Armors	Gives the user the Steel Wind skill.
+128	name	Armors	Resh's Regret
+129	description	Armors	Gives the user the Hammer Shove and Bloodraker skills.
+130	name	Armors	Alice Garden's Flamingo Croquet 
+131	description	Armors	Gives the user the Steel Wind and Reach Attack skills.
+132	name	Armors	High Dragon Crescent Blade
+133	name	Armors	Sword of the Mourning
+134	name	Armors	Gorefang
+135	name	Armors	Lutra's Everblade
+136	description	Armors	Grants the user immunity to all harmful status effects.
+137	name	Armors	Iris
+138	description	Armors	Melee slot shield. Gives the Shield Cover skill.
+139	name	Armors	Light Riot Shield
+140	name	Armors	Wolf's Head Medallion
+141	description	Armors	Gives the user the Flameshard skill.
+142	name	Armors	Black Dragon Sword
+143	description	Armors	Heavy weapon. Gives the user the Great Cleave skill.
+144	name	Armors	Powered Greatsword
+145	description	Armors	Heavy weapon. Gives the user the Hammer Shove skill.
+146	name	Armors	Powered Greatmaul
+147	description	Armors	Sentient weapon. Gives the user the Devious Mind skill.
+148	name	Armors	Sentient Scourge
+149	description	Armors	Mastercraft Weapon. 
+150	name	Armors	Mastercraft Katana
+151	name	Armors	-----Augments-----
+152	description	Armors	Gives the user the Dash skill.
+153	name	Armors	Quickened Legs
+154	description	Armors	Increases Melee by 10%.
+155	name	Armors	Dense Muscles
+156	description	Armors	Increased Ranged by 10%.
+157	name	Armors	Eye Implants
+158	description	Armors	Increases Spirit by 10%.
+159	name	Armors	Narsum Generator
+160	description	Armors	Increases Reaction by 10%.
+161	name	Armors	Predatory Reflexes
+162	description	Armors	Increases Defense by 10%.
+163	name	Armors	Transdermal Armor
+164	description	Armors	Increases Evasion by 10%.
+165	name	Armors	Preternatural Evasion
+166	description	Armors	Increases Max SP by 10%.
+167	name	Armors	Metabolic Reserves
+168	description	Armors	Gives the user 2% HP Regen per turn.
+169	name	Armors	Painkiller Autoinjector
+170	description	Armors	Gives the user the Tendril Lash skill.
+171	name	Armors	Extra Tentacle
+172	description	Armors	Gives the user the Poison Spit skill.
+173	name	Armors	Poison Glands
+174	description	Armors	Gives the user the Sonic Discharge skill.
+175	name	Armors	Symphonic Cascadence
+176	description	Armors	Gives the user the Mantis Blade skill.
+177	name	Armors	Mantis Blade
+178	description	Armors	Gives the user the Mist Form skill.
+179	name	Armors	Mist Form
+180	description	Armors	Gives the user the Harden Carapace skill.
+181	name	Armors	Hardened Carapace
+182	description	Armors	Gives the user the Fly skill.
+183	name	Armors	Small Wings
+184	description	Armors	Gives the user the Cannibalism skill.
+185	name	Armors	Unceasing Hunger
+186	name	Armors	-----Channel-----
+187	description	Armors	No special properties.
+188	name	Armors	Basic Channel
+189	name	Armors	Sanctified Channel
+190	name	Armors	Imperial Channel
+191	description	Armors	Gives the user the Focused Blast skill.
+192	name	Armors	MoonFall Channel
+193	name	Armors	Magister's Channel
+194	description	Armors	Gives the user the Overchanneled Blast skill.
+195	name	Armors	Lord's Channel
+196	name	Armors	Titan's Channel
+197	name	Armors	Relic Channel
+198	name	Armors	Requiem Channel
+199	name	Armors	Phoenix Feather Channel
+200	description	Armors	Gives the user the Focused and Overchanneled Blast skill.
+201	name	Armors	Dragonblood Channel
+202	name	Armors	Miranda's Channel
+203	name	Armors	Xai Revel's Channel
+204	description	Armors	Gives the user the Memory Slash skill.
+205	name	Armors	Warrior's Channel
+206	name	Armors	Battlemaster's Channel
+207	name	Armors	Champion's Channel
+208	description	Armors	Gives the user the Angel Flash skill.
+209	name	Armors	Archangel's Staff
+210	name	Armors	-----Channel Mods-----
+211	description	Armors	Boosts defense.
+212	name	Armors	Circle of Wood
+213	name	Armors	Circle of Bronze
+214	name	Armors	Circle of Steel
+215	description	Armors	Boosts spirit.
+216	name	Armors	Circle of Silver
+217	name	Armors	Circle of Gold
+218	name	Armors	Circle of Fire
+219	description	Armors	Gives the user the Chill Touch skill.
+220	name	Armors	Circle of Ice
+221	description	Armors	Gives the user the Thunderclap skill.
+222	name	Armors	Circle of Thunder
+223	description	Armors	Reduces Melee and Ballistic damage by 10% each.
+224	name	Armors	Circle of Adamant 
+225	description	Armors	Increases the speed of TP buildup by 25%.
+226	name	Armors	Circle of Truth 
+227	description	Armors	Gives the user the Destiny's Call skill.
+228	name	Armors	Circle of Destiny
+229	name	Armors	-----Attachments-----
+230	description	Armors	Reduces Ballistic damage by 20%.
+231	name	Armors	Additional Ceramic Plating
+232	description	Armors	Reduces Melee damage by 20%. 
+233	name	Armors	Anti-stabbing Fabric
+234	description	Armors	Reduces Melee and Ballistic damage by 10%. Increases Electric damage by 110% 
+235	name	Armors	Personal Projector
+236	description	Armors	Reduces Melee and Ballistic damage by 15% each.
+237	name	Armors	Advanced Projector
+238	description	Armors	Reduces Fire damage by 40%.
+239	name	Armors	Fireproof Shielding
+240	description	Armors	Reduces Electric damage by 40%.
+241	name	Armors	Electrical Shielding
+242	description	Armors	Reduces Frost damage by 40%.
+243	name	Armors	Frost Shielding
+244	description	Armors	Reduces Fire, Electric and Frost damage by 25% each.
+245	name	Armors	Elemental Shielding
+246	description	Armors	Increases Melee and Defense. 
+247	name	Armors	Basic Exoskeleton
+248	description	Armors	Gives the user the Kinetic Booster skill.
+249	name	Armors	Kinetic Boosters
+250	description	Armors	Gives the user the Cloaking Device skill.
+251	name	Armors	Cloaking Device
+252	description	Armors	Gives the user the Healing Font skill.
+253	name	Armors	Healing Font
+254	description	Armors	Gives the user the Extra Pockets skill.
+255	name	Armors	Extra Pockets
+256	description	Armors	Gives the user the Amplified Speakers skill.
+257	name	Armors	Amplified Speakers
+258	description	Armors	Gives the user the Energy Reserves skill.
+259	name	Armors	Energy Reserves
+260	description	Armors	Gives the user the Shove skill.
+261	name	Armors	Power Gauntlet
+262	name	Armors	Advanced Exoskeleton
+263	description	Armors	Increases Ranged and Evasion. 
+264	name	Armors	Enhanced Optics
+265	description	Armors	Increases Reaction and Evasion
+266	name	Armors	Agile Armor
+267	description	Armors	Increases Spirit and Defense
+268	name	Armors	Shaper's Weave
+269	description	Armors	Increases defense greatly. 
+270	name	Armors	Fortress
+271	name	Armors	-----Mods-----
+272	description	Armors	Increases Melee.
+273	name	Armors	Kinetic Accelerator
+274	description	Armors	Gives the user the Flaming Blade skill.
+275	name	Armors	Flaming Blade
+276	description	Armors	Gives the user the Electrified Blade skill.
+277	name	Armors	Electrified Blade
+278	description	Armors	Gives the user the Chilling Blade skill.
+279	name	Armors	Chilling Blade
+280	description	Armors	Increases Reaction and Defense.
+281	name	Armors	Stable Grip
+282	description	Armors	Increases Melee and Evasion. 
+283	name	Armors	Rach-Sharpened Blade
+284	description	Armors	Gives the user the Gunblade skill.
+285	name	Armors	Gunblade
+286	description	Armors	Gives the user the Hunter Killer skill.
+287	name	Armors	Hunter Killer
+288	description	Armors	Increases Melee, Reaction and Evasion.
+289	name	Armors	Rebalanced Blade
+290	description	Armors	Increases defense.
+291	name	Armors	Buckler Attachment
+292	name	Armors	Shield Attachment
+293	name	Armors	Shield Wall
+294	description	Armors	Gives the user the Bloodraker skill.
+295	name	Armors	Bloodraker
+296	description	Armors	Gives the user the Poisoned Blade skill.
+297	name	Armors	Poisoned Blade
+298	description	Armors	Gives the user the Reach Attack skill.
+299	name	Armors	Blade on a Stick
+300	description	Armors	Gives the user the Seismic Detonator skill.
+301	name	Armors	Seismic Detonator
+302	description	Armors	Gives the user the Fencer's Dance skill.
+303	name	Armors	Fencing Mod
+304	description	Armors	Gives the user the Hooked Blade skill.
+305	name	Armors	Hooked Blade
+306	description	Armors	Gives the user the Heavy Blade skill.
+307	name	Armors	Heavy Blade
+308	description	Armors	Greatly increases Melee, but decreases defense and Evasion.
+309	name	Armors	Cursed
+310	description	Armors	Gives the user the Nightshade skill.
+311	name	Armors	Nightshade
+312	description	Armors	Gives the user the Pinstrike skill.
+313	name	Armors	Pinstrike Adapter
+314	description	Armors	Gives the user the Forcestrike skill.
+315	name	Armors	Forcestrike adapter
+316	description	Armors	Increases Ranged.
+317	name	Armors	Positioning Blade
+318	name	Armors	-----Anomalies-----
+319	description	Armors	Provides a small boost to all stats. 
+320	description	Armors	Gives the user the Phase skill.
+321	name	Armors	Strange Mask
+322	description	Armors	Provides a large stat boost to Spirit. 
+323	name	Armors	Heart of Narsum
+324	description	Armors	Provides a moderate bonus to Max SP 
+325	name	Armors	Piece of Eternity
+326	description	Armors	Provides a bonus to Max HP.
+327	name	Armors	Dwarf Umbrella Sap
+328	description	Armors	Provides the largest bonus to all stats. 
+329	name	Armors	Soul Stone
+330	name	Armors	-----Memoirs-----
+331	description	Armors	<wrap>A high quality CombatSkin.
+332	name	Armors	Masca CombatSkin
+333	description	Armors	LTL. Gives the user the Whip skill.
+334	name	Armors	Blazon Whip
+335	description	Armors	LTL. Gives the user the Whip and Cutting Wounds skills.
+336	name	Armors	Asuka's Embrace
+337	name	Armors	-----Tier 5 Armor-----
+338	name	Armors	Power Armor Mk I
+339	name	Armors	Power Armor Mk II
+340	description	Armors	<wrap>Heavy armor. 
+341	name	Armors	Bethke Powerframe
+342	description	Armors	Melee slot shield. Gives the Hologuard skill.
+343	name	Armors	Hologuard Mk I
+344	name	Armors	Hologuard Mk II
+345	description	Armors	Melee slot shield. Gives the EX-Hologuard skill.
+346	name	Armors	Hologuard Mk III
+347	name	Classes	Shaper
+348	name	Classes	Soldier
+349	name	Classes	Support
+350	name	Classes	Vigilante
+351	name	Classes	Protagonist
+352	name	Classes	Child of Destiny
+353	name	Classes	Start
+354	name	Classes	Reality Tearer
+355	name	Classes	Memory Weaver
+356	name	Classes	Frontline Juggernaut
+357	name	Classes	Heavy Artillery
+358	name	Classes	Combat Engineer
+359	name	Classes	Battle Saint
+360	name	Classes	Shadow Stalker
+361	name	Classes	Silent Vanguard 
+362	name	Classes	Civilian
+363	name	Classes	Memory
+364	name	Classes	Illusion
+365	name	Classes	Zafra 1
+366	name	Classes	Zafra 2
+367	name	Classes	Zafra 3
+368	name	Classes	Zafra 4
+369	name	Enemies	Bat
+370	name	Enemies	Mago
+371	name	Enemies	Rabbit
+372	name	Enemies	Great Mago
+373	name	Enemies	Fire Mago
+374	name	Enemies	Pyra
+375	name	Enemies	Enemy
+376	name	Enemies	Crasher
+377	name	Enemies	Crasher Hound
+378	name	Enemies	Crasher Lasher
+379	name	Enemies	Goblin
+380	name	Enemies	Goblin Mage
+381	name	Enemies	alien2
+382	name	Enemies	Prisoner
+383	name	Enemies	Civilian1
+384	name	Enemies	-----Neutrals-----
+385	name	Enemies	Invincible Neutral
+386	name	Enemies	Tile Effect Launcher
+387	name	Enemies	Ice Block
+388	name	Enemies	Wooden Chest
+389	name	Enemies	Silver Chest
+390	name	Enemies	Golden Chest
+391	name	Enemies	Stolen Goods
+392	name	Enemies	Captive
+393	name	Enemies	Security
+394	name	Enemies	Enforcer Captive
+395	name	Enemies	Shield Captive
+396	name	Enemies	Hound
+397	name	Enemies	Frenzied Crasher
+398	name	Enemies	Lashing Crasher
+399	name	Enemies	alien
+400	name	Enemies	Apex Prototype
+401	name	Enemies	Naked Captive
+402	name	Enemies	Researcher
+403	name	Enemies	Howling Crasher
+404	name	Enemies	Hive Warrior
+405	name	Enemies	Plant Test
+406	name	Enemies	STF Shocktrooper
+407	name	Enemies	STF Shaper
+408	name	Enemies	Apex Perfected
+409	name	Enemies	Hive Drone
+410	name	Enemies	Hive Guard
+411	name	Enemies	Hive Knight
+412	name	Enemies	Hive Lord
+413	name	Enemies	Predator Plant
+414	name	Enemies	Alluring Plant
+415	name	Enemies	Mindbreaker Plant
+416	name	Enemies	Chimera
+417	name	Enemies	Chimera Aberrant
+418	name	Enemies	Transgressed
+419	name	Enemies	Memory Echo
+420	name	Enemies	Memory Shade
+421	name	Enemies	Memory Ghoul
+422	name	Enemies	Memory Tyrant
+423	name	Enemies	Skull Drone
+424	name	Enemies	Flame Drone
+425	name	Enemies	Dreadbot
+426	name	Enemies	Juggerbot
+427	name	Enemies	Cyborg
+428	name	Enemies	Memory Mask
+429	name	Enemies	Nameless Terror
+430	name	Enemies	Enforcer Crasher
+431	name	Enemies	Clown of Joy
+432	name	Enemies	Clown of Despair
+433	name	Enemies	Wild Dog
+434	name	Enemies	Anomalie
+435	name	Enemies	Eloise
+436	name	Enemies	Orluna
+437	name	Enemies	Fenton
+438	name	Enemies	Antwoot
+439	name	Enemies	Vixone
+440	name	Enemies	Underrail Thug
+441	name	Enemies	Underrail Enforcer
+442	name	Enemies	Cartel Thug
+443	name	Enemies	Butch
+444	name	Enemies	Tanka
+445	name	Enemies	-----Bloodpit-----
+446	name	Enemies	Arsonist
+447	name	Enemies	Flechette Gunner
+448	name	Enemies	Shieldguard
+449	name	Enemies	Spearguard
+450	name	Enemies	Combatdroid
+451	name	Enemies	Chem Rager
+452	name	Enemies	Medic
+453	name	Enemies	Marksman
+454	name	Enemies	Masked Infiltrator
+455	name	Enemies	Masked Vanguard
+456	name	Enemies	Masked Nightblade
+457	name	Enemies	Masked Initiate
+458	name	Enemies	Nael
+459	name	Enemies	Guild Bladeguard
+460	name	Enemies	Courtesan
+461	name	Enemies	Guild Spellguard
+462	name	Enemies	Guild Warder
+463	name	Enemies	Dockworker
+464	name	Enemies	Dock Loader
+465	name	Enemies	Harbormaster
+466	name	Enemies	Sly
+467	name	Enemies	Thug
+468	name	Enemies	Thug Gunner
+469	name	Enemies	Thug Leader
+470	name	Enemies	Armored Bodyguard
+471	name	Enemies	Mercenary
+472	name	Enemies	Mercenary Captain
+473	name	Enemies	Armored Mercenary
+474	name	Enemies	Bea
+475	name	Enemies	Lt. Grejora
+476	name	Enemies	Alexa
+477	name	Enemies	Patroldroid
+478	name	Enemies	Abyssal
+479	name	Enemies	Colonel Hachij
+480	name	Enemies	Constable Trainee
+481	name	Enemies	Constable
+482	name	Enemies	Police Dog
+483	name	Enemies	Constable Lieutenant
+484	name	Enemies	Riot Constable
+485	name	Enemies	Cultist
+486	name	Enemies	Death Cultist
+487	name	Enemies	Cult Deacon
+488	name	Enemies	Elite Vigilante
+489	name	Enemies	Corp Security
+490	name	Enemies	Corp Agent
+491	name	Enemies	Corp Elite
+492	name	Enemies	Corp Manager
+493	name	Enemies	Gutterwalker
+494	name	Enemies	Cutthroat
+495	name	Enemies	Hammer Wielder
+496	name	Enemies	Gunslinger
+497	name	Enemies	Psycho
+498	name	Enemies	Masked Poisoner
+499	name	Enemies	Abyssal Crawler
+500	name	Enemies	Masked Archon
+501	name	Enemies	Masked Shaper
+502	name	Enemies	Harlock
+503	name	Enemies	Jafesson
+504	name	Enemies	Vault Guard
+505	name	Enemies	Imperial Trooper
+506	name	Enemies	Special Forces
+507	name	Enemies	Battle Shaper
+508	name	Enemies	Loveless Leader
+509	name	Enemies	Abyssal Demon
+510	description	Items	<wrap>Heals 25% of target's health. 
+511	name	Items	Health Stim
+512	description	Items	<wrap>Heals 50% of target's health. 
+513	name	Items	Healing Pack
+514	description	Items	<wrap>Heals 100% of target's health and removes most harmful conditions. 
+515	name	Items	Healing Infusion
+516	description	Items	<wrap>Recovers 25% of target's SP. 
+517	name	Items	Narsum Energy Drink
+518	description	Items	<wrap>Recovers 50% of target's SP. 
+519	name	Items	Narsum Elixer
+520	description	Items	<wrap>Recovers 100% of target's SP. 
+521	name	Items	Pure Narsum
+522	description	Items	<wrap>Reduce Trauma by 10. Recovers a bit of health too.
+523	name	Items	Sink Water
+524	description	Items	Might as well see what's inside...
+525	name	Items	Zafra's Package
+526	description	Items	An item that supposedly captures souls.
+527	name	Items	Soul Jar
+528	description	Items	Resets a character's skill tree.
+529	name	Items	Skill Reset Tonic
+530	description	Items	Gives the user the Potshot skill.
+531	name	Items	Potshot Tonic
+532	name	Items	Blue-level keycard
+533	name	Items	Red-level keycard
+534	description	Items	<wrap>Heals HP and SP by 10%. It's low alcohol content means it's not likely to get drunk.
+535	name	Items	Beer
+536	description	Items	<wrap>Increases melee counterattack chance by 100%. 
+537	name	Items	Counterattack+
+538	description	Items	<wrap>Increases temp max HP by 10%.
+539	name	Items	HP Max Increase
+540	description	Items	<wrap>Increases temp max SP by 10%.
+541	name	Items	SP Max Increase
+542	description	Items	<wrap>Gains 20% HP regeneration per turn.
+543	name	Items	HP Regen
+544	description	Items	<wrap>Gains 20% SP regeneration per turn.
+545	name	Items	SP Regen
+546	description	Items	<wrap>Gains 20% TP regeneration per turn.
+547	name	Items	TP Regen
+548	description	Items	<wrap>Increases MELEE by 10%.
+549	name	Items	Melee Boost
+550	description	Items	<wrap>Increases DEFENSE by 25%.
+551	name	Items	Defense Boost
+552	description	Items	<wrap>Increases RANGED by 10%.
+553	name	Items	Ranged Boost
+554	description	Items	<wrap>Increases REACTION by 10%.
+555	name	Items	Reaction Boost
+556	description	Items	<wrap>Increases EVASION by 10%.
+557	name	Items	Evasion Boost
+558	description	Items	<wrap>Increases SPIRIT by 10%.
+559	name	Items	Spirit Boost
+560	description	Items	<wrap>Increases elemental resistance to fire, electric and frost by 20% each.
+561	name	Items	Resistance Boost
+562	description	Items	<wrap>+1 Rep with all factions as long as this item is in your inventory.
+563	name	Items	Tomassi's Data Slate
+564	description	Items	A strange, yet undscript item that can be gifted.
+565	name	Items	Token of Affinity
+566	description	Items	An autographed backstage pass. Could be worth something.
+567	name	Items	Orion Nebula's Pass
+568	description	Skills	A weak, close-ranged attack that takes up no resources.
+569	message1	Skills	 uses %1!
+570	name	Skills	Attack
+571	message1	Skills	 guards.
+572	message1	Skills	 attacks!
+573	name	Skills	Dual Attack
+574	name	Skills	Double Attack
+575	name	Skills	Triple Attack
+576	message1	Skills	 flees.
+577	name	Skills	Escape
+578	message1	Skills	 waits.
+579	name	Skills	Wait
+580	description	Skills	Add an extra turn.
+581	message1	Skills	 casts %1!
+582	name	Skills	Extra Turn
+583	name	Skills	-----Knight-----
+584	description	Skills	Hits and push the target for two cell.
+585	name	Skills	Repulsive Blow
+586	description	Skills	Rushes toward the target.
+587	message1	Skills	 does %1!
+588	name	Skills	Rush
+589	description	Skills	Casts an aura that reduce enemies' ATK by 15%. Grants as well{NL}70% counter attack chance.
+590	name	Skills	Intimidating Aura
+591	description	Skills	Hits the target and remove 3 move points.
+592	name	Skills	Heavy Hit
+593	description	Skills	Draw the attention of enemies upon the user.{NL}Can use another action after this skill.
+594	name	Skills	Provoke
+595	description	Skills	Use dark arts to reach the back of the target.
+596	name	Skills	Phantom Slash
+597	description	Skills	Shoots
+598	name	Skills	Shoot
+599	description	Skills	Jumps to an available position in the scope and invoke {NL}a thunder to damage nearby fighters.
+600	name	Skills	Flash Jump
+601	description	Skills	Attacks 6 times randomly in the area.
+602	name	Skills	Fire Storm
+603	name	Skills	Machine Gun
+604	name	Skills	AOE Attack
+605	name	Skills	Bash
+606	name	Skills	Maul
+607	name	Skills	AOE Attack2
+608	name	Skills	Shoot Anim
+609	name	Skills	Maul 2
+610	name	Skills	-----Mage-----
+611	description	Skills	Deals fire damages to a single target in a medium{NL}range.
+612	name	Skills	Fire
+613	description	Skills	Deals thunder damages to targets in a small area.
+614	name	Skills	Sparkle
+615	description	Skills	Attacks 3 times a random battler in the area.
+616	name	Skills	Lightning Storm
+617	description	Skills	Deals fire damages to a single target in a medium{NL}range with the help of close allies.
+618	name	Skills	Fire Support
+619	description	Skills	Lays multiple fire spots on the ground.
+620	name	Skills	Volcano Ground
+621	name	Skills	Volcano Ground (dmg)
+622	description	Skills	Deals ice damages in a row.
+623	name	Skills	Ice Fury
+624	description	Skills	Deals fire damages in a medium path.
+625	name	Skills	Walking Fire
+626	description	Skills	Summon a wall of ice.
+627	name	Skills	Ice Wall
+628	description	Skills	Summon a prison of ice.
+629	name	Skills	Ice Prison
+630	description	Skills	Teleports then casts Spark at the old location.{NL}The scope is based on current move points.
+631	name	Skills	Whitch's Escape
+632	description	Skills	Summon explosive chickens
+633	name	Skills	Fire Chickens
+634	name	Skills	Water (charged)
+635	description	Skills	Deals thunder damage on 3 different areas.
+636	name	Skills	Mega Sparkle
+637	description	Skills	Invoke 3 columns of fire.
+638	name	Skills	Multi Fire
+639	name	Skills	Lightning Field (dmg)
+640	name	Skills	Glacier Field (dmg)
+641	name	Skills	-----Priest-----
+642	description	Skills	Heals a single target and ends the turn.
+643	name	Skills	Heal
+644	description	Skills	Teleports the caster in a medium range.
+645	name	Skills	Teleportation
+646	description	Skills	Attracts allies and heals them in all directions.
+647	name	Skills	Salvation
+648	description	Skills	Teleports the battler in front of the caster in {NL}a medium range.
+649	name	Skills	Teleportation II
+650	description	Skills	Lays a mark on the ground that deals fire damages to{NL}enemies on it.
+651	name	Skills	Explosive Mark
+652	name	Skills	Explosive Mark (dmg)
+653	description	Skills	Increases target's move points for 2 turns.
+654	name	Skills	Light Steps
+655	description	Skills	Deals light damages to a single target in a medium{NL}range, ignoring any obstacle, and remove one move point.
+656	name	Skills	Ghost Arrow
+657	description	Skills	Lays a magic trap who deals light damage while blinding{NL}the target with 60% rate.
+658	name	Skills	Magic Trap
+659	name	Skills	Magic Trap (dmg)
+660	description	Skills	Launch a fire arrow for every enemy in the scope.
+661	name	Skills	Fire Arrows
+662	description	Skills	Summon a wind spirit that help the party with the power of wind.
+663	name	Skills	Wind Spirit
+664	description	Skills	Summon a pixie that can heal the party.
+665	name	Skills	Summon Pixie
+666	description	Skills	All allies recover 10% of their MHP for each dead battler{NL}in the area.
+667	name	Skills	Shamanism
+668	description	Skills	Accelerate the turn order of the target.
+669	name	Skills	Accelerate
+670	name	Skills	Decelerate
+671	description	Skills	Give an instant turn to the target.
+672	name	Skills	Emergency Turn
+673	description	Skills	Teleports an ally in a medium range.
+674	name	Skills	Ally Teleport.
+675	name	Skills	Ally Teleport. (Scope)
+676	description	Skills	Launch a bouncing mana ball
+677	name	Skills	Mana Ball
+678	name	Skills	-----Summoners-----
+679	description	Skills	Summon a totem that strike enemies as soon as they enter{NL}the range of action.
+680	name	Skills	Sentinel Totem
+681	name	Skills	Transform.
+682	name	Skills	Devour
+683	name	Skills	-----Summon Skills-----
+684	description	Skills	Deals wind damages in a medium range with 15% of chance{NL}to blind the target.
+685	name	Skills	Air Compression
+686	description	Skills	Deals wind damages and push the target. The collision damage of{NL}this skill is greatly increased.
+687	name	Skills	Great Wind
+688	description	Skills	Switch place with a target in a medium range.
+689	name	Skills	Transposition
+690	description	Skills	Heals in small area
+691	name	Skills	Healing Wave
+692	name	Skills	Bomb
+693	description	Skills	Launch a fire arrow.
+694	name	Skills	Fire Arrow
+695	name	Skills	-----Enemy Skills-----
+696	name	Skills	Poisonous Bite
+697	name	Skills	Fire Surge
+698	name	Skills	Summon Pyra
+699	name	Skills	Evil Healing
+700	name	Skills	Mago's Mark
+701	name	Skills	Evil Protection
+702	name	Skills	Rabbit's Jump
+703	description	Skills	Throw a little but sharp dagger toward the target.
+704	name	Skills	Dagger Throw
+705	name	Skills	-----Start-----
+706	name	Skills	-----General-----
+707	description	Skills	A well-aimed shot is 
+708	message1	Skills	 takes aim with Aimed Shot!
+709	name	Skills	Aimed Shot
+710	description	Skills	Spray-and-pray. This three-round burst ought to do some{NL}major damage, but uses more ammo. 
+711	message1	Skills	 uses Rapid-Fire!
+712	name	Skills	Rapid Fire
+713	message1	Skills	 used Punch!
+714	name	Skills	CQC Strike
+715	name	Skills	Multi Strike
+716	description	Skills	A weak ranged attack. Best used only as a last resort. 
+717	message1	Skills	 Throws Debris!
+718	name	Skills	Throw debris
+719	name	Skills	Arrow rain
+720	name	Skills	Arrow storm
+721	name	Skills	Rapid Fire 2
+722	name	Skills	Bullet storm
+723	name	Skills	EMP Grenade
+724	description	Skills	Spray-and-pray. This three-round burst ought to do some major damage. {NL}${a.mat / 2.5} x 3 Ballistic Damage
+725	name	Skills	Turret Fire
+726	description	Skills	A well-aimed shot is more accurate and has longer range than rapid fire. {NL}${a.mat} Ballistic Damage
+727	description	Skills	A weak, close-ranged attack that takes up no resources.{NL}${a.atk} Melee Damage
+728	description	Skills	A weak, close-ranged attack that Stuns enemies.{NL}${a.atk} Melee Damage
+729	name	Skills	Punch
+730	description	Skills	A weak, close-ranged attack.{NL}${a.atk * 1.50} Melee Damage
+731	name	Skills	Kick
+732	description	Skills	<wrap>Characters gain 2 skill points every level. Press Z or doubleclick a skill to invest a skill point in it (be aware, there is currently no confirmation popup). Skill Reset Tonics can be used to reset skills. Skills without any SP/MP cost are Features.
+733	name	Skills	Skill Trees Info (under development)
+734	description	Skills	<wrap>Each class has three specializations. After reaching level 6, characters can start learning skills in these trees. Features have no SP cost, and Momentum moves have a TP cost.
+735	name	Skills	Specialization Info
+736	name	Skills	-----Shaper General-----
+737	description	Skills	A forceful punch powered by shaping magic. Knocks enemies back. 
+738	message1	Skills	 uses Empowered Strike!
+739	name	Skills	Empowered Strike
+740	description	Skills	<wrap>alls upon the essence of stone to increase damage resistance. Reduces all damage taken by 25%. Lasts 3-5 turns.  
+741	message1	Skills	 casts Harden Skin!
+742	name	Skills	Harden Skin
+743	description	Skills	A ranged shaping attack.{NL}${a.luk * 1.75} Shaping Damage
+744	name	Skills	Memory Blast
+745	name	Skills	Repulse1
+746	name	Skills	Empowered State
+747	description	Skills	<wrap>A powerful AOE attack that has a 30% chance to inflict stun and Weakness to Shaping on all enemies hit. Deals POW + 10 damage. Inflicts Memory Leeching on the user. 
+748	name	Skills	Memory Overload
+749	description	Skills	A shaping attack with a line AOE that penetrates enemies.{NL}${a.luk} Shaping Damage
+750	name	Skills	Force Burst
+751	description	Skills	<wrap>Inflicts the user with Shaping Sickness(regain SP at the expense of HP).
+752	name	Skills	Sacrifice Memory
+753	description	Skills	Calls upon the essense of stone to increase damage resistence.
+754	name	Skills	Unleashed Rage
+755	description	Skills	A short-range shaping attack that drains HP.{NL}${a.luk * 1.5} Shaping Damage
+756	name	Skills	Eldritch Consume
+757	name	Skills	Roaring Dragon Fist
+758	description	Skills	50% chance of inflicting Distract.{NL}${a.luk} Shaping Damage
+759	name	Skills	Synaptic Snap
+760	description	Skills	<wrap>Gives the user Fearsome Visage.
+761	name	Skills	Fearsome Visage
+762	description	Skills	<wrap>A powerful lightning attack that electrifies the ground. 5% chance of inflicting Stun per tile. ${a.luk} Electric Damage
+763	name	Skills	Lightning Field
+764	description	Skills	A forceful push powered by shaping magic. Knocks enemies back. {NL}${a.luk * .50} Shaping Damage
+765	name	Skills	Repulse
+766	description	Skills	A ranged magic attack that has a 50% chance of inflicting Freeze.{NL}${a.luk} Frost Damage
+767	name	Skills	Freeze
+768	description	Skills	Summon an Ice Fiend to fight for you.
+769	name	Skills	Summon Ice Fiend
+770	description	Skills	A ranged magic attack that has a chance of stunning enemies.
+771	name	Skills	Memory Drain
+772	description	Skills	Inflicts Dominated on target.
+773	name	Skills	Destablize Memory
+774	name	Skills	Induce Frenzy
+775	description	Skills	Summon an illusion to assist you in battle.
+776	name	Skills	Shatter Mind
+777	description	Skills	The lower your HP, the harder this attack hits.
+778	name	Skills	Fury Strike
+779	description	Skills	<wrap>Gives the user Memory Burn.
+780	name	Skills	Memory Burn
+781	description	Skills	<wrap>Quickly create a weak shield around a character.
+782	description	Skills	Summons a storm to deal damage to all enemies in range.{NL}${a.luk * 0.5} x 2 Electric Damage
+783	name	Skills	Ultima
+784	name	Skills	-----Soldier-----
+785	description	Skills	<wrap>The user charges towards the target and deals a powerful melee strike.{NL}\C[3]${a.atk * 1.25} Melee Damage
+786	name	Skills	Charge!
+787	description	Skills	A focused melee strike. {NL}${a.atk * 1.50} Melee Damage
+788	name	Skills	Power Strike
+789	description	Skills	Fires a firearm-mounted grenade.{NL}${a.mat * 1.25} Fire Damage
+790	name	Skills	Frag Grenade
+791	description	Skills	<wrap>User gains 25% resistance to all damage for two rounds.
+792	message1	Skills	 uses Disciplined Toughness!
+793	name	Skills	Disciplined Toughness
+794	description	Skills	<wrap>Fires 5 low accuracy shots towards the enemy, with a 30% chance of reducing the enemy’s accuracy. {NL}\C[3]${a.mat / 4} x 5 Ballistic Damage
+795	name	Skills	Cover Fire
+796	description	Skills	A ranged AOE attack.{NL}${a.mat} Ballistic Damage
+797	message1	Skills	 takes aim with %1!
+798	name	Skills	Shotgun Blast
+799	description	Skills	<wrap>Increases Melee and Ranged by 50%, Reaction by 25%, grants immunity to Stun.
+800	name	Skills	Now or Never!
+801	description	Skills	Heals self for 25% of max HP.
+802	name	Skills	Fighting Spirit
+803	description	Skills	Hits the target twice. 
+804	name	Skills	Double Strike
+805	description	Skills	A melee attack that hits all enemies next to you.
+806	name	Skills	Whirlwind of Blades
+807	description	Skills	<wrap>Increases the Melee and Ranged by 20%, nearby enemies are more likely to attack the user.  
+808	name	Skills	Battlecry
+809	description	Skills	<wrap>Casts an aura that reduce enemies hit rate by 50%. Gain +100% melee counter chance.
+810	description	Skills	<wrap>Reduces Melee and Ballistic damage by 50%. Increases melee counter chance by 100%.
+811	description	Skills	A powerful blast that uses x energy ammunition. 
+812	name	Skills	Maximized Blast
+813	description	Skills	Throws a grenade that deals initial damage and set the area on fire.
+814	message1	Skills	 casts Flame from Beyond!
+815	name	Skills	Incendiary Grenade
+816	description	Skills	The user finds an additional ammo in one of their pockets. Neat!
+817	name	Skills	Surplus Ammo
+818	description	Skills	Action. Increases resistence to all damage but renders the user unable to move. 
+819	name	Skills	Dig In
+820	description	Skills	Increases the party's hit rate by 10%. 
+821	name	Skills	Targeting Boost
+822	description	Skills	An AOE beam that penetrates enemies.{NL}${a.mat * 1.50} Fire Damage
+823	name	Skills	Mercury Beam
+824	description	Skills	Shove enemies away.
+825	name	Skills	Shove
+826	description	Skills	A grab attack that inflicts Grappled. {NL}${a.atk * .75} Melee Damage
+827	name	Skills	Grapple
+828	description	Skills	Increases Ranged by 50%.
+829	name	Skills	Power Up
+830	description	Skills	A melee attack with a 75% chance of inflicting Weapon Sundered.{NL}${a.atk * 1.25} Melee Damage
+831	message1	Skills	 uses Blade Strike!
+832	name	Skills	Sunder Weapon
+833	description	Skills	A shot that inflicts the Crippled status. {NL}${a.mat} Ballistic Damage
+834	name	Skills	Crippling Shot
+835	description	Skills	A melee attack that hits all nearby enemies. {NL}${a.atk * 1.5} Melee Damage
+836	name	Skills	Whirlwind
+837	description	Skills	Pushes enemies and applies Defensive Boost to self.{NL}${a.atk} Melee Damage
+838	name	Skills	Plowing Charge
+839	description	Skills	A ranged attack with a wide AOE. Creates fire tiles.{NL}${a.mat / 2} x 4 Ballistic Damage
+840	name	Skills	Barrage
+841	description	Skills	<wrap>Dashes forward. Can be used even if the user no longer has movement points. 
+842	name	Skills	Run
+843	name	Skills	-----Support-----
+844	description	Skills	A ranged fire attack that deals POW + 1 damage and uses no ammo. 
+845	name	Skills	Drone Laser
+846	description	Skills	Heals a nearby target. {NL}${a.luk * 1.75} HP Restored
+847	name	Skills	Combat Heal
+848	name	Skills	Remove Corruption
+849	name	Skills	Hold On!
+850	description	Skills	<wrap>Increases party DEF, REA, EVA by 25% and provides immunity against Poison and Stun. 
+851	name	Skills	Bolster
+852	description	Skills	Increases party Melee, Ranged and Spirit by 20%.
+853	name	Skills	Adrenaline 
+854	description	Skills	A laser that has 80% chance of inflicting Burned. {NL}${a.mat * 1.25} Fire Damage
+855	name	Skills	Medical Laser
+856	description	Skills	A close-range heal. {NL}${a.luk} HP Restored
+857	name	Skills	Healing Touch
+858	description	Skills	Heals all targets in AOE.{NL}${a.luk * 1.25} HP Restored
+859	name	Skills	Heal All
+860	description	Skills	A grenade that has a 70% chance of stunning enemies. 
+861	name	Skills	Stun Grenade
+862	description	Skills	Expose a target's weakness and inflicts Scanned. 
+863	name	Skills	Analyze
+864	description	Skills	Heals one target, but uses two medkits. 
+865	name	Skills	Improved Combat Heal
+866	description	Skills	Restores 25% SP to target. 
+867	name	Skills	Revitalize 
+868	description	Skills	Casts an aura that reduce enemies' Power by 25%. Grants as well{NL}70% counter attack chance.
+869	name	Skills	Purifying Aura test
+870	description	Skills	The user and allies gain 15% of their max HP each turn.
+871	name	Skills	Healing Aura
+872	description	Skills	Remove all negative status effects from target. 
+873	name	Skills	Cure
+874	description	Skills	<wrap>70% chance of inflicting Grappled, 75% chance of inflicting Suppressed. {NL}\C[3]${a.mat * 0.5} Electric Damage
+875	name	Skills	Chains
+876	description	Skills	A melee attack that has a 70% chance of inflicting Bleeding.{NL}${a.atk} Melee Damage
+877	name	Skills	Bloodletting
+878	description	Skills	Restores 25% of target's max SP and grants the Resupplied status.
+879	name	Skills	Resupply
+880	description	Skills	Fly to a nearby space.
+881	name	Skills	Fly
+882	description	Skills	A grenade that has a 50% chance of inflicting Blinded.{NL}${a.mat * .25} Ballistic Damage
+883	name	Skills	Flash Grenade
+884	description	Skills	Nearby enemies lose 20% of their current HP each turn.
+885	name	Skills	Purifying Aura
+886	description	Skills	A melee attack with a 80% chance of inflicting Distracted.{NL}${a.atk} Melee Damage
+887	name	Skills	Distracting Blow
+888	description	Skills	Deploys a drone that heals allies.
+889	message1	Skills	 deploys %1!
+890	name	Skills	Deploy Medical Drone
+891	description	Skills	A melee attack that inflicts Blinded.{NL}${a.atk * 2} Melee Damage
+892	name	Skills	Shining Blade
+893	description	Skills	A minor heal.{NL}${a.luk * 0.5} HP Restored
+894	name	Skills	Drone Heal
+895	description	Skills	A beam of frost that has a 80% chance of inflicting Freeze.{NL}${a.mat * 1.25} Frost Damage
+896	name	Skills	Frost Beam
+897	description	Skills	A ranged attack that inflicts Vulnerable. {NL}${a.mat * .25} Ballistic Damage
+898	name	Skills	Vulnerability Round
+899	description	Skills	Adds Evasive to the user.
+900	name	Skills	EX-Hologuard
+901	description	Skills	Adds Short Evasive to the user.
+902	name	Skills	Hologuard
+903	name	Skills	-----Vigilante-----
+904	description	Skills	Take evasive maneuvers and increase the user’s EVA by 200% for 2-4 turns. 
+905	name	Skills	Evasive Maneuvers
+906	description	Skills	A melee attack that grants the user the Feint status.{NL}${a.atk} Melee Damage
+907	name	Skills	Feinting Strike
+908	description	Skills	A ranged attack with a 50% chance of inflicting Stun.{NL}${a.mat * .25} Ballistic Damage
+909	name	Skills	Containment Shot
+910	description	Skills	Deploys a trap that inflicts Stun and Poison if activated.{NL}${a.mat * 2} Normal Damage
+911	message1	Skills	 throws a %1!
+912	name	Skills	Trap
+913	name	Skills	Trap (dmg)
+914	name	Skills	Trap2
+915	description	Skills	Move very quickly to a nearby space.
+916	name	Skills	Reposition
+917	description	Skills	A single, powerful shot that never misses. {NL}${a.mat * 2} Ballistic Damage
+918	name	Skills	Homing Round
+919	description	Skills	A punishing series of melee attacks.{NL}${a.atk * .75} x 3 Melee Damage
+920	name	Skills	Martial Arts
+921	description	Skills	A grenade that has a 60% chance of inflicting Stun.{NL}${a.mat * 1.25} Electric Damage
+922	description	Skills	AOE with 70% chance of inflicting Blinded on enemies. 
+923	name	Skills	Smoke Bomb
+924	description	Skills	A teleporting melee attack.{NL}${a.atk * 0.75} x2 Melee Damage
+925	name	Skills	Shadow Slash
+926	name	Skills	Deploy Mine
+927	description	Skills	Place a turret that automatically shoots enemies. 
+928	name	Skills	Deploy Turret
+929	description	Skills	A single, powerful shot that never misses. 
+930	name	Skills	Piercing shot
+931	description	Skills	A powerful ranged attack.{NL}${a.mat * 1.50} Ballistic Damage
+932	name	Skills	Focused Shot
+933	description	Skills	Mark a target for your allies. The target takes 20% increased damage from all attacks. {NL}${a.mat + a.atk} Ballistic Damage
+934	name	Skills	Mark for Death
+935	name	Skills	Cloak of Shadows
+936	name	Skills	Knives in the Dark
+937	name	Skills	Dash
+938	description	Skills	Throw a small but sharp dagger toward the target.{NL}${(a.atk + a.mat) / 4} Melee Damage
+939	name	Skills	Extra Movement
+940	description	Skills	A ranged attack that inflicts Poisoned.{NL}${a.mat} Poison Damage
+941	name	Skills	Poison Round
+942	description	Skills	A melee attack that inflicts Slowed.{NL}${a.atk * 1.5} Frost Damage
+943	name	Skills	Chilling Blades
+944	description	Skills	<wrap>Drenches enemies in oil, increasing damage from fire by 100% and electric by 20%.
+945	name	Skills	Oil Flask
+946	description	Skills	<wrap>Hunker down into a sniping position and increase Ranged by 50%. 
+947	name	Skills	Vantage Point
+948	description	Skills	AOE balls of fire with a 30% chance of inflicting Burned.{NL}${a.luk} Fire Damage
+949	name	Skills	Firebolts
+950	description	Skills	Shoots a ball of lightning with a 70% chance of inflicting Stun.{NL}${a.luk} Electric Damage
+951	name	Skills	Jolt
+952	description	Skills	<wrap>Target takes 25% increased damage from Shaping, Fire, Electric and Frost.{NL} ${a.luk * 0.5} Shaping Damage
+953	name	Skills	Induce Weakness
+954	description	Skills	Pulls enemies closer.{NL}${a.atk * 1.25} Melee Damage
+955	name	Skills	Pull
+956	description	Skills	A ranged attack that goes through enemies.{NL}${a.mat * 1.50} Ballistic Damage
+957	name	Skills	Penetrating Round
+958	description	Skills	A very long-ranged attack with 30% chance of crippling. {NL}${a.mat * 1.50} Ballistic Damage
+959	name	Skills	Long Shot
+960	description	Skills	Creates a wall of fire that damages enemies that touch it.{NL}${a.luk} Fire Damage
+961	name	Skills	Inferno Wall
+962	description	Skills	50% chance of inflicting Stunned, 25% chance of Crippled. {NL}${a.atk} Electric Damage
+963	name	Skills	Pin Down
+964	description	Skills	A ranged attack with a wide AOE.{NL}${a.luk* 2.25} Melee Damage
+965	name	Skills	Stone Teeth
+966	name	Skills	Lightning Ground (dmg)
+967	name	Skills	Poison Ground (dmg)
+968	name	Skills	Power up
+969	name	Skills	-----Enemy-----
+970	message1	Skills	 leaps forward with Mindless Rush!
+971	name	Skills	Mindless Rush
+972	name	Skills	Frenzied Rush
+973	name	Skills	Flurry of Claws
+974	description	Skills	A ranged melee attack.{NL}${a.atk* 1} Melee Damage
+975	name	Skills	Tendril Lash
+976	name	Skills	Tie Down
+977	name	Skills	Constrict
+978	message1	Skills	 casts Memory Stun!
+979	name	Skills	Memory Stun
+980	description	Skills	A well-aimed shot is more accurate and saves on ammo.
+981	name	Skills	Shield Bash
+982	description	Skills	A basic blade strike dealing POW + 3 damage.
+983	description	Skills	Increases party DEF by 25% and provides immunity against poison and stun status effects for 4-5 turns. 
+984	name	Skills	Call of the Horde
+985	name	Skills	Intimidating Bark
+986	name	Skills	Disabling Bite
+987	name	Skills	Switch
+988	name	Skills	Seedling
+989	message1	Skills	 Repositioned!
+990	name	Skills	Phase
+991	name	Skills	Drain
+992	name	Skills	Throw Debris
+993	description	Skills	Dashes forward. Can be used even if the user no longer has movement points. 
+994	message1	Skills	 Charges into the Fray!
+995	name	Skills	Implosion
+996	name	Skills	Hammer Blows
+997	description	Skills	Uses a med stim to heal one party member for POW + 2 HP.
+998	name	Skills	Frenzied Movement
+999	name	Skills	Dire Maul
+1000	name	Skills	Throw Chunk
+1001	description	Skills	A ranged attack.{NL}${a.luk* 1.50} Shaping Damage
+1002	name	Skills	Eldritch Bolt
+1003	name	Skills	Mandible Bite
+1004	name	Skills	Poison Sting
+1005	description	Skills	A powerful lightning attack that electrifies the ground. 
+1006	name	Skills	Poison Spew
+1007	description	Skills	Spray-and-pray. This three-round burst ought to do some{NL}major damage.
+1008	name	Skills	Shieldbearer
+1009	name	Skills	Poison Spore
+1010	name	Skills	Sonic Discharge
+1011	description	Skills	<wrap>A ranged shaping attack.
+1012	name	Skills	Lightning Spear
+1013	description	Skills	<wrap>A basic blade strike dealing POW + 3 damage.
+1014	name	Skills	Sawblade
+1015	name	Skills	Cleave
+1016	description	Skills	A shot that deals POW in damage and has a 40% chance to poison the enemy.
+1017	description	Skills	<wrap>Fires a firearm-mounted grenade, dealing POW + 7 damage.
+1018	description	Skills	A powerful fire attack that sets the ground on fire. 
+1019	name	Skills	Stone Tooth
+1020	name	Skills	Lethargy
+1021	description	Skills	<wrap>Target takes 25% increased damage from Shaping, Fire, Electric and Frost.
+1022	description	Skills	A short range shaping attack that has an 80% chance of inflicting Distract.{NL}${a.luk} Shaping Damage
+1023	name	Skills	Spirit Maul
+1024	name	Skills	Firestarter
+1025	description	Skills	A powerful fire attack that leaves the ground aflame.{NL}${a.mat * 1.5} Fire Damage
+1026	name	Skills	Flamethrower
+1027	name	Skills	------Shaper-----
+1028	description	Skills	Drains SP from all enemies in range. Afflicts Soul Drain.{NL}${a.luk} SP Drain
+1029	name	Skills	Catastrophic Drain
+1030	description	Skills	Gives the target an extra turn.
+1031	name	Skills	Quicken
+1032	description	Skills	A powerful fire attack that leaves the ground aflame.{NL}${a.luk * 2.5} Fire Damage
+1033	name	Skills	Hellblast
+1034	description	Skills	A powerful frost attack that freezes the ground.{NL}${a.luk * 2} Frost Damage
+1035	name	Skills	Raise Glacier 
+1036	description	Skills	A devastating electric attack.{NL}${a.luk * 3} Electric Damage
+1037	description	Skills	Inflicts Slowed and Vulnerable on all enemies in range.
+1038	description	Skills	Summon a powerful illusion to assist you in battle.
+1039	description	Skills	Has a 70% chance to inflict Blinded and 60% chance to inflict Stun.{NL}${a.luk * 1.25} Shaping Damage
+1040	name	Skills	Synaptic Destruction
+1041	description	Skills	A ranged melee attack that can bring foes closer.{NL}${a.atk * 1} Melee Damage
+1042	name	Skills	Whip
+1043	description	Skills	A ranged attack with a 50% chance of inflicting Stun.{NL}${a.mat * 0.5} Electric Damage
+1044	name	Skills	Taser Shot
+1045	description	Skills	<wrap>Gives the user the Protected status for 2 turns.
+1046	name	Skills	Shield Cover
+1047	description	Skills	A teleporting melee attack.{NL}${a.atk * 0.75} Melee Damage
+1048	name	Skills	Devious Mind
+1049	description	Skills	A shaping attack with a line AOE that penetrates enemies.{NL}${a.mat * 0.75} Ballistic Damage
+1050	name	Skills	Cutting Beam
+1051	description	Skills	A powerful melee strike. {NL}${a.atk * 1.75} Melee Damage
+1052	name	Skills	Great Cleave
+1053	description	Skills	A melee strike with near 100% accuracy. {NL}${a.atk * 1} Melee Damage
+1054	name	Skills	SMART Strike
+1055	description	Skills	A ranged attack with near 100% accuracy. {NL}${a.mat * 1} Ballistic Damage
+1056	name	Skills	SMART Shot
+1057	name	Skills	-----Weapon Skills-----
+1058	description	Skills	Fire three low accuracy rounds and gain Speed.{NL}${a.mat * 0.5} x 3 Ballistic Damage
+1059	name	Skills	Running Cover
+1060	description	Skills	A ranged AOE attack.{NL}${a.mat * 0.75} Ballistic Damage
+1061	name	Skills	Steel Volley
+1062	description	Skills	A fast melee attack that hits twice. {NL}${a.atk * 0.5} Melee Damage
+1063	name	Skills	Rapid Strike
+1064	description	Skills	A very accurate melee attack that ignores some armor. {NL}${a.atk * 0.75} Melee Damage
+1065	name	Skills	Precision Strike
+1066	description	Skills	A melee attack that ignores most armor. {NL}${a.atk * 1} Melee Damage
+1067	name	Skills	Hammer Blow
+1068	description	Skills	A ranged AOE attack that hits multiple times but is inaccurate.{NL}${a.mat / 2} x 5 Ballistic Damage
+1069	name	Skills	Brrrrrrt!
+1070	name	Skills	Launch Grenade
+1071	description	Skills	A powerful melee attack that hits twice. {NL}${a.atk * 1} Melee Damage
+1072	name	Skills	Steel Wind
+1073	description	Skills	A risky, inaccurate melee attack. 30% Bleed chance.{NL}${a.atk * 1.75} Melee Damage
+1074	name	Skills	Decapitate
+1075	description	Skills	A melee attack that has a 30% chance to Stun.{NL}${a.atk * 1.5} Melee Damage
+1076	name	Skills	Hammer Stun
+1077	description	Skills	A melee attack that reaches two tiles.{NL}${a.atk} Melee Damage
+1078	name	Skills	Reach Attack
+1079	description	Skills	A close range shot that deals extra damage. {NL}${a.mat * 1.5} Ballistic Damage
+1080	name	Skills	Point Blank
+1081	description	Skills	Fires 5 low accuracy shots towards the enemy{NL}${a.mat / 3} x 5 Ballistic Damage
+1082	name	Skills	Suppression 
+1083	description	Skills	A single, powerful shot. {NL}${a.mat * 1.25} Ballistic Damage
+1084	name	Skills	Sniper Shot
+1085	description	Skills	A ranged shaping attack with high accuracy.{NL}${a.luk * 1} Shaping Damage
+1086	name	Skills	Focused Blast
+1087	description	Skills	A ranged shaping attack that is inaccurate but deals extra damage.{NL}${a.luk * 2.5} Shaping Damage
+1088	name	Skills	Overchanneled Blast
+1089	description	Skills	A melee attack using Spirit.{NL}${a.luk * 1.50} Melee Damage
+1090	name	Skills	Memory Slash
+1091	name	Skills	Cutting Wounds
+1092	name	Skills	-----Firearm Mods-----
+1093	description	Skills	A ranged attack with a 50% chance of inflicting Poisoned.{NL}${a.mat * 0.5} Poison Damage
+1094	name	Skills	Poison Ammo
+1095	description	Skills	A ranged attack with a 50% chance of inflicting Burned.{NL}${a.mat * 0.5} Fire Damage
+1096	name	Skills	Incendiary Ammo
+1097	name	Skills	Electric Ammo
+1098	description	Skills	A ranged attack with a 50% chance of inflicting Frozen.{NL}${a.mat * 0.5} Frost Damage
+1099	name	Skills	Chilling Ammo
+1100	description	Skills	A shot that penetrates enemies.{NL}${a.mat * 0.75} Ballistic Damage
+1101	name	Skills	Penetrating Ammo
+1102	description	Skills	Fires a firearm-mounted grenade.{NL}${a.mat * 1} Fire Damage
+1103	description	Skills	Fires a firearm-mounted grenade with a 50% chance of inflicting Stun.{NL}
+1104	description	Skills	Fires a firearm-mounted grenade with a 50% chance of inflicting Blinded.{NL}
+1105	description	Skills	A firearm-mounted melee attack using Ranged. {NL}${a.mat} Melee Damage
+1106	name	Skills	Bayonet Charge
+1107	description	Skills	A melee attack with a 50% change of inflicting Stun.{NL}${a.mat * 1.5} Electric Damage
+1108	name	Skills	Stun
+1109	description	Skills	A ranged attack using Melee. {NL}${a.atk} Ballistic Damage
+1110	name	Skills	Kickshot
+1111	description	Skills	A ranged attack using Spirit.{NL}${a.luk} Ballistic Damage
+1112	name	Skills	Forceshot
+1113	description	Skills	Puts the user into Sniping Position. 
+1114	name	Skills	Bipod
+1115	description	Skills	A ranged attack that pulls enemies in. {NL}${a.atk * 0.75} Melee Damage
+1116	name	Skills	Reeling Hook
+1117	name	Skills	-----Melee Mods-----
+1118	description	Skills	A melee attack with a 50% chance of inflicting Burned.{NL}${a.atk * 0.75} Fire Damage
+1119	description	Skills	A melee attack with a 50% chance of inflicting Stun.{NL}${a.atk * 0.75} Electric Damage
+1120	name	Skills	Elecrified Blade
+1121	description	Skills	A melee attack with a 50% chance of inflicting Frozen.{NL}${a.atk * 0.75} Frost Damage
+1122	description	Skills	Throws a homing dagger at the target. {NL}${a.atk / 2} Melee Damage
+1123	name	Skills	HunterKiller
+1124	description	Skills	A melee attack that has a 50% chance of inflicting bleed.{NL}${a.atk * 0.75} Melee Damage
+1125	description	Skills	A melee attack with a 50% chance of inflicting Poisoned.{NL}${a.atk * 0.75} Normal Damage
+1126	description	Skills	A close-range AOE attack.{NL}${a.atk * 0.75} Normal Damage
+1127	description	Skills	A melee attack that grants the user the Feint status.{NL}${a.atk * 0.75} Melee Damage
+1128	name	Skills	Fencer's Dance
+1129	description	Skills	A ranged attack that pulls enemies in. {NL}${a.atk * 0.75} Normal Damage
+1130	description	Skills	A melee attack that ignores Defense. {NL}${a.atk * 1.50} Melee Damage
+1131	name	Skills	Nightshade Slash
+1132	description	Skills	A melee attack that uses Ranged.{NL}${a.mat} Melee Damage
+1133	name	Skills	Pinstrike
+1134	description	Skills	A melee attack that uses Spirit.{NL}${a.luk} Melee Damage
+1135	name	Skills	Forcestrike
+1136	name	Skills	------Soldier-----
+1137	description	Skills	<wrap>Casts an aura that increases melee counter chance by 100%, Defense by 10%, HP Regen +10% per turn, and inflicts nearby enemies with Awe. 
+1138	name	Skills	Unconquerable Aura
+1139	description	Skills	Gives the party the Inspired status.
+1140	name	Skills	Inspiring Shout
+1141	description	Skills	A powerful melee attack that hits multiple times.{NL}${a.atk * 2} Melee Damage
+1142	name	Skills	Fury of Blades
+1143	description	Skills	A close-range AOE attack.{NL}${a.atk * 1.75} Melee Damage
+1144	name	Skills	Tectonic Smash
+1145	description	Skills	A long-ranged AOE attack.{NL}${a.mat * 1.5} x 3 Ballistic Damage
+1146	name	Skills	Mortar
+1147	description	Skills	A powerful beam that penetrates enemies and obstacles. {NL}${a.mat * 2.75} Electric Damage
+1148	name	Skills	Olympus Beam
+1149	name	Skills	Chain Gun
+1150	name	Skills	------Support-----
+1151	description	Skills	Adds Resistance and Restoration to the party.
+1152	name	Skills	Restoration
+1153	description	Skills	<wrap>Grants the target immunity from most negative status effects.
+1154	name	Skills	Incorruptible
+1155	description	Skills	Recovers SP for target.{NL}${a.luk / 2} SP Recover
+1156	name	Skills	Reinvigorate
+1157	description	Skills	A beam attack that inflicts Poisoned and Vulnerable.{NL}${a.mat * 1.5} Poison Damage
+1158	name	Skills	Targeted Toxins
+1159	description	Skills	A powerful electric attack.{NL}${a.mat * 1.75} Electric Damage
+1160	name	Skills	Overload
+1161	description	Skills	<wrap>Casts an aura that increases a nearby ally's Melee, Ranged, Spirit and Defense by 50%, but inflicts Bleeding on the target. 
+1162	name	Skills	Martyr's Aura
+1163	description	Skills	A powerful rush attack.{NL}${a.atk + a.luk} Melee Damage
+1164	name	Skills	Rush of Angels
+1165	name	Skills	------Vigilante-----
+1166	description	Skills	Melee attack that uses both MEL and RAN for scaling.{NL}${a.atk + a.mat} Melee Damage
+1167	name	Skills	Blinking Blade
+1168	description	Skills	A trap that inflicts Stun and Burned. {NL}${a.mat * 3} Fire Damage
+1169	name	Skills	Fire Trap
+1170	name	Skills	Fire Trap (dmg)
+1171	description	Skills	A melee attack that hits all enemies in range.{NL}${a.atk * 2} Normal Damage
+1172	name	Skills	Daggers in the Night
+1173	description	Skills	A very powerful melee attack.{NL}${a.atk * 2} x 2 Melee Damage
+1174	name	Skills	Assassinate
+1175	description	Skills	A ranged attack that hits multiple times.{NL}${a.mat} x 5 Ballistic Damage
+1176	name	Skills	Multishot
+1177	description	Skills	A ranged attack that inflicts Purged.{NL}${a.mat * 2} Poison Damage
+1178	name	Skills	Purging Round
+1179	description	Skills	<wrap>A smoke bomb that adds the Evasive status to allies in AOE.
+1180	description	Skills	A single, powerful shot that never misses. {NL}${a.mat * 4} Ballistic Damage
+1181	name	Skills	Assassin's Bullet
+1182	name	Skills	-----Circle Mods-----
+1183	description	Skills	A ranged attack that inflicts Burned.{NL}${a.luk * 2} Fire Damage
+1184	name	Skills	Flameshard
+1185	description	Skills	A ranged attack that inflicts Frozen.{NL}${a.luk} Frost Damage
+1186	name	Skills	Chill Touch
+1187	description	Skills	A ranged attack that inflicts Stun.{NL}${a.luk * 0.5} Electric Damage
+1188	name	Skills	Thunderclap
+1189	name	Skills	Destiny's Call
+1190	description	Skills	30% chance of reducing enemy accuracy. {NL}${a.luk * 0.50} Fire Damage
+1191	name	Skills	Angel Flash
+1192	name	Skills	-----Armor Mods-----
+1193	name	Skills	Kinetic Booster
+1194	description	Skills	Take evasive manuervers. 
+1195	description	Skills	<wrap>Restores 25% of target's max SP and grants the Resupplied status.
+1196	description	Skills	Restores 25% SP to self.
+1197	description	Skills	A ranged attack that pulls in enemies.{NL}${a.atk * 1} Melee Damage
+1198	description	Skills	A ranged attack that poisons enemies.{NL}${a.mat * 1} Poison Damage
+1199	name	Skills	Poison Spit
+1200	description	Skills	A ranged attack that Distracts enemies.{NL}${a.mat * 1} Shaping Damage
+1201	description	Skills	A powerful melee attack.{NL}${a.atk * 2} Melee Damage
+1202	description	Skills	Grants the user the Protected status.
+1203	name	Skills	Harden Carapace
+1204	description	Skills	A melee attack that restores health.{NL}${a.atk} Melee Damage
+1205	name	Skills	Cannibalism
+1206	name	Skills	[Chem Rager]
+1207	description	Skills	<wrap>User gains a 25% bonus to ATK and DEF.
+1208	message1	Skills	 uses Chem Rage!
+1209	name	Skills	Chem Rage
+1210	description	Skills	A jumping attack.{NL}${a.atk * 1.25} Melee Damage
+1211	name	Skills	Furious Leap
+1212	description	Skills	User recovers 25% of their total SP pool.{NL}${a.mmp * 0.25} SP restored.
+1213	message1	Skills	 uses Energy Boost!
+1214	name	Skills	Energy Boost
+1215	description	Skills	User gains +3 movement.
+1216	name	Skills	Fast Pace
+1217	description	Skills	User gains 15% self healing, and damages nearby enemies by 25% per round.
+1218	name	Skills	Vampiric Aura
+1219	description	Skills	A melee attack that reduces enemy Defense to 0.{NL}${a.atk * 1.25} Melee Damage
+1220	name	Skills	Rip 'n Tear
+1221	description	Skills	<wrap>AOE attack with 50% chance to inflict Distracted.
+1222	name	Skills	Berserk Bomb
+1223	description	Skills	A very damaging jumping attack.{NL}${a.atk * 1.75} Melee Damage
+1224	name	Skills	Heavy Impact
+1225	name	Skills	[Troubleshooter]
+1226	description	Skills	Silences an enemy.
+1227	name	Skills	Shutdown
+1228	description	Skills	Drains SP from an enemy equal to 25% of user's max SP.{NL}${a.mmp * 0.25} SP restored.
+1229	name	Skills	Energy Sapper
+1230	description	Skills	Increase MP generation in an AOE by 50%.
+1231	name	Skills	Tech Savvy
+1232	description	Skills	50% chance to inflict Stun and/or Silence.{NL}${(a.atk + a.mat) / 4} Melee Damage
+1233	name	Skills	Disruption Knife
+1234	description	Skills	Summon one decoy with no abilities.
+1235	name	Skills	Holo Decoy
+1236	description	Skills	50% chance of inflicting Stun and/or Silence.{NL}${a.mat * 1.25} Ballistic Damage
+1237	name	Skills	Disruption Round
+1238	description	Skills	Silences enemies in an AOE.{NL}
+1239	name	Skills	Mass Shutdown
+1240	name	Skills	Electrify Ground
+1241	name	Skills	[Wudajin Disciple]
+1242	description	Skills	<wrap>Quickly create a strong shield around a character.
+1243	name	Skills	Enhanced Shield
+1244	description	Skills	A focused melee strike. 50% chance of inflicting Burned.{NL}${a.luk * 1.50} Shaping Damage
+1245	name	Skills	Dragon's Fist
+1246	name	Skills	Phoenix Flight
+1247	name	Skills	Thousand Steps
+1248	description	Skills	Damage enemies nearby and retreat.{NL}${a.luk * 1.50} Shaping Damage
+1249	name	Skills	Dragon's Retreat
+1250	description	Skills	A teleporting melee attack.{NL}${a.luk * 1.25} Shaping Damage
+1251	name	Skills	Phoenix Dart
+1252	description	Skills	A punishing series of melee attacks.{NL}${a.luk * .75} x 3 Melee Damage
+1253	name	Skills	Dragon's Fury
+1254	description	Skills	Self heal for 75% of total HP.{NL}${a.mhp * 0.75} HP restored.
+1255	name	Skills	Phoenix Balm
+1256	name	Skills	[Drone Controller]
+1257	description	Skills	Increases accuracy for AOE.
+1258	name	Skills	Combat Networking
+1259	description	Skills	Summon one combat drone.
+1260	name	Skills	Combat Drone
+1261	description	Skills	Expose weaknesses with a 50% chance of inflicting Vulnerable.
+1262	name	Skills	Interference
+1263	description	Skills	50% chance of inflicting Distract.{NL}
+1264	name	Skills	Distraction
+1265	description	Skills	Mark targets for your allies. The target takes 20% increased damage from all attacks. {NL}
+1266	name	Skills	Targets Painted
+1267	description	Skills	Temporarily boosts user's Spirit by 50%
+1268	name	Skills	Aggressive Inara
+1269	description	Skills	50% chance of inflicting Stunned, Burned and/or Frozen.{NL}${a.luk * 2.5} Shaping Damage
+1270	name	Skills	Elemental Destruction
+1271	description	Skills	Inflicts Afraid, decreasing enemy accuracy by 50% and Melee damage by 25%.
+1272	name	Skills	Predatory Mind
+1273	description	Skills	<wrap>Inflicts Afraid in AOE, decreasing accuracy by 50% and Melee damage by 25%.
+1274	name	Skills	Overwhelming Mind
+1275	description	Skills	Increases target's Evasion by 100%.
+1276	name	Skills	Slippery Target
+1277	description	Skills	Teleport with a very wide range.
+1278	name	Skills	Nothing Personal
+1279	description	Skills	Increases Ranged by 50% for one turn.
+1280	name	Skills	Steady Aim
+1281	description	Skills	Increases Ranged by 300% for one turn.
+1282	name	Skills	Make It Count
+1283	description	Skills	AOE recovers 15% of user's total SP pool.{NL}${a.mmp * 0.15} SP restored.
+1284	name	Skills	Gifted Engineer
+1285	description	Skills	Grants AOE the Resupplied and Healing status.{NL}
+1286	name	Skills	Well Prepared
+1287	description	Skills	AOE heal based on user's Spirit.{NL}${a.luk} HP Restored
+1288	name	Skills	Healing Circle
+1289	description	Skills	AOE heal based on user's Spirit, and draws allies towards user.{NL}${a.luk * 5} HP Restored
+1290	name	Skills	Encarna Shield
+1291	name	Skills	Greater Shield
+1292	description	Skills	A quick shot.{NL}${a.mat} Ballistic Damage
+1293	name	Skills	Potshot
+1294	description	Skills	A more powerful quick shot.{NL}${a.mat * 2} Ballistic Damage
+1295	name	Skills	Snapshot
+1296	name	Skills	[extra items]
+1297	description	Skills	Spend two Class Points to unlock this subclass.
+1298	name	Skills	Reality Warper Unlock
+1299	name	Skills	Memory Weaver Unlock
+1300	name	Skills	Wudajin Disciple Unlock
+1301	name	Skills	Frontline Juggernaut Unlock
+1302	name	Skills	Heavy Artillery Unlock
+1303	name	Skills	Chem Rager Unlock
+1304	name	Skills	Combat Engineer Unlock
+1305	name	Skills	Battle Saint Unlock
+1306	name	Skills	Drone Controller Unlock
+1307	name	Skills	Shadow Stalker Unlock
+1308	name	Skills	Silent Vanguard Unlock
+1309	name	Skills	Troubleshooter Unlock
+1310	description	Skills	Death comes for you. 
+1311	name	Skills	Kill
+1312	message1	States	 has fallen!
+1313	message2	States	 is slain!
+1314	message4	States	 revives!
+1315	name	States	Downed
+1316	name	States	Immortal
+1317	message1	States	 \C[14]is poisoned!
+1318	message2	States	 \C[14]is poisoned!
+1319	message4	States	 is no longer poisoned!
+1320	name	States	Poisoned
+1321	message1	States	 is blinded!
+1322	message2	States	 is blinded!
+1323	message4	States	 is no longer blinded!
+1324	name	States	Blinded
+1325	message1	States	 is silenced!
+1326	message2	States	 is silenced!
+1327	message4	States	 is no longer silenced!
+1328	name	States	Silence
+1329	message1	States	 is enraged!
+1330	message2	States	 is enraged!
+1331	message4	States	 is no longer enraged!
+1332	name	States	Rage
+1333	message1	States	 is confused!
+1334	message2	States	 is confused!
+1335	message4	States	 is no longer confused!
+1336	name	States	Confusion
+1337	message1	States	 is fascinated!
+1338	message2	States	 is fascinated!
+1339	message4	States	 is no longer fascinated!
+1340	name	States	Fascination
+1341	message1	States	 falls asleep!
+1342	message2	States	 falls asleep!
+1343	message3	States	 is sleeping.
+1344	message4	States	 wakes up!
+1345	name	States	Sleep
+1346	name	States	Paralysis
+1347	message1	States	is invigorated
+1348	message2	States	is invigorated
+1349	name	States	Envigoration
+1350	name	States	Resilience
+1351	message1	States	has hardened their skin!
+1352	message2	States	has hardened their skin!
+1353	message4	States	no longer has hardened skin
+1354	name	States	Hardened Skin
+1355	message1	States	 is Bolstered!
+1356	message2	States	 is Bolstered!
+1357	message4	States	 is no longer Bolstered!
+1358	name	States	Bolstered
+1359	message1	States	 is Tough!
+1360	message2	States	 is Tough!
+1361	message4	States	 is no longer Tough!
+1362	message1	States	 is Suppressed!
+1363	message2	States	 is Suppressed!
+1364	message4	States	 is no longer Suppressed!
+1365	name	States	Suppressed
+1366	message1	States	  \C[14]is Stunned!
+1367	message2	States	 \C[14]is Stunned!
+1368	message3	States	 is still Stunned!
+1369	message4	States	 is no longer Stunned!
+1370	name	States	Stunned
+1371	name	States	Weakness to shaping
+1372	message1	States	Critical hit!
+1373	message2	States	Critical hit!
+1374	name	States	Critical Hit!
+1375	message1	States	 is Dodging Attacks!
+1376	message2	States	 is Dodging Attacks!
+1377	message4	States	 is no longer Dodging Attacks!
+1378	name	States	Feint
+1379	message1	States	 \C[8]is slowed!
+1380	message2	States	 \C[8]is slowed!
+1381	message4	States	 is no longer slowed!
+1382	name	States	Slowed
+1383	message1	States	 is Amped Up!
+1384	message2	States	 is Amped Up!
+1385	message4	States	 is no longer Amped Up!
+1386	name	States	Adrenaline
+1387	message1	States	 is afflicted with Shaping Sickness!
+1388	message2	States	 is afflicted with Shaping Sickness!
+1389	message3	States	 takes damage from Shaping Sickness!
+1390	message4	States	 is no longer suffering from Shaping Sickness!
+1391	name	States	Shaping Sickness
+1392	message1	States	 is Going All Out!
+1393	message2	States	 is Going All Out!
+1394	message4	States	 stopped Going All Out!
+1395	message1	States	 is taking on all comers!
+1396	message2	States	 is taking on all comers!
+1397	message4	States	 stopped Taunting Enemies
+1398	message1	States	 is Guarding!
+1399	message2	States	 is Guarding!
+1400	message4	States	 stopped Guarding
+1401	name	States	Guarding
+1402	message1	States	 is Dug In!
+1403	message2	States	 is Dug In!
+1404	message4	States	 is no longer Dug In
+1405	name	States	Dug In
+1406	name	States	---Knight---
+1407	message1	States	 is Intimidating!
+1408	message2	States	 is Intimidating!
+1409	message4	States	 is no longer Intimidating!
+1410	name	States	Intimidated
+1411	name	States	Heavy Strike
+1412	name	States	Focused
+1413	message1	States	's Counterattack increased!
+1414	message2	States	's Counterattack increased!
+1415	message4	States	's Counterattack is back to normal
+1416	name	States	Counterattack +
+1417	message1	States	's HP Max increased!
+1418	message2	States	's HP Max increased!
+1419	message1	States	's SP Max increased!
+1420	message2	States	's SP Max increased!
+1421	message1	States	's HP is regenerating!
+1422	message2	States	's HP is regenerating!
+1423	message4	States	's HP is no longer regenerating!
+1424	message1	States	's SP is regenerating!
+1425	message2	States	's SP is regenerating!
+1426	message4	States	's SP is no longer regenerating!
+1427	message1	States	's TP is regenerating!
+1428	message2	States	's TP is regenerating!
+1429	message4	States	's TP is no longer regenerating!
+1430	message1	States	's defense increased!
+1431	message2	States	's defense increased!
+1432	message4	States	's defense is back to normal!
+1433	message1	States	 is Resistant!
+1434	message2	States	 is Resistant!
+1435	message4	States	 is no longer Resistant!
+1436	name	States	Resistance 
+1437	message1	States	 is Weakened!
+1438	message2	States	 is Weakened!
+1439	message4	States	 is no longer Weakened!
+1440	name	States	Weakened
+1441	message1	States	 is being Restored! 
+1442	message2	States	 is being Restored! 
+1443	message4	States	 is no longer being Restored! 
+1444	name	States	---Priest---
+1445	name	States	Light steps
+1446	name	States	---Summoner---
+1447	name	States	Transformation
+1448	name	States	Fusion
+1449	name	States	---Enemy---
+1450	name	States	---Misc---
+1451	name	States	Tile Regen
+1452	message1	States	 is burnt!
+1453	message2	States	 is burnt!
+1454	message4	States	 is no longer burnt!
+1455	name	States	Burning
+1456	message1	States	 is leashing their rage!
+1457	message2	States	 is leashing their rage!
+1458	message4	States	 is no longer leashing their rage
+1459	name	States	Leashed Rage
+1460	message1	States	 is Fearsome!
+1461	message2	States	 is Fearsome!
+1462	message4	States	 is no longer Fearsome!
+1463	message1	States	 is Afraid!
+1464	message2	States	 is Afraid!
+1465	message4	States	 is no longer Afraid!
+1466	name	States	Afraid
+1467	message1	States	  \C[12]is Frozen!
+1468	message2	States	 \C[12]is Frozen!
+1469	message4	States	 is no longer Frozen
+1470	name	States	Frozen
+1471	message1	States	 has been Dominated!
+1472	message2	States	 has been Dominated!
+1473	message4	States	 is no longer Dominated
+1474	name	States	Dominated
+1475	message1	States	 has been Frenzied!
+1476	message2	States	 has been Frenzied!
+1477	message4	States	 is no longer Frenzied
+1478	name	States	Frenzied
+1479	name	States	Cleansing Aura
+1480	name	States	Cleansing
+1481	message1	States	 is feeling more accurate!
+1482	message2	States	 is feeling more accurate!
+1483	message4	States	 is no longer under Targeting Boost
+1484	message1	States	 is being Purified!
+1485	message2	States	 is being Purified!
+1486	message3	States	 is being purified!
+1487	message4	States	 is no longer Purified!
+1488	name	States	Purification 
+1489	message1	States	 is being Healed!
+1490	message2	States	 is being Healed!
+1491	message4	States	 is no longer being Healed!
+1492	message3	States	 is being Healed!
+1493	name	States	Healing
+1494	message1	States	 has been Marked for Death!
+1495	message2	States	 has been Marked for Death!
+1496	message4	States	 is no longer Marked for Death!
+1497	name	States	Marked for death
+1498	message1	States	 has been Scanned!
+1499	message2	States	 has been Scanned!
+1500	message4	States	 is no longer under the effects of a scan!
+1501	name	States	Scanned
+1502	message1	States	 is Shielded!
+1503	message2	States	 is Shielded!
+1504	message4	States	 is no longer Shielded
+1505	message1	States	 is heating up!
+1506	message2	States	 is heating up!
+1507	message4	States	 is no longer under Memory Burn!
+1508	message1	States	 \C[1]is Burned!
+1509	message2	States	 \C[1]is Burned!
+1510	message4	States	 is no longer Burned!
+1511	name	States	Burned
+1512	message1	States	 is Grappled!
+1513	message2	States	 is Grappled!
+1514	message4	States	 is no longer Grappled!
+1515	name	States	Grappled
+1516	message1	States	 is Powered Up!
+1517	message2	States	 is Powered Up!
+1518	message4	States	 is no longer Powered Up!
+1519	name	States	Powered Up
+1520	message1	States	's Weapon is Sundered!
+1521	message2	States	's Weapon is Sundered!
+1522	message4	States	's Weapon is no longer Sundered!
+1523	name	States	Weapon Sundered
+1524	message1	States	 is Crippled!
+1525	message2	States	 is Crippled!
+1526	message4	States	 is no longer Crippled!
+1527	name	States	Crippled
+1528	message1	States	 is Resupplied!
+1529	message2	States	 is Resupplied!
+1530	message4	States	 is no longer Resupplied!
+1531	name	States	Resupplied
+1532	message1	States	 is Distracted!
+1533	message2	States	 is Distracted!
+1534	message4	States	 is no longer Distracted!
+1535	name	States	Distracted
+1536	message1	States	 is Drenched in Oil!
+1537	message2	States	 is Drenched in Oil!
+1538	message4	States	 is no longer Drenched in Oil!
+1539	name	States	Drenched in Oil
+1540	message1	States	 is Sniping!
+1541	message2	States	 is Sniping!
+1542	message4	States	 is no longer Sniping!
+1543	name	States	Speed Burst
+1544	message1	States	 \C[1]is Bleeding!
+1545	message2	States	 \C[1]is Bleeding!
+1546	message4	States	 is no longer Bleeding!
+1547	name	States	Bleeding
+1548	message1	States	 is Protected!
+1549	message2	States	 is Protected!
+1550	message4	States	 is no longer Protected!
+1551	name	States	Protected
+1552	name	States	Precision
+1553	message1	States	 is Disarmed!
+1554	message2	States	 is Disarmed!
+1555	message4	States	 is no longer Disarmed!
+1556	message1	States	 is Vulernable!
+1557	message2	States	 is Vulernable!
+1558	message4	States	 is no longer Vulernable!
+1559	name	States	Vulnerable
+1560	message1	States	 is Drained!
+1561	message2	States	 is Drained!
+1562	message4	States	 is no longer Drained!
+1563	name	States	Soul Drain
+1564	message1	States	 is Quickened!
+1565	message2	States	 is Quickened!
+1566	message4	States	 is no longer Quickened!
+1567	name	States	Quickened
+1568	message1	States	 is Unconquerable!
+1569	message2	States	 is Unconquerable!
+1570	message4	States	 is no longer Unconquerable!
+1571	message1	States	 is in Awe!
+1572	message2	States	 is in Awe!
+1573	message4	States	 is no longer in Awe!
+1574	name	States	Awe
+1575	message1	States	 is Inspired!
+1576	message2	States	 is Inspired!
+1577	message4	States	 is no longer Inspired!
+1578	name	States	Inspired
+1579	message1	States	 is Incorruptible!
+1580	message2	States	 is Incorruptible!
+1581	message4	States	 is no longer Incorruptible!
+1582	message1	States	 is a Martyr!
+1583	message2	States	 is a Martyr!
+1584	message4	States	 is no longer being a Martyr!
+1585	message1	States	 is being Gifted!
+1586	message2	States	 is being Gifted!
+1587	message4	States	 is no longer being Gifted!
+1588	name	States	Martyr's Gift
+1589	message1	States	 is being Evasive!
+1590	message2	States	 is being Evasive!
+1591	message4	States	 is no longer Evasive!
+1592	name	States	Evasive
+1593	message1	States	 is being Purged!
+1594	message2	States	 is being Purged!
+1595	message4	States	 is no longer being Purged!
+1596	name	States	Purged
+1597	message1	States	 feels pretty good!
+1598	message2	States	 feels pretty good!
+1599	message4	States	 is done feeling pretty good!
+1600	message1	States	 is god-like!
+1601	message2	States	 is god-like!
+1602	name	States	Memory of Names
+1603	name	States	Skill Reset
+1604	name	States	Short Evasive
+1605	message1	States	 \C[8]is amped up!
+1606	message2	States	 \C[8]is amped up!
+1607	message4	States	 is no longer amped up!
+1608	name	States	Chem Fueled
+1609	message1	States	 is Mobile!
+1610	message2	States	 is Mobile!
+1611	message4	States	 is no longer Mobile!
+1612	name	States	---Trauma---
+1613	name	States	Despondent
+1614	name	States	Desensitized
+1615	name	States	Terrified
+1616	name	States	Sleepless
+1617	name	States	Panicked
+1618	name	States	Tired
+1619	name	States	Hardened
+1620	name	States	Shellshocked
+1621	name	States	Despairing
+1622	name	States	Cowardly
+1623	name	States	Lethargic 
+1624	name	States	Hopeless
+1625	name	States	Exhausted
+1626	name	States	Berserk
+1627	name	States	Catharsis
+1628	name	States	Snuffed Flame
+1629	name	States	Last Legs
+1630	name	States	In Darkness
+1631	name	States	Event Horizon
+1632	name	States	Light Armor
+1633	name	States	Heavy Armor
+1634	name	States	Medical Armor
+1635	name	States	Liquid Armor
+1636	message1	States	 is Enraged!
+1637	message2	States	 is Enraged!
+1638	message4	States	 is no longer Enraged!
+1639	message1	States	 sped up!
+1640	message2	States	 sped up!
+1641	message4	States	 is no longer sped up!
+1642	name	States	Speed
+1643	message1	States	 armor's broken!
+1644	message2	States	 armor's broken!
+1645	message4	States	 armor repaired!
+1646	name	States	Armor Broken
+1647	message1	States	 is Savvy!
+1648	message2	States	 is Savvy!
+1649	message4	States	 is no longer Savvy!
+1650	name	States	Inara Shield
+1651	message1	States	 is Networked!
+1652	message2	States	 is Networked!
+1653	message4	States	 is no longer Networked!
+1654	name	States	Combat Network
+1655	message1	States	 is Aggresive!
+1656	message2	States	 is Aggresive!
+1657	message4	States	 is no longer Aggresive!
+1658	message1	States	 is Maxed Out!
+1659	message2	States	 is Maxed Out!
+1660	message4	States	 is no longer Maxed Out!
+1661	gameTitle	System	Memoirs of a Battle Brothel
+1662	currencyUnit	System	Credits
+1663	term	System	Level
+1664	term	System	Lv
+1665	term	System	HP
+1666	term	System	SP
+1667	term	System	MP
+1668	term	System	EXP
+1669	term	System	Fight
+1670	term	System	Escape
+1671	term	System	Attack
+1672	term	System	Guard
+1673	term	System	Item
+1674	term	System	Skill
+1675	term	System	Equip
+1676	term	System	Status
+1677	term	System	Formation
+1678	term	System	Save
+1679	term	System	Quit Game
+1680	term	System	Options
+1681	term	System	Weapon
+1682	term	System	Armor
+1683	term	System	Key Item
+1684	term	System	Optimize
+1685	term	System	Clear
+1686	term	System	New Game
+1687	term	System	Continue
+1688	term	System	To Title
+1689	term	System	Cancel
+1690	term	System	Buy
+1691	term	System	Sell
+1692	term	System	Max HP
+1693	term	System	Max SP
+1694	term	System	Melee
+1695	term	System	Defense
+1696	term	System	Ranged
+1697	term	System	Reaction
+1698	term	System	Evasion
+1699	term	System	Spirit
+1700	term	System	Hit Rate
+1701	term	System	Evasion Rate
+1702	term	System	There was no effect on %1!
+1703	term	System	%1 took %2 damage!
+1704	term	System	%1 was drained of %2 %3!
+1705	term	System	%1 gained %2 %3!
+1706	term	System	%1 lost %2 %3!
+1707	term	System	%1 took no damage!
+1708	term	System	Miss! %1 took no damage!
+1709	term	System	%1 recovered %2 %3!
+1710	term	System	Always Dash
+1711	term	System	BGM Volume
+1712	term	System	BGS Volume
+1713	term	System	%1's %2 went up!
+1714	term	System	%1's %2 returned to normal!
+1715	term	System	Command Remember
+1716	term	System	%1 counterattacked!
+1717	term	System	\C[1]CRITICAL HIT!
+1718	term	System	%1's %2 went down!
+1719	term	System	%1 was defeated.
+1720	term	System	%1 emerged!
+1721	term	System	However, it was unable to escape!
+1722	term	System	%1 has started to escape!
+1723	term	System	%1 evaded the attack!
+1724	term	System	To Next %1
+1725	term	System	Current %1
+1726	term	System	File
+1727	term	System	%1 is now %2 %3!
+1728	term	System	Load which file?
+1729	term	System	%1 nullified the magic!
+1730	term	System	%1 reflected the magic!
+1731	term	System	ME Volume
+1732	term	System	%1 %2 received!
+1733	term	System	%1\G found!
+1734	term	System	%1 found!
+1735	term	System	%1 learned!
+1736	term	System	%1's Party
+1737	term	System	Possession
+1738	term	System	%1 got the upper hand!
+1739	term	System	Save to which file?
+1740	term	System	SE Volume
+1741	term	System	%1 protected %2!
+1742	term	System	%1 was surprised!
+1743	term	System	%1 uses %2!
+1744	term	System	%1 was victorious!
+1745	name	Tilesets	Inside1
+1746	name	Tilesets	Inside
+1747	name	Tilesets	Hospital
+1748	name	Tilesets	Outside
+1749	name	Tilesets	Roof
+1750	name	Tilesets	Gunsmith
+1751	name	Tilesets	Shop
+1752	name	Tilesets	Dream
+1753	name	Tilesets	Spire
+1754	name	Tilesets	Spire hallway
+1755	name	Tilesets	Basement
+1756	name	Tilesets	Hub
+1757	name	Tilesets	Comms
+1758	name	Tilesets	Mayberry room
+1759	name	Tilesets	Hallway
+1760	name	Tilesets	Daydream
+1761	name	Tilesets	Cover
+1762	name	Tilesets	Prison
+1763	name	Tilesets	Caverns
+1764	name	Tilesets	Inside poor
+1765	name	Tilesets	Inside Bodies
+1766	name	Tilesets	Basement Bodies
+1767	name	Tilesets	Study
+1768	name	Tilesets	Inside bunk bed
+1769	name	Tilesets	Caverns2
+1770	name	Tilesets	Spire2
+1771	name	Tilesets	Forest
+1772	name	Tilesets	Hospital white walls
+1773	name	Tilesets	Forest 2
+1774	name	Tilesets	Lab crashers
+1775	name	Tilesets	Inside Mask
+1776	name	Tilesets	Spire bar
+1777	name	Tilesets	Anomalie's room
+1778	name	Tilesets	ARcade
+1779	name	Tilesets	ARcade2
+1780	name	Tilesets	City outside
+1781	name	Tilesets	test2
+1782	name	Tilesets	Garage
+1783	name	Tilesets	Sewer
+1784	name	Tilesets	Bar
+1785	name	Tilesets	Computer shop
+1786	name	Tilesets	Sitting Room
+1787	name	Tilesets	Commercial 
+1788	name	Tilesets	Baths
+1789	name	Tilesets	Guest Room
+1790	name	Tilesets	mechanic
+1791	name	Tilesets	Shop Tiles
+1792	name	Tilesets	Guild
+1793	name	Tilesets	Underrail
+1794	name	Tilesets	City Exterior
+1795	name	Tilesets	Guild Hall 1
+1796	name	Tilesets	Guild Office
+1797	name	Tilesets	Guild Control
+1798	name	Tilesets	Underrail bodies
+1799	name	Tilesets	Commercial Exterior
+1800	name	Tilesets	Island Exterior
+1801	name	Tilesets	Underrail Lab
+1802	name	Tilesets	Caverns-crystal
+1803	name	Tilesets	World
+1804	name	Tilesets	Combat outside
+1805	name	Tilesets	Spire Neo
+1806	name	Tilesets	Seagrave penthouse
+1807	name	Tilesets	Island Tower
+1808	name	Tilesets	isometric
+1809	name	Tilesets	Prison2
+1810	name	Tilesets	The Chain
+1811	name	Tilesets	Dungeon
+1812	name	Tilesets	Dungeon battle
+1813	name	Tilesets	Petshop battle
+1814	name	Weapons	Sword
+1815	name	Weapons	Axe
+1816	name	Weapons	Cane
+1817	name	Weapons	Bow
+1818	description	Weapons	Debug weapon
+1819	name	Weapons	Debug Weapon
+1820	description	Weapons	Increases Ballistic Damage by 5%
+1821	name	Weapons	Standard Blockner G14
+1822	description	Weapons	A standard issue firearm.
+1823	name	Weapons	Shoddy Blockner G14
+1824	description	Weapons	Increases Ballistic Damage by 6%
+1825	name	Weapons	High Quality Blockner G14
+1826	description	Weapons	Increases Ballistic Damage by 7%
+1827	name	Weapons	Shoddy Hawa 06
+1828	description	Weapons	Increases Ballistic Damage by 8%
+1829	name	Weapons	Standard Hawa 06
+1830	description	Weapons	Increases Ballistic Damage by 11%
+1831	name	Weapons	Shoddy Shumin Judge
+1832	description	Weapons	Increases Ballistic Damage by 10%
+1833	name	Weapons	High Quality Hawa 06
+1834	name	Weapons	Power Gun
+1835	description	Weapons	Gives fire attack. 
+1836	name	Weapons	Fire ammo
+1837	name	Weapons	Aluminum Centennial Crystal
+1838	name	Weapons	-----Firearms-----
+1839	description	Weapons	Pistol. Gives the user the Point Blank skill. 
+1840	name	Weapons	Blockner G14
+1841	description	Weapons	SMG. Gives the user the Running Cover skill.
+1842	name	Weapons	Hawa 06
+1843	name	Weapons	Shumin Judge
+1844	description	Weapons	Rifle. Gives the user the Sniper Shot skill.
+1845	name	Weapons	Goldwyn-Riess R110
+1846	name	Weapons	Taggert Victor
+1847	description	Weapons	SMG. Gives the user the Running Cover! skill.
+1848	name	Weapons	Hondu JGS
+1849	description	Weapons	Flechette Gun. Gives the user the Steel Volley skill. 
+1850	name	Weapons	Wei-Nulani Caster
+1851	name	Weapons	Goldwyn-Riess V3H
+1852	name	Weapons	Taggert Numenor
+1853	name	Weapons	Invicta Lance
+1854	name	Weapons	Sanguine Shard
+1855	name	Weapons	Wei-Nulani Handcannon
+1856	description	Weapons	Gives the user the Point Blank and Sniper Shot skills. 
+1857	name	Weapons	Dekhard 02 Classic
+1858	description	Weapons	Gives the user the Suppression and Sniper Shot skills.
+1859	name	Weapons	Cave Shooter
+1860	description	Weapons	Gives the user the Point Blank skill. 
+1861	name	Weapons	ARK Magnum
+1862	description	Weapons	Gives the user the Suppression skill.
+1863	name	Weapons	Mass Driver
+1864	description	Weapons	Gives the user the Sniper Shot skill.
+1865	name	Weapons	Roland's Revolver
+1866	description	Weapons	Gives the user the Point Blank, Suppression and Sniper Shot skills. 
+1867	name	Weapons	Dread Combigun
+1868	name	Weapons	Destiny's Bargain
+1869	description	Weapons	Pistol. Gives the user the Sniper Shot skill.
+1870	name	Weapons	Sabaki's Gift
+1871	name	Weapons	Shumin Micro
+1872	description	Weapons	Assault Rifle. Gives the user the Suppression skill.
+1873	name	Weapons	Blockner G12
+1874	name	Weapons	Hawa 07
+1875	name	Weapons	Invicta Javelin
+1876	description	Weapons	Heavy Weapon. Gives the user the Brrrrrrt! skill.
+1877	name	Weapons	Light Machine Gun
+1878	description	Weapons	Heavy Weapon. Gives the user the Launch Grenade skill.
+1879	name	Weapons	Grenade Launcher
+1880	name	Weapons	Mastercraft Revolver
+1881	description	Weapons	SMART Weapon. Gives the user the SMART Shot skill.
+1882	name	Weapons	SMART Gun Mark I
+1883	description	Weapons	Beam weapon. Gives the user the Cutting Beam skill.
+1884	name	Weapons	Beam Rifle
+1885	description	Weapons	Ranged slot shield. Gives the Shield Cover skill.
+1886	description	Weapons	LTL. Gives the user the Taser Shot skill. 
+1887	name	Weapons	Shumin Taser
+1888	description	Weapons	Pistol. Gives the user the Steel Volley skill. 
+1889	name	Weapons	Ocelot's Revolver
+1890	description	Weapons	Increases Ranged. 
+1891	name	Weapons	Round Accelerator
+1892	description	Weapons	Gives the user the Incendiary Ammo skill.
+1893	description	Weapons	Gives the user the Electric Ammo skill.
+1894	description	Weapons	Gives the user the Chilling Ammo skill.
+1895	description	Weapons	Gives the user the Poison Ammo skill.
+1896	description	Weapons	Gives the user the Penetrator Ammo skill.
+1897	name	Weapons	Penetrator Ammo
+1898	description	Weapons	Increases Ranged and Reaction.
+1899	name	Weapons	Lengthened Barrel
+1900	description	Weapons	Increases Defense and Reaction. 
+1901	name	Weapons	Custom Stock
+1902	description	Weapons	Increases Ranged greatly. 
+1903	name	Weapons	Higher Capacity Mag
+1904	description	Weapons	Increases Reaction greatly. 
+1905	name	Weapons	Digital Scope
+1906	description	Weapons	Gives the user the Frag Grenade skill.
+1907	name	Weapons	Underslung Frag Launcher
+1908	description	Weapons	Gives the user the Shock Grenade skill.
+1909	name	Weapons	Underslung Shock Launcher
+1910	description	Weapons	Gives the user the Flash Grenade skill.
+1911	name	Weapons	Underslung Flash Launcher
+1912	description	Weapons	Gives the user the Bayonet Charge skill.
+1913	name	Weapons	Bayonet
+1914	description	Weapons	Gives the user the Stun skill.
+1915	name	Weapons	Stun Attachment
+1916	description	Weapons	Increases Melee. 
+1917	name	Weapons	Ravager
+1918	name	Weapons	Arc Receiver
+1919	description	Weapons	Gives the user the Kickshot skill.
+1920	name	Weapons	Kickshot Adapter
+1921	description	Weapons	Gives the user the Forceshot skill.
+1922	name	Weapons	Forceshot Adapter
+1923	description	Weapons	Gives the user the Bipod skill.
+1924	description	Weapons	Gives the user the Reeling Hook skill.
+1925	description	Weapons	Ranged slot shield. Gives the Hologuard skill.
+1926	description	Weapons	Ranged slot shield. Gives the EX-Hologuard skill.
