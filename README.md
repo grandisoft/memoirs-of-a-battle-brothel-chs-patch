@@ -4,6 +4,23 @@
 
 **本仓库不包含游戏本体**。请先通过 Steam 等正规渠道取得正版游戏，再将补丁覆盖到游戏安装目录。游戏本身含成人向内容，本补丁仅供成年用户使用。
 
+- 主仓库（GitLab）：<https://gitlab.com/wknet1988/memoirs-of-a-battle-brothel-chs-patch>
+- 镜像（GitHub）：<https://github.com/wknet1988/Memoirs-of-a-Battle-Brothel-CN-lang-pack>
+
+---
+
+## 下载
+
+**推荐从 Releases 页下载源码压缩包**（固定版本快照，不附二进制附件）：
+
+1. 打开 <https://gitlab.com/wknet1988/memoirs-of-a-battle-brothel-chs-patch/-/releases>
+2. 选最新版本，在页面底部 **Assets** 里点 **Source code (zip)**
+3. 解压后按下面的「安装」步骤覆盖文件
+
+也可以直接在仓库首页点 **Code → Download source code → zip**（取 `main` 分支最新状态，可能比 Release 更新）。
+
+压缩包约 75 MB，其中 `www/fonts/DanyaMingA.ttf` 单个文件占 24 MB。包内**不含游戏本体**（exe / dll / 加密素材），也不含原始英文备份。
+
 ---
 
 ## 安装
@@ -163,6 +180,25 @@ ATH·PER·CHA·TEC 体魄·感知·魅力·技巧。
 - 对白每行不超过 26 个全角字，优先在标点处断行。
 - 含 `<wrap>` 的消息统一附加 `<breakword>`，否则 YED_WordWrap 插件会吞掉硬换行导致文字溢出。
 - 插件元数据 `note` 字段（`<letbs>` 等标签）不参与翻译。
+
+---
+
+## 版本记录
+
+### v1.0.0
+
+首个公开发布版本，包含：
+
+- **全量译文**：15453 段剧情对白、1858 条术语/物品/技能/状态/装备、2583 条分支选项、47 处菜单分类。
+- **分支选项补译**：修复 `code 102` / `code 402` 整类漏译（各 20673 处），选项与 When 标签共用同一张映射表，事件分支不会失配。
+- **中文字体生效**：`GameFont` 按 `unicode-range` 分片、Yanfly 插件字体参数统一、启动阶段字体预加载三者同时生效，此前中文会静默回退系统雅黑。
+- **排版**：对白按 26 全角字断行，含 `<wrap>` 的段落补 `<breakword>`，避免 YED_WordWrap 吞掉硬换行。
+
+---
+
+## 反馈
+
+问题与建议请在 <https://gitlab.com/wknet1988/memoirs-of-a-battle-brothel-chs-patch/-/issues> 提交，附上游戏内截图或对应英文原文更好定位。
 
 ---
 
