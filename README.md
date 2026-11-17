@@ -4,8 +4,8 @@
 
 **本仓库不包含游戏本体**。请先通过 Steam 等正规渠道取得正版游戏，再将补丁覆盖到游戏安装目录。游戏本身含成人向内容，本补丁仅供成年用户使用。
 
-- 主仓库（GitLab）：<https://gitlab.com/wknet1988/memoirs-of-a-battle-brothel-chs-patch>
-- 镜像（GitHub）：<https://github.com/wknet1988/Memoirs-of-a-Battle-Brothel-CN-lang-pack>
+- 发布地址：<https://gitlab.com/wknet1988/memoirs-of-a-battle-brothel-chs-patch>
+- 问题反馈：<https://gitlab.com/wknet1988/memoirs-of-a-battle-brothel-chs-patch/-/issues>
 
 ---
 
