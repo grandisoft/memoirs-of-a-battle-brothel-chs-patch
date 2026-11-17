@@ -19,7 +19,7 @@
 
 也可以直接在仓库首页点 **Code → Download source code → zip**（取 `main` 分支最新状态，可能比 Release 更新）。
 
-压缩包约 75 MB，其中 `www/fonts/DanyaMingA.ttf` 单个文件占 24 MB。包内**不含游戏本体**（exe / dll / 加密素材），也不含原始英文备份。
+压缩包约 20 MB（解压后约 98 MB），其中 `www/fonts/DanyaMingA.ttf` 单个文件占 24 MB。包内**不含游戏本体**（exe / dll / 加密素材），也不含原始英文备份。
 
 ---
 
